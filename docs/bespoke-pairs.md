@@ -144,3 +144,4 @@ each batch covered.
 | 21     | self tier, Outcome: Alchemy through Signs (0x80–0xFF) | 128 |
 | —     | polish: rewrote 118 self lines (Challenge 52, Present 25, Near Future 20, Foundation 11, others 10) that were too thin | 118 |
 | 22     | suit tier, Present: People suit, King through Hermit/Guard | 128 |
+| 23     | suit tier, Present: People suit, Hermit/Builder through Villain; Mythical suit, Ghost through Devil/Death | 128 |
