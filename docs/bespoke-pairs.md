@@ -128,3 +128,4 @@ each batch covered.
 | 7     | self tier, Foundation: Alchemy through Signs (0x80–0xFF) | 128 |
 | 8     | self tier, Past: People through Astrology (0x00–0x7F) | 128 |
 | 9     | self tier, Past: Alchemy through Signs (0x80–0xFF) | 128 |
+| 10     | self tier, Potential: People through Astrology (0x00–0x7F) | 128 |
