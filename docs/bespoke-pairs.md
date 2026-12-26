@@ -130,3 +130,4 @@ each batch covered.
 | 9     | self tier, Past: Alchemy through Signs (0x80–0xFF) | 128 |
 | 10     | self tier, Potential: People through Astrology (0x00–0x7F) | 128 |
 | 11     | self tier, Potential: Alchemy through Signs (0x80–0xFF) | 128 |
+| —     | polish: rewrote 87 Potential self lines that only listed the reversed meanings | 87 |
