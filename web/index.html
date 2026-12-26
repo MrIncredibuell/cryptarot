@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cryptarot</title>
+  <meta name="description" content="Ask a question, get a tarot-style reading dealt from a hash.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>cryptarot</h1>
+    <p class="tagline"><em>crypto + tarot</em>: ask a question, and its hash is dealt as cards.
+      <a href="about.html">How it works</a></p>
+  </header>
+
+  <main>
+    <form id="ask">
+      <label for="question">Your question</label>
+      <textarea id="question" rows="2" placeholder="will it rain tomorrow?" required></textarea>
+
+      <div class="row">
+        <!-- Hidden until the quad spreads have interpretations; shared links
+             to them still render. -->
+        <label class="inline" hidden>
+          Spread
+          <select id="spread"></select>
+        </label>
+
+        <span class="inline">
+          <label class="inline"><input type="checkbox" id="just-for-me" checked> Generate a reading just for me</label>
+          <span class="tip">
+            <button type="button" class="tip-icon" aria-label="What does this do?" aria-describedby="just-for-me-tip">?</button>
+            <span role="tooltip" id="just-for-me-tip">
+              Adds the current time to your question before it's hashed, so you get
+              your own reading even if someone else asks the same thing.
+              Unchecked, the same question always gives the same reading.
+            </span>
+          </span>
+        </span>
+      </div>
+
+      <button type="submit" id="draw" disabled>Loading the deck…</button>
+    </form>
+
+    <p id="error" class="error" hidden></p>
+
+    <section id="reading" hidden>
+      <div id="asked"></div>
+      <h2 id="title"></h2>
+      <p id="short" class="short"></p>
+      <div id="table" hidden></div>
+      <div id="groups"></div>
+
+      <div class="share">
+        <button type="button" id="share-question">Share with question</button>
+        <button type="button" id="share-reading">Share reading only</button>
+        <span id="share-status" role="status"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>For fun only. Everything happens in your browser; your question is never sent anywhere.
+    <a href="about.html">How it works</a> ·
+    <a href="https://github.com/MrIncredibuell/cryptarot">Source on GitHub</a></p>
+  </footer>
+
+  <script src="wasm_exec.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
