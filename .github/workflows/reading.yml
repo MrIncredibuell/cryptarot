@@ -1,7 +1,7 @@
 name: reading
 
-# Deals a Celtic Cross reading for the PR's head commit and posts it as a PR
-# comment. The same comment is updated on every push.
+# Posts a Celtic Cross reading of the PR's head commit, using this repo's own
+# action (action.yml) so changes to it are exercised on every PR.
 on:
   pull_request:
     types: [opened, synchronize, reopened]
@@ -21,32 +21,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
-        with:
-          go-version: stable
-
-      - name: Deal the reading
-        env:
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: |
-          {
-            echo "<!-- cryptarot-reading -->"
-            echo "### 🔮 A reading for \`${HEAD_SHA:0:7}\`"
-            echo
-            go run ./cmd/cryptarot -format markdown -spread cross "$HEAD_SHA"
-            echo "<sub>Dealt by hashing the head commit \`$HEAD_SHA\`. The reading changes with every push. For entertainment only.</sub>"
-          } > reading.md
-
-      - name: Post or update the comment
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number }}
-        run: |
-          id=$(gh api "repos/$REPO/issues/$PR/comments" --paginate \
-            --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- cryptarot-reading -->")))][0].id // empty')
-          if [ -n "$id" ]; then
-            gh api -X PATCH "repos/$REPO/issues/comments/$id" -F body=@reading.md > /dev/null
-          else
-            gh api -X POST "repos/$REPO/issues/$PR/comments" -F body=@reading.md > /dev/null
-          fi
+      - uses: ./
