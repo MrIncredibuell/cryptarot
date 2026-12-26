@@ -42,6 +42,19 @@ func Builtins() []Spread {
 	return out
 }
 
+// HasPosition reports whether any built-in spread has the named position,
+// ignoring case.
+func HasPosition(name string) bool {
+	for _, s := range builtins {
+		for _, p := range s.Positions {
+			if strings.EqualFold(p, strings.TrimSpace(name)) {
+				return true
+			}
+		}
+	}
+	return false
+}
+
 // Builtin returns the built-in spread with the given name.
 func Builtin(name string) (Spread, error) {
 	for _, s := range Builtins() {

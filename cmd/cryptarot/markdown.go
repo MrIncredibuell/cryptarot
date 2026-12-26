@@ -5,6 +5,7 @@ import (
 	"io"
 	"strings"
 
+	"github.com/MrIncredibuell/cryptarot/deck"
 	"github.com/MrIncredibuell/cryptarot/interpret"
 	"github.com/MrIncredibuell/cryptarot/spread"
 )
@@ -23,7 +24,7 @@ var layouts = map[string][][][]int{
 	},
 }
 
-func printMarkdown(w io.Writer, r spread.Reading, withInterpretation bool) {
+func printMarkdown(w io.Writer, r spread.Reading, d *deck.Deck, withInterpretation bool) {
 	fmt.Fprintf(w, "**%s** · deck: `%s`\n\n", r.Spread.Title, r.Deck)
 
 	if grid, ok := layouts[r.Spread.Name]; ok {
@@ -43,7 +44,7 @@ func printMarkdown(w io.Writer, r spread.Reading, withInterpretation bool) {
 		}
 		fmt.Fprintln(w, strings.Join(cards, " / "))
 		if withInterpretation {
-			if text, ok := interpret.Group(g); ok {
+			if text, ok := interpret.Group(d, g); ok {
 				fmt.Fprintf(w, "> %s\n", text)
 			}
 		}

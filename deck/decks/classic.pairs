@@ -1,0 +1,143 @@
+# Cryptarot bespoke pair interpretations: classic deck
+#
+# Hand-written interpretations for particular pairs, used instead of the
+# generated ones. Any pair not listed here is still interpreted from the
+# sentence templates. See docs/bespoke-pairs.md for the plan, writing guide
+# and tooling (go run ./tools/pairs).
+#
+# Format
+#   [Position]                        following lines apply to that position
+#   aspect | shadow | interpretation
+#   [*]                               following lines apply to any position
+#   # ...                             comment (ignored)
+#
+#   - aspect and shadow are card names or symbols from classic.deck. The
+#     aspect is read upright and the shadow reversed, so "King | Storm" and
+#     "Storm | King" are different pairs.
+#   - Text for a position wins over text for any position.
+#   - Interpretations may use the same placeholders as the templates:
+#     {A} {S} card names, {a} {s} meanings, {a^} {s^} capitalized meanings.
+#   - Each pair may appear only once per section. A " #" starts a comment,
+#     so don't use it inside an interpretation.
+
+# Curated batch 1: ten classic oppositions, written for every position.
+
+[Present]
+Sun | Moon | The Sun is on you now: things are going well, and people can see it. The reversed Moon is the worry that it can't last. Enjoy the light without inventing shadows.
+King | Queen | Right now someone is holding the reins, maybe you, and holding them firmly. The reversed Queen warns that it could tip into vanity or a cruel streak, so lead without needing to be admired.
+Hero | Villain | You are in the middle of a fight worth having, and it needs courage. The reversed Villain is the temptation to win by any means; the moment you cut that corner, the roles swap.
+Fire | Water | Your will is burning hot at the moment. Beside it, the reversed Water card shows feelings that have either flooded or gone stagnant. Passion with no outlet for emotion will boil over.
+Spring | Winter | Something is starting to bloom. The reversed Winter is the hard, lonely season you are coming out of, and it is not quite over, so tend the new growth gently.
+Rose | Wilted Rose | Love is at the heart of this, real and present. Behind it, the reversed Wilted Rose holds an old grief that has gone stale. Let it go before it sours what is growing now.
+Key | Chest | You already hold the answer you need. The reversed Chest shows what stops you from using it: something kept locked away, out of habit or fear of losing it.
+Door | Wall | A door is open right now, and you are welcome through it. The reversed Wall is the urge to stay on your own side. Don't let an old division make the decision for you.
+Angel | Devil | You are protected right now, and things are working in your favor. The reversed Devil is a habit with a grip on you; use this lucky stretch to break it.
+Fool | Death | You are at a beginning, and it pays to be spontaneous. The reversed Death card is the part of you that would rather nothing changed. It can't stop this, only slow it down.
+
+[Challenge]
+Sun | Moon | What crosses you is success itself: everyone is watching, and the glare is hard to bear. The reversed Moon shows the trap, an anxiety that tells you it's all about to go wrong.
+King | Queen | Authority stands in your way: a rule, a boss, or your own need to be in control. Push against it carelessly and you'll get the reversed Queen in return, cold and cutting.
+Hero | Villain | The challenge is to be brave without making yourself the hero of the story. Get it wrong and the reversed Villain is waiting: you could become the thing you set out to fight.
+Fire | Water | Your drive is so strong that it has become the obstacle. The reversed Water card warns that the feelings you rush past won't go away; they will rise until they swamp you.
+Spring | Winter | The obstacle is impatience for a fresh start. The reversed Winter shows the cost of rushing: a hard season you never really dealt with, waiting to come back.
+Rose | Wilted Rose | Love is what makes this hard. Handle it badly and the reversed Wilted Rose follows: a bitterness that holds on long after the love has gone.
+Key | Chest | You can solve this, and that is the problem, because the answer means opening something up. The reversed Chest is the urge to hoard instead, keeping your best things, or your secrets, out of reach.
+Door | Wall | An open door has become a test, because walking through it will change things. The reversed Wall shows the easy way out: shutting people out and calling it protecting yourself.
+Angel | Devil | Being protected makes it easy to stop paying attention. The reversed Devil is what slips in when you do: a small indulgence that turns into a chain.
+Fool | Death | You are being asked to jump without knowing where you'll land. The reversed Death card is what holds you back: fear of change dressed up as good sense.
+
+[Foundation]
+Sun | Moon | Underneath all this lies a real success that once gave you joy. Deeper still, the reversed Moon shows an old anxiety that the joy was never really deserved.
+King | Queen | This question rests on authority: a parent, a ruler, a rule you were raised with. Under it lies the reversed Queen, a coldness or vanity that shaped you more than you admit.
+Hero | Villain | At the root is a moment when someone was brave, maybe you. Buried with it is the reversed Villain: a wrong that was never put right and still bends things today.
+Fire | Water | This was built on will and wanting. The reversed Water card shows what got buried along the way: feelings that never found an outlet and have been standing still ever since.
+Spring | Winter | The foundation here is a fresh start. Beneath it is the reversed Winter, the hard and lonely time that made the new beginning necessary.
+Rose | Wilted Rose | Love is at the bottom of this. So is the reversed Wilted Rose: an old grief never fully mourned, still feeding the roots.
+Key | Chest | Everything here started with someone finding a way in. The reversed Chest shows what was locked away afterwards, and it is still shut.
+Door | Wall | This began with an open door and a welcome. Beneath it, the reversed Wall marks a line drawn long ago about who belongs.
+Angel | Devil | At the root is a blessing, someone who looked out for you. Beside it lies the reversed Devil: an old dependency that grew up in the shelter of that care.
+Fool | Death | This all grew from a leap of faith. Underneath is the reversed Death card, the part that never let the old life end and has been holding on ever since.
+
+[Past]
+Sun | Moon | Not long ago you had your moment in the sun, and it went well. The reversed Moon is the anxiety that followed you out of it; you may not have trusted it even then.
+King | Queen | Lately someone took firm charge, maybe you. It came with the reversed Queen: a sharpness or vanity that left people bruised.
+Hero | Villain | You stood up for something recently, and it took courage. The reversed Villain recalls the person or force you stood against, and the damage they left behind.
+Fire | Water | Your recent past was full of drive and passion. The reversed Water card marks the cost: feelings you ran over, which have pooled up and gone still.
+Spring | Winter | Behind you lies a fresh start. The reversed Winter is the hardship that came before it, and you may still carry some of its loneliness.
+Rose | Wilted Rose | There was love in your recent past. The reversed Wilted Rose shows that its ending has turned into a bitterness you haven't put down.
+Key | Chest | Recently you found your way through a problem. The reversed Chest recalls what you locked away to get there, and it is still shut.
+Door | Wall | A door opened for you not long ago. The reversed Wall recalls the rift that came with it: someone was left on the other side.
+Angel | Devil | You were looked after recently, perhaps more than you knew. The reversed Devil recalls a habit or craving that held on through it all.
+Fool | Death | You recently jumped into something new. The reversed Death card recalls how hard you fought against letting the old thing go.
+
+[Potential]
+Sun | Moon | At best, this ends in the open, with real success and nothing to hide. Reach for it, but keep the reversed Moon in check: imagined fears could talk you out of it.
+King | Queen | The best possible outcome is that you take up your rightful authority. The reversed Queen shows how to waste it: by ruling for applause, or by being cruel.
+Hero | Villain | You could be the hero here, at a cost you choose to pay. Watch for the reversed Villain, and don't let the fight make you a little like the one you're fighting.
+Fire | Water | Your best outcome comes from will, from wanting something enough to make it happen. The reversed Water card warns that pushing too hard will flood everything else.
+Spring | Winter | The brightest possibility is a real renewal, everything blossoming at once. Remember the reversed Winter, though: no season lasts, and hard times will come round again.
+Rose | Wilted Rose | Love is within reach. Grab at it and the reversed Wilted Rose comes too: holding on to an old grief instead of making room.
+Key | Chest | The highest outcome is access: the right door, the right answer, the right ally. Don't turn it into the reversed Chest by locking up what you gain.
+Door | Wall | The best case is a welcome: an opening, an invitation, a place for you. The reversed Wall is the price of guarding it too closely once you're in.
+Angel | Devil | At its best, this brings a blessing that keeps you safe. Beware the reversed Devil: once you've had a taste of something good, it can turn into a need.
+Fool | Death | The brightest possibility is a new beginning, joyful and unplanned. All it asks is that you get past the reversed Death card and stop clinging to how things were.
+
+[Near Future]
+Sun | Moon | Soon things go your way, and people notice. The reversed Moon may show up too, a sleepless worry that it's too good to last; don't believe it.
+King | Queen | Someone with authority is about to step in. Close behind comes the reversed Queen, so expect some vanity or a sharp remark, and don't take it personally.
+Hero | Villain | Before long you'll be called on to be brave. The reversed Villain is right behind: someone who would rather win than be fair.
+Fire | Water | A surge of will and energy is on its way. Feelings come with it, as the reversed Water card warns: either a flood or an awkward stillness.
+Spring | Winter | A fresh start is coming. The reversed Winter is a last cold snap on its heels: one more lonely stretch before the thaw.
+Rose | Wilted Rose | Love is coming. So is the reversed Wilted Rose: an old grief stirred up by the new feeling.
+Key | Chest | An answer is on its way. Watch for the reversed Chest: someone may lock something away just as you find the key.
+Door | Wall | A door is about to open. The reversed Wall is close behind, so be ready for someone to try to keep you out.
+Angel | Devil | Help is coming, and it will arrive just in time. The reversed Devil follows it: a familiar temptation that knows when your guard is down.
+Fool | Death | Something new is about to begin, and it won't wait until you're ready. The reversed Death card hints that you will want to hold on to the old way; loosen your grip.
+
+[Self]
+Sun | Moon | You bring warmth to this, and things tend to go well around you. Your blind spot is the reversed Moon: a private fear that you're not as bright as people think.
+King | Queen | You bring authority here, and others look to you. The reversed Queen is the part of you that wants to be admired a little too much, and can turn cruel when you aren't.
+Hero | Villain | You are braver than you give yourself credit for. Be honest about the reversed Villain, too: the part of you that likes being right more than being good.
+Fire | Water | You come to this with a strong will and plenty of passion. The reversed Water card is the feelings you push past, which have nowhere to go.
+Spring | Winter | Others see you as someone starting fresh. The reversed Winter shows what they miss: a hard season you are still carrying alone.
+Rose | Wilted Rose | You bring love to this question, openly. The reversed Wilted Rose is the bitterness you'd rather not admit to, left over from a love that ended.
+Key | Chest | You are the one with the answers here. Your blind spot is the reversed Chest: you tend to keep the best of yourself locked away.
+Door | Wall | You are an open door, welcoming to everyone. The reversed Wall is your shadow side: once someone crosses you, you shut them out completely.
+Angel | Devil | You look out for others, and they feel safe with you. The reversed Devil is the craving you keep hidden, even from them.
+Fool | Death | You come to this ready to start from nothing. The reversed Death card is the part of you that, deep down, would rather nothing changed at all.
+
+[Environment]
+Sun | Moon | The mood around you is bright and successful. Underneath it the reversed Moon stirs: someone close by is more anxious than they let on.
+King | Queen | You are surrounded by authority, by people used to being in charge. Not all of it is kind; somebody nearby brings the reversed Queen's vanity or cruelty.
+Hero | Villain | There is real courage around you. There is also the reversed Villain: someone who quietly works against you, or against everyone.
+Fire | Water | Your surroundings run hot, full of energy and ambition. The reversed Water card shows how they treat feelings: as a flood to escape, or a pool to leave standing.
+Spring | Winter | Things around you are starting over and blossoming. Some people are still stuck in the reversed Winter's hard season and haven't moved on.
+Rose | Wilted Rose | You are surrounded by love. Somewhere in it is the reversed Wilted Rose: someone holding on to a grief that has turned bitter.
+Key | Chest | The people around you have the answers you need. The reversed Chest warns that some of them would rather keep those answers to themselves.
+Door | Wall | You are in a welcoming place, with doors open. Watch the edges for the reversed Wall: a group that decides who is in and who is out.
+Angel | Devil | People around you are looking out for you. Someone among them carries the reversed Devil: a habit or dependency that could drag others in.
+Fool | Death | Everything around you is new and moving fast. Some of it is still stuck in the reversed Death card: people afraid of the change you're bringing.
+
+[Hopes & Fears]
+Sun | Moon | You hope to succeed in the open, where everyone can see. You fear the reversed Moon: lying awake, convinced it's all about to fall apart.
+King | Queen | Part of you wants to be in charge, or wants someone else to take charge. You fear the reversed Queen: being looked down on, or treated coldly.
+Hero | Villain | You hope to be brave when it counts. You fear the reversed Villain, and what scares you most may be finding a bit of it in yourself.
+Fire | Water | You hope your will is strong enough to carry this through. You fear the reversed Water card: being swamped by feelings you can't control.
+Spring | Winter | You are hoping for a fresh start. You fear the reversed Winter: that the hard, lonely season isn't really over.
+Rose | Wilted Rose | You hope for love. You fear the reversed Wilted Rose: that it will end, and that you'll never get over it.
+Key | Chest | You hope to find the answer. You fear the reversed Chest: that the answer exists, but is locked away where you can't reach it.
+Door | Wall | You hope to be welcomed in. You fear the reversed Wall: being shut out, on the wrong side of a line you can't cross.
+Angel | Devil | You hope someone is looking out for you. You fear the reversed Devil: a habit or a pull you can't break on your own.
+Fool | Death | You hope to begin again with a clean slate. You fear the reversed Death card: that nothing will change, however much you want it to.
+
+[Outcome]
+Sun | Moon | If things continue as they are, this ends in success, out in the open. The last thing to let go of is the reversed Moon, the anxious voice that says you don't deserve it.
+King | Queen | This ends with authority in the right hands. Make sure the reversed Queen isn't the price, because power spent on vanity and cruelty is wasted.
+Hero | Villain | In the end, courage wins. The final warning comes from the reversed Villain: win cleanly, or the victory will rot.
+Fire | Water | This ends in passion and accomplishment. Make peace with the reversed Water card, the feelings left behind, and the result is yours.
+Spring | Winter | Where this road leads is a fresh start. The hard season of the reversed Winter is the last thing you need to let go of.
+Rose | Wilted Rose | All of this points toward love. The only thing in its way is the reversed Wilted Rose: an old grief that has to be laid to rest.
+Key | Chest | In the end the way opens and you find your answer. The last hurdle is the reversed Chest: once you have it, don't lock it away.
+Door | Wall | This ends with a door open and a welcome waiting. Only the reversed Wall stands between you and it, and whatever has divided you must come down.
+Angel | Devil | The outcome is a blessing, and you are protected. To keep it, you'll finally have to break free of the reversed Devil's grip.
+Fool | Death | In the end, something new begins. Let the old life end, whatever the reversed Death card's fear of change says, and the beginning is yours.

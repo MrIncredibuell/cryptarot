@@ -98,9 +98,9 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	case "short":
 		fmt.Fprintln(stdout, r.Short())
 	case "markdown":
-		printMarkdown(stdout, r, *interpretOn)
+		printMarkdown(stdout, r, d, *interpretOn)
 	default:
-		printReading(stdout, r, *interpretOn)
+		printReading(stdout, r, d, *interpretOn)
 	}
 	if *showHex {
 		fmt.Fprintln(stdout, hex.EncodeToString(r.Bytes()))
@@ -109,15 +109,29 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 }
 
 // loadDeck treats name as a file path if it looks like one, otherwise as a
-// built-in deck name.
+// built-in deck name. It also checks that the deck's bespoke pair
+// interpretations only name positions that some spread has, since a typo
+// there would otherwise be silently ignored.
 func loadDeck(name string) (*deck.Deck, error) {
+	var d *deck.Deck
+	var err error
 	if strings.ContainsAny(name, `/\`) || strings.HasSuffix(name, ".deck") {
-		return deck.Load(name)
+		d, err = deck.Load(name)
+	} else {
+		d, err = deck.Builtin(name)
 	}
-	return deck.Builtin(name)
+	if err != nil {
+		return nil, err
+	}
+	for _, p := range d.PairPositions() {
+		if !spread.HasPosition(p) {
+			return nil, fmt.Errorf("%s%s: no spread has the position %q", d.Name(), deck.PairsExt, p)
+		}
+	}
+	return d, nil
 }
 
-func printReading(w io.Writer, r spread.Reading, withInterpretation bool) {
+func printReading(w io.Writer, r spread.Reading, d *deck.Deck, withInterpretation bool) {
 	nameWidth := 0
 	for _, g := range r.Groups {
 		for _, c := range g.Cards {
@@ -136,7 +150,7 @@ func printReading(w io.Writer, r spread.Reading, withInterpretation bool) {
 		if !withInterpretation {
 			continue
 		}
-		if text, ok := interpret.Group(g); ok {
+		if text, ok := interpret.Group(d, g); ok {
 			fmt.Fprintln(w)
 			for _, line := range wrap(text, 72) {
 				fmt.Fprintf(w, "  %s\n", line)
@@ -191,6 +205,9 @@ func printList(w io.Writer) {
 		def := ""
 		if n == deck.DefaultName {
 			def = " (default)"
+		}
+		if d, err := deck.Builtin(n); err == nil && d.NumPairs() > 0 {
+			def += fmt.Sprintf(" (%d bespoke pair interpretations)", d.NumPairs())
 		}
 		fmt.Fprintf(w, "  %s%s\n", n, def)
 	}

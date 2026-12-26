@@ -52,6 +52,9 @@ type Deck struct {
 	cards    [NumCards]Card
 	bySymbol map[string]byte
 	byName   map[string]byte
+
+	pairs         map[pairKey]string // bespoke interpretations; see pairs.go
+	pairPositions map[string]string  // normalized -> as written
 }
 
 // Name returns the deck's name.

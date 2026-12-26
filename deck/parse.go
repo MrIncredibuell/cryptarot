@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"io/fs"
 	"os"
 	"path/filepath"
 	"strings"
@@ -14,19 +15,26 @@ import (
 
 // ParseError describes a problem at a specific line of a deck file.
 type ParseError struct {
-	Line int // 1-based; 0 if the problem is not tied to a line
+	File string // set for files other than the deck itself, e.g. "classic.pairs"
+	Line int    // 1-based; 0 if the problem is not tied to a line
 	Msg  string
 }
 
 func (e *ParseError) Error() string {
-	if e.Line == 0 {
-		return "deck: " + e.Msg
+	prefix := "deck: "
+	if e.File != "" {
+		prefix += e.File + ": "
 	}
-	return fmt.Sprintf("deck: line %d: %s", e.Line, e.Msg)
+	if e.Line == 0 {
+		return prefix + e.Msg
+	}
+	return fmt.Sprintf("%sline %d: %s", prefix, e.Line, e.Msg)
 }
 
 // Load reads and validates a deck file. The deck is named after the file,
-// without its extension.
+// without its extension. If a bespoke pairs file with the same name sits
+// alongside it (e.g. my.pairs next to my.deck), it is loaded too; see
+// Deck.WithPairs.
 func Load(path string) (*Deck, error) {
 	f, err := os.Open(path)
 	if err != nil {
@@ -34,7 +42,19 @@ func Load(path string) (*Deck, error) {
 	}
 	defer f.Close()
 	name := strings.TrimSuffix(filepath.Base(path), filepath.Ext(path))
-	return Parse(name, f)
+	d, err := Parse(name, f)
+	if err != nil {
+		return nil, err
+	}
+
+	pf, err := os.Open(strings.TrimSuffix(path, filepath.Ext(path)) + PairsExt)
+	if errors.Is(err, fs.ErrNotExist) {
+		return d, nil
+	} else if err != nil {
+		return nil, err
+	}
+	defer pf.Close()
+	return d.WithPairs(pf)
 }
 
 // Parse reads and validates a deck in the text format:

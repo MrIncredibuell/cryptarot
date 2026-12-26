@@ -74,3 +74,25 @@ func TestValidateGroupSize(t *testing.T) {
 		}
 	}
 }
+
+// TestBuiltinPairPositions checks that the built-in decks' bespoke pair
+// interpretations only name positions that a spread has.
+func TestBuiltinPairPositions(t *testing.T) {
+	for _, name := range deck.BuiltinNames() {
+		d, err := deck.Builtin(name)
+		if err != nil {
+			t.Fatal(err)
+		}
+		for _, p := range d.PairPositions() {
+			if !HasPosition(p) {
+				t.Errorf("%s.pairs: no spread has position %q", name, p)
+			}
+		}
+	}
+}
+
+func TestHasPosition(t *testing.T) {
+	if !HasPosition("hopes & fears") || !HasPosition("Outcome") || HasPosition("Outcomes") {
+		t.Error("HasPosition wrong")
+	}
+}

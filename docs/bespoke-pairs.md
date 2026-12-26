@@ -1,0 +1,122 @@
+# Plan: bespoke pair interpretations
+
+Goal: replace generated pair interpretations with hand-written ones, a batch
+at a time, in separate PRs whenever there's time. Every batch is a complete
+improvement by itself. Pairs that haven't been written yet keep using the
+templates, so there's never a half-finished state.
+
+Interpretations are written **per position**, so each one fits its place in
+the Celtic Cross ("Soon…", "You fear…", "In the end…").
+
+## Scale
+
+| Tier    | What                           | Per position | All 10 positions |
+|---------|--------------------------------|-------------:|-----------------:|
+| curated | hand-picked notable pairs      |       varies |           varies |
+| `self`  | a card paired with itself      |          256 |            2,560 |
+| `suit`  | both cards from the same suit  |        4,096 |           40,960 |
+| `all`   | every pair                     |       65,536 |          655,360 |
+
+Each tier includes the ones above it. Each pair is equally likely to come up,
+so the tiers are ordered by how much they reward writing by hand, not by
+frequency. `self` pairs (King over a reversed King) and same-suit pairs read
+like one story, while cross-suit pairs are where the templates already do
+fine.
+
+**Realistic target: `self` and `suit`**, about 41k lines and 6 MB. Treat
+`all` as open-ended: write cross-suit pairs only when they're memorable.
+
+## Workflow for one PR
+
+1. See where things stand:
+
+   ```
+   go run ./tools/pairs
+   ```
+
+2. Get the next batch for a position. It prints a `[Position]` section with
+   each missing pair, both cards' meanings as comments, and a blank
+   interpretation to fill in:
+
+   ```
+   go run ./tools/pairs -next 50 -position Outcome -tier self
+   ```
+
+3. Paste it into the matching `[Position]` section of
+   `deck/decks/classic.pairs`, keeping one section per position. Write each
+   interpretation. Blank lines fail to parse, so nothing half-done can be
+   committed.
+
+4. Check:
+
+   ```
+   go test ./...
+   go run ./cmd/cryptarot -spread cross "some question"
+   ```
+
+   The tests check that each line parses, names real cards, isn't a
+   duplicate, and renders as complete, capitalized sentences.
+
+A comfortable batch is 25 to 100 interpretations. Batching by **aspect card
+within one position** (which is what `-next` gives you) keeps the voice
+consistent.
+
+### Writing a batch with Claude
+
+When you have credits to spare, ask Claude Code something like:
+
+> Write the next 100 Hopes & Fears pairs in the self tier for
+> deck/decks/classic.pairs, following docs/bespoke-pairs.md. Use
+> `go run ./tools/pairs -next 100 -position "Hopes & Fears" -tier self` to
+> get the list, then run the tests.
+
+Review the batch before merging: it's your deck's voice.
+
+## Writing guide
+
+- **One or two sentences**, about 25 to 45 words. Address the reader as
+  "you".
+- **Use both cards.** The aspect (first card) is upright, and the shadow
+  (second card) is reversed: use its reversed meanings and call it "the
+  reversed X" at least once.
+- **Fit the position.** Use the position's tense and angle:
+
+  | Position      | Angle                                   |
+  |---------------|-----------------------------------------|
+  | Present       | what's happening now, the heart of it   |
+  | Challenge     | what crosses you, and how it goes wrong |
+  | Foundation    | the root, often old or buried           |
+  | Past          | the recent past and what it left        |
+  | Potential     | the best outcome, and its price         |
+  | Near Future   | what's coming soon                      |
+  | Self          | you, your strengths and blind spots     |
+  | Environment   | the people and forces around you        |
+  | Hopes & Fears | what you want and what you dread        |
+  | Outcome       | where this leads, and the last hurdle   |
+
+- **Say something the templates can't**: how the two cards connect. "Your
+  will is burning hot … passion with no outlet for emotion will boil over"
+  beats "Fire, but also flood."
+- Meanings can be paraphrased; you don't have to quote them. Placeholders
+  (`{a}`, `{s}`, …) work, but fixed text usually reads better.
+- Don't use ` #` inside an interpretation; it starts a comment.
+
+## Checkpoints
+
+- **File size.** `classic.pairs` is embedded in the CLI and in the web
+  page's wasm (currently about 1.3 MB gzipped). Revisit when the file
+  passes about 1 MB, roughly 7,000 lines. Options: split it into
+  per-position files, lazy-load it on the web, or leave it out of the wasm
+  build.
+- **Variety.** Once a pair has bespoke text, it always reads the same way in
+  that position. If that gets stale, allow several alternatives per pair and
+  let the hash choose between them.
+
+## Progress log
+
+Use `go run ./tools/pairs` for live numbers. This log only records what
+each batch covered.
+
+| Batch | Covers                                                                    | Lines |
+|-------|---------------------------------------------------------------------------|------:|
+| 1     | curated: Sun/Moon, King/Queen, Hero/Villain, Fire/Water, Spring/Winter, Rose/Wilted Rose, Key/Chest, Door/Wall, Angel/Devil, Fool/Death, all positions | 100 |

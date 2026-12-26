@@ -24,7 +24,7 @@ func TestSamples(t *testing.T) {
 		for j := range 8 {
 			x := mix(uint64(i*1000 + j + 7))
 			a, b := byte(x), byte(x>>8)
-			fmt.Println(" -", Pair(p, draw(d, a, false), draw(d, b, true)))
+			fmt.Println(" -", Pair(d, p, draw(d, a, false), draw(d, b, true)))
 		}
 	}
 }
