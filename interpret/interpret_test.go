@@ -126,7 +126,7 @@ func TestAvoidsNameAsMeaning(t *testing.T) {
 	d := deck.Default()
 	peace, _ := d.ByName("Peace") // upright: peace, reconciliation
 	for b := range deck.NumCards {
-		out := Pair(d, "Self", spread.Draw{Card: peace}, draw(d, byte(b), true))
+		out := Pair(nil, "Self", spread.Draw{Card: peace}, draw(d, byte(b), true)) // generated text only
 		if strings.Contains(out, ": peace.") || strings.Contains(out, " peace ") {
 			t.Fatalf("used the card's own name as its meaning: %q", out)
 		}
