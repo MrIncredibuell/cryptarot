@@ -68,3 +68,31 @@ func TestCrossInterpretation(t *testing.T) {
 		t.Error("quad spreads should not have interpretations yet")
 	}
 }
+
+func TestMarkdownCross(t *testing.T) {
+	out, errOut, code := runCLI(t, "", "-format", "markdown", "-spread", "cross", "question")
+	if code != 0 {
+		t.Fatalf("exit %d: %s", code, errOut)
+	}
+	for _, want := range []string{"**Celtic Cross**", "|:---:|:---:|:---:|:---:|", "<br>✚<br>", "**10 · Outcome**", "\n> "} {
+		if !strings.Contains(out, want) {
+			t.Errorf("markdown missing %q:\n%s", want, out)
+		}
+	}
+	if rows := strings.Count(out, "\n|"); rows != 5 { // 4 grid rows + separator
+		t.Errorf("grid has %d table lines, want 5:\n%s", rows, out)
+	}
+}
+
+func TestMarkdownWithoutLayout(t *testing.T) {
+	out, _, code := runCLI(t, "", "-format", "markdown", "-spread", "three", "question")
+	if code != 0 || strings.Contains(out, "|:---:") || !strings.Contains(out, "**1 · Past**") {
+		t.Errorf("code %d:\n%s", code, out)
+	}
+}
+
+func TestUnknownFormat(t *testing.T) {
+	if _, _, code := runCLI(t, "", "-format", "yaml", "x"); code != 2 {
+		t.Errorf("code %d", code)
+	}
+}
