@@ -80,3 +80,54 @@ func TestGroupOnlyPairs(t *testing.T) {
 		t.Error("quad should not be interpreted")
 	}
 }
+
+// TestTemplateRules enforces the writing guide: each sentence is complete and
+// capitalized, and aspect/shadow sentences only use their own card, so any
+// aspect line can be combined with any shadow line.
+func TestTemplateRules(t *testing.T) {
+	check := func(where, line, forbidden string) {
+		if r, _ := utf8.DecodeRuneInString(line); !unicode.IsUpper(r) {
+			t.Errorf("%s: should start with a capital: %q", where, line)
+		}
+		if !strings.HasSuffix(line, ".") {
+			t.Errorf("%s: should end with a period: %q", where, line)
+		}
+		for _, ph := range strings.Fields(forbidden) {
+			if strings.Contains(line, ph) {
+				t.Errorf("%s: must not use %s: %q", where, ph, line)
+			}
+		}
+	}
+	all := map[string]pool{"(fallback)": fallback}
+	for name, p := range positions {
+		all[name] = p
+	}
+	for name, p := range all {
+		if len(p.Aspect) == 0 {
+			t.Errorf("%s: no aspect sentences", name)
+		}
+		for _, l := range p.Aspect {
+			check(name+" aspect", l, "{S} {s} {s^}")
+		}
+		for _, l := range p.Shadow {
+			check(name+" shadow", l, "{A} {a} {a^}")
+		}
+		for _, l := range p.Whole {
+			check(name+" whole", l, "")
+		}
+	}
+	for _, l := range sharedShadow {
+		check("shared shadow", l, "{A} {a} {a^}")
+	}
+}
+
+func TestAvoidsNameAsMeaning(t *testing.T) {
+	d := deck.Default()
+	peace, _ := d.ByName("Peace") // upright: peace, reconciliation
+	for b := range deck.NumCards {
+		out := Pair("Self", spread.Draw{Card: peace}, draw(d, byte(b), true))
+		if strings.Contains(out, ": peace.") || strings.Contains(out, " peace ") {
+			t.Fatalf("used the card's own name as its meaning: %q", out)
+		}
+	}
+}

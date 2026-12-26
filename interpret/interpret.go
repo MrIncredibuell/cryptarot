@@ -1,9 +1,15 @@
 // Package interpret writes short, plausible interpretations for card pairs.
 //
 // A pair is an upright "aspect" card followed by a reversed "shadow" card.
-// Each position has several sentence templates. The template, and which of
-// each card's meanings fills it, are chosen from the position and the two
-// cards, so a given pair in a given position always reads the same way.
+// An interpretation is usually two sentences, one about each card, drawn
+// from per-position pools that are designed to combine freely. Five aspect
+// sentences and five shadow sentences give 25 readings per position from 10
+// lines of content. A few "whole" templates cover both cards in a single
+// sentence.
+//
+// Every choice (sentences and which of each card's meanings to use) comes from
+// a hash of the position and the two cards, so a given pair in a given
+// position always reads the same way.
 package interpret
 
 import (
@@ -21,90 +27,248 @@ import (
 //	{a} {s}   one aspect upright / shadow reversed meaning
 //	{a^} {s^} the same meaning, capitalized (for the start of a sentence)
 //
-// Templates should treat meanings as keyword-style noun phrases and avoid
-// making them the subject of a verb ("thorns is..." breaks for plurals).
-var templates = map[string][]string{
+// Writing guide. Meanings are keyword-style phrases ("crash", "the pack",
+// "cold feet", "a rigged game"), so the safest slots:
+//   - follow a colon: "...the reversed {S} card: {s}."
+//   - follow "of", "toward", "with", "about": "a trace of {s}".
+//   - are the subject of a past-tense or modal verb ("{a} shaped", "{a} may"),
+//     which reads fine whether the meaning is singular or plural.
+//
+// Avoid present-tense verbs after a meaning ("{s} is...") and slots where a
+// bare noun needs an article ("you face {s}" with "crash").
+//
+// Aspect sentences must make sense before any shadow sentence of the same
+// position, and vice versa. They may refer back with "it" only to the aspect
+// as a whole.
+type pool struct {
+	Aspect []string // use {A}, {a}
+	Shadow []string // use {S}, {s}
+	Whole  []string // use both; a complete interpretation on its own
+}
+
+var positions = map[string]pool{
 	"Present": {
-		"Right now, everything turns on {a}. Yet the reversed {S} card hints at {s} beneath the surface.",
-		"The {A} card puts {a} at the heart of the matter. Watch for {s}; the reversed {S} card says it is close at hand.",
-		"The current running through this moment is {a}. Its shadow is {s}, so don't let it take hold.",
+		Aspect: []string{
+			"Right now, everything turns on {a}.",
+			"The {A} card sits at the heart of the matter, speaking of {a}.",
+			"The present moment is colored by the {A} card: {a}.",
+			"What matters most today is a question of {a}.",
+			"At the center of things stands the {A} card, and with it, {a}.",
+		},
+		Shadow: []string{
+			"Yet the reversed {S} card hints at {s} beneath the surface.",
+			"Watch for signs of {s}.",
+			"Underneath it all, there is a current of {s}.",
+			"Don't let any hint of {s} take root.",
+			"Something less welcome stirs as well: {s}.",
+		},
+		Whole: []string{
+			"The present is a tug-of-war between the {A} card and the reversed {S} card: {a} on one side, {s} on the other.",
+		},
 	},
 	"Challenge": {
-		"What crosses you is {a}, a force that can help or hinder. Left unchecked, it curdles into {s}.",
-		"Your obstacle wears the face of the {A} card: {a}. Getting past it means facing {s} head-on.",
-		"The challenge is to embrace {a} without sliding into {s}.",
+		Aspect: []string{
+			"What crosses you is {a}, a force that can help or hinder.",
+			"Your obstacle wears the face of the {A} card: {a}.",
+			"The trouble here grows out of {a}, perhaps more of it than you can handle.",
+			"Standing in your way is the {A} card, and with it, {a}.",
+			"The challenge is knowing what to do with {a}.",
+		},
+		Shadow: []string{
+			"Left unchecked, it could curdle into {s}.",
+			"The trap to avoid is shown by the reversed {S} card: {s}.",
+			"Mishandled, it could lead you toward {s}.",
+			"Getting past it means confronting a pull toward {s}.",
+			"The reversed {S} card shows how it could go wrong: {s}.",
+		},
+		Whole: []string{
+			"The challenge is to embrace {a} without sliding into {s}.",
+		},
 	},
 	"Foundation": {
-		"Beneath this question lies {a}, the root everything else grows from. But that root is tangled with {s}, deeper than you might think.",
-		"The {A} card forms the foundation here, speaking of {a}. Its reversed partner hints at {s}, planted long ago.",
-		"At bottom, this is about {a}. Beneath it lingers a trace of {s}, shaping more than you realize.",
+		Aspect: []string{
+			"Beneath this question lies {a}, the root everything else grows from.",
+			"The {A} card forms the foundation here, speaking of {a}.",
+			"At bottom, this is about {a}.",
+			"Everything here was built on a bedrock of {a}.",
+			"Dig deep enough and you will find the {A} card: {a}.",
+		},
+		Shadow: []string{
+			"But it is tangled up with {s}, deeper than you might think.",
+			"The reversed {S} card hints at something planted long ago: {s}.",
+			"Beneath it lingers a trace of {s}, shaping more than you realize.",
+			"There are cracks, though, and they point toward {s}.",
+			"Hidden deeper still is the reversed {S} card: {s}.",
+		},
 	},
 	"Past": {
-		"Behind you lies a time of {a}. What it left behind was {s}, and that still echoes.",
-		"The {A} card marks your past with {a}. You may still be carrying {s} from those days.",
-		"Recently, {a} shaped your path. Its shadow, {s}, is fading now, or should be.",
+		Aspect: []string{
+			"Behind you lies a time of {a}.",
+			"The {A} card marks your past with {a}.",
+			"Recently, {a} shaped your path.",
+			"Not long ago, the {A} card held sway: {a}.",
+			"Your story so far has been one of {a}.",
+		},
+		Shadow: []string{
+			"It left a mark, too, in the form of {s}.",
+			"You may still be carrying a measure of {s} from those days.",
+			"Its shadow, {s}, has begun to fade, or should.",
+			"The reversed {S} card names the price you paid: {s}.",
+			"Not all of it was kind; the reversed {S} card recalls {s}.",
+		},
+		Whole: []string{
+			"Your past holds both {a} and {s}; the {A} card and the reversed {S} card were dealt together for a reason.",
+		},
 	},
 	"Potential": {
-		"At its best, this could become {a}. Aim for it, but know that the price of overreaching is {s}.",
-		"The {A} card crowns the reading with {a}, the highest outcome within reach. The reversed {S} card warns against {s}.",
-		"What you are reaching for is {a}. Keep {s} out of the picture and it is yours to claim.",
+		Aspect: []string{
+			"At its best, this could become a story of {a}.",
+			"The {A} card crowns the reading with {a}, the highest outcome within reach.",
+			"What you are reaching for is {a}.",
+			"If all goes well, {a} could be yours.",
+			"The brightest possibility here is the {A} card: {a}.",
+		},
+		Shadow: []string{
+			"Aim for it, but know the price of overreaching: {s}.",
+			"The reversed {S} card warns against {s}.",
+			"Keep any trace of {s} out of the picture and it is yours to claim.",
+			"Chase it too hard, though, and you may find {s} instead.",
+			"The shadow side of that promise is {s}.",
+		},
 	},
 	"Near Future": {
-		"Soon, expect a turn toward {a}. It may come tangled up with {s}, so meet it with open eyes.",
-		"The {A} card is next on the road, bringing {a}. Close behind it, the reversed {S} card hints at {s}.",
-		"In the days ahead, look for {a}. How you handle {s} will decide whether it stays.",
+		Aspect: []string{
+			"Soon, expect a turn toward {a}.",
+			"The {A} card is next on the road, bringing {a}.",
+			"In the days ahead, look for {a}.",
+			"Something is coming, and it carries the mark of {a}.",
+			"Just around the corner waits the {A} card: {a}.",
+		},
+		Shadow: []string{
+			"It may come tangled up with {s}, so meet it with open eyes.",
+			"Close behind it, the reversed {S} card hints at {s}.",
+			"How you handle any hint of {s} will decide whether it stays.",
+			"Be ready for {s}, too; the two often travel together.",
+			"Beware the reversed {S} card on its heels: {s}.",
+		},
 	},
 	"Self": {
-		"You bring {a} to this question, whether you know it or not. Be honest about any pull toward {s}, too.",
-		"The {A} card reflects you: {a}. Its reversed partner is the part of you inclined toward {s}.",
-		"Your strength here is {a}. Your blind spot is {s}.",
+		Aspect: []string{
+			"You bring {a} to this question, whether you know it or not.",
+			"The {A} card reflects you: {a}.",
+			"Your strength here is {a}.",
+			"Others see {a} in you, even when you don't.",
+			"In this matter, you embody the {A} card: {a}.",
+		},
+		Shadow: []string{
+			"Be honest about any pull toward {s}, too.",
+			"The reversed {S} card is the part of you inclined toward {s}.",
+			"Your blind spot is a tendency toward {s}.",
+			"The reversed {S} card shows what you'd rather not admit: {s}.",
+			"Your shadow self leans toward {s}.",
+		},
 	},
 	"Environment": {
-		"The people and forces around you carry {a}. Not all of it is friendly; some of it is {s}.",
-		"Your surroundings are colored by the {A} card: {a}. Someone nearby may be bringing {s}.",
-		"Around you, there is a feeling of {a} in the air. Watch for {s} in the company you keep.",
+		Aspect: []string{
+			"The people and forces around you carry {a}.",
+			"Your surroundings are colored by the {A} card: {a}.",
+			"Around you, there is a feeling of {a} in the air.",
+			"Those closest to you bring a measure of {a}.",
+			"The world around this question leans toward {a}.",
+		},
+		Shadow: []string{
+			"Not all of it is friendly; some of it carries {s}.",
+			"Someone nearby may bring a touch of {s}.",
+			"Watch for signs of {s} in the company you keep.",
+			"At the edges, the reversed {S} card warns of {s}.",
+			"Some of that energy could sour into {s}.",
+		},
 	},
 	"Hopes & Fears": {
-		"You hope for {a}, and you fear {s}. Often they are two sides of the same coin.",
-		"The {A} card speaks to your hopes: {a}. The reversed {S} card names the fear behind them: {s}.",
-		"Part of you longs for {a}. Another part dreads {s}, and that dread may be steering you.",
+		Aspect: []string{
+			"The {A} card speaks to your hopes: {a}.",
+			"Part of you longs for {a}.",
+			"Deep down, you are wishing for {a}.",
+			"What you want most here is the promise of the {A} card: {a}.",
+			"You hope this leads toward {a}.",
+		},
+		Shadow: []string{
+			"What you fear, though, is {s}.",
+			"The reversed {S} card names the fear behind that hope: {s}.",
+			"Beneath that hope sits a fear of {s}, and it may be steering you.",
+			"Yet you dread any hint of {s}; often the two are sides of the same coin.",
+			"The fear that shadows it is {s}.",
+		},
+		Whole: []string{
+			"You hope for {a} and fear {s}, and the two may be closer than you think.",
+		},
 	},
 	"Outcome": {
-		"If things continue as they are, this ends in {a}. What you must finally let go of is {s}.",
-		"The {A} card closes the reading with {a}. Only {s}, the shadow it casts, stands between you and that ending.",
-		"All of this points toward {a}. Make peace with {s} and the outcome is yours.",
+		Aspect: []string{
+			"If things continue as they are, this ends in {a}.",
+			"The {A} card closes the reading with {a}.",
+			"All of this points toward {a}.",
+			"Where this road leads is the {A} card: {a}.",
+			"In the end, the {A} card promises {a}.",
+		},
+		Shadow: []string{
+			"What you must finally let go of is {s}.",
+			"Only one thing stands in the way: {s}.",
+			"Make peace with {s} and the outcome is yours.",
+			"The reversed {S} card is the last hurdle: {s}.",
+			"The final warning comes from the reversed {S} card: {s}.",
+		},
 	},
 }
 
-// fallback is used for positions without their own templates.
-var fallback = []string{
-	"The {A} card brings {a} into play here. The reversed {S} card adds a note of {s}.",
-	"Here, {a} is the theme, shadowed by {s}.",
-	"Look to {a} in this position, and be wary of {s}.",
+// sharedShadow lines suit any position; they are mixed into every pool for
+// extra variety at no per-position cost.
+var sharedShadow = []string{
+	"Reversed, the {S} card adds a warning: {s}.",
+	"The reversed {S} card casts its shadow here: {s}.",
+}
+
+// fallback is used for positions without their own pool.
+var fallback = pool{
+	Aspect: []string{
+		"The {A} card brings {a} into play here.",
+		"Here, the theme is {a}.",
+		"Look to the {A} card in this position: {a}.",
+	},
 }
 
 // HasTemplates reports whether position has its own templates (rather than
 // using the generic fallback).
 func HasTemplates(position string) bool {
-	_, ok := templates[position]
+	_, ok := positions[position]
 	return ok
 }
 
 // Pair interprets an aspect/shadow pair dealt to position.
 func Pair(position string, aspect, shadow spread.Draw) string {
-	ts, ok := templates[position]
+	p, ok := positions[position]
 	if !ok {
-		ts = fallback
+		p = fallback
 	}
+	shadows := append(append([]string(nil), p.Shadow...), sharedShadow...)
 
 	h := fnv.New64a()
 	h.Write([]byte(position))
 	h.Write([]byte{0, aspect.Value, shadow.Value})
-	seed := h.Sum64()
+	seed := mix(h.Sum64())
 
-	t := ts[seed%uint64(len(ts))]
-	am := pick(aspect.Meanings(), seed>>16)
-	sm := pick(shadow.Meanings(), seed>>32)
+	var t string
+	pairs := uint64(len(p.Aspect) * len(shadows))
+	n := seed % (pairs + uint64(len(p.Whole)))
+	if n < pairs {
+		t = p.Aspect[n/uint64(len(shadows))] + " " + shadows[n%uint64(len(shadows))]
+	} else {
+		t = p.Whole[n-pairs]
+	}
+
+	seed = mix(seed)
+	am := pick(aspect.Meanings(), aspect.Name, seed)
+	sm := pick(shadow.Meanings(), shadow.Name, seed>>32)
 
 	return strings.NewReplacer(
 		"{A}", aspect.Name,
@@ -125,11 +289,33 @@ func Group(g spread.Group) (string, bool) {
 	return Pair(g.Position, g.Cards[0], g.Cards[1]), true
 }
 
-func pick(ms []string, n uint64) string {
-	if len(ms) == 0 {
+// mix is the splitmix64 finalizer; it spreads FNV's output so every bit of
+// the seed is usable for independent choices.
+func mix(x uint64) uint64 {
+	x ^= x >> 30
+	x *= 0xbf58476d1ce4e5b9
+	x ^= x >> 27
+	x *= 0x94d049bb133111eb
+	x ^= x >> 31
+	return x
+}
+
+// pick chooses one of ms, avoiding a meaning that just repeats the card's
+// name ("the Peace card: peace") when there is an alternative.
+func pick(ms []string, name string, n uint64) string {
+	var usable []string
+	for _, m := range ms {
+		if !strings.EqualFold(m, name) {
+			usable = append(usable, m)
+		}
+	}
+	if len(usable) == 0 {
+		usable = ms
+	}
+	if len(usable) == 0 {
 		return ""
 	}
-	return ms[n%uint64(len(ms))]
+	return usable[n%uint64(len(usable))]
 }
 
 func capitalize(s string) string {
