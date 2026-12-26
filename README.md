@@ -7,6 +7,10 @@ symbolic "cards". Each card is a simple idea (a King, a Storm, a Key) with
 several upright and reversed meanings. The same input always gives the same
 reading, and the reading is yours to interpret.
 
+> Cryptarot is for fun. The "crypto" is a hash function, not security or
+> cryptocurrency, and short readings make poor fingerprints: the 4-card
+> `single` spread is only 32 bits.
+
 ```
 $ cryptarot "will it rain tomorrow?"
 Past, Present, Future  (deck: classic)
@@ -112,7 +116,7 @@ cmd/cryptarot/   the CLI
 
 ## Development
 
-Requires Go 1.27+.
+Requires Go 1.24+.
 
 ```
 go test ./...
@@ -120,3 +124,7 @@ go test ./...
 
 The `deck` tests validate every built-in deck, so run them after editing a
 `.deck` file. Errors report line numbers.
+
+## License
+
+[MIT](LICENSE) © Joseph Buell
