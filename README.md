@@ -89,6 +89,11 @@ A **spread** names its positions and sets how many bytes are hashed:
 | `three`  | Past, Present, Future (default) | 3 × 4        | 12    |
 | `cross`  | Celtic Cross                    | 10 × 2       | 20    |
 
+Pair spreads like `cross` also get a short written interpretation for each
+position, built from the position and the two cards' meanings. The same pair
+in the same position always reads the same way. Turn it off with
+`-interpret=false`.
+
 Input is hashed with SHAKE256 to exactly the spread's size. The spread name is
 mixed into the hash, so each spread gives an independent reading of the same
 input.
@@ -101,6 +106,7 @@ deck/            deck format, parser and validation
   decks/         built-in deck files (classic.deck)
 codec/           lossless bytes <-> cards
 spread/          spreads, groups, roles and reversal
+interpret/       written interpretations for card pairs
 cmd/cryptarot/   the CLI
 ```
 

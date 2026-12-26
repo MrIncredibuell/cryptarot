@@ -17,6 +17,7 @@ import (
 
 	"github.com/MrIncredibuell/cryptarot"
 	"github.com/MrIncredibuell/cryptarot/deck"
+	"github.com/MrIncredibuell/cryptarot/interpret"
 	"github.com/MrIncredibuell/cryptarot/spread"
 )
 
@@ -38,6 +39,7 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	showHex := fs.Bool("hex", false, "also print the hashed bytes in hex")
 	raw := fs.Bool("raw", false, "hash stdin exactly, without trimming a trailing newline")
 	list := fs.Bool("list", false, "list built-in spreads and decks, then exit")
+	interpretOn := fs.Bool("interpret", true, "add a written interpretation for each pair (e.g. in the cross spread)")
 	if err := fs.Parse(args); err != nil {
 		if err == flag.ErrHelp {
 			return 0
@@ -85,7 +87,7 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	if *short {
 		fmt.Fprintln(stdout, r.Short())
 	} else {
-		printReading(stdout, r)
+		printReading(stdout, r, *interpretOn)
 	}
 	if *showHex {
 		fmt.Fprintln(stdout, hex.EncodeToString(r.Bytes()))
@@ -102,7 +104,7 @@ func loadDeck(name string) (*deck.Deck, error) {
 	return deck.Builtin(name)
 }
 
-func printReading(w io.Writer, r spread.Reading) {
+func printReading(w io.Writer, r spread.Reading, withInterpretation bool) {
 	nameWidth := 0
 	for _, g := range r.Groups {
 		for _, c := range g.Cards {
@@ -118,7 +120,36 @@ func printReading(w io.Writer, r spread.Reading) {
 			fmt.Fprintf(w, "  %-8s %s  %s%s  %s\n",
 				c.Role, c.Symbol, label, pad, strings.Join(c.Meanings(), " · "))
 		}
+		if !withInterpretation {
+			continue
+		}
+		if text, ok := interpret.Group(g); ok {
+			fmt.Fprintln(w)
+			for _, line := range wrap(text, 72) {
+				fmt.Fprintf(w, "  %s\n", line)
+			}
+		}
 	}
+}
+
+// wrap breaks text into lines of at most width runes, splitting on spaces.
+func wrap(text string, width int) []string {
+	var lines []string
+	var cur strings.Builder
+	for _, word := range strings.Fields(text) {
+		if cur.Len() > 0 && utf8.RuneCountInString(cur.String())+1+utf8.RuneCountInString(word) > width {
+			lines = append(lines, cur.String())
+			cur.Reset()
+		}
+		if cur.Len() > 0 {
+			cur.WriteByte(' ')
+		}
+		cur.WriteString(word)
+	}
+	if cur.Len() > 0 {
+		lines = append(lines, cur.String())
+	}
+	return lines
 }
 
 func cardLabel(c spread.Draw) string {

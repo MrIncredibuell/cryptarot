@@ -55,3 +55,16 @@ func TestList(t *testing.T) {
 		t.Errorf("list: code %d\n%s", code, out)
 	}
 }
+
+func TestCrossInterpretation(t *testing.T) {
+	with, _, _ := runCLI(t, "", "-spread", "cross", "question")
+	without, _, _ := runCLI(t, "", "-spread", "cross", "-interpret=false", "question")
+	if len(with) <= len(without) {
+		t.Errorf("interpretation not added:\n%s", with)
+	}
+	three, _, _ := runCLI(t, "", "-spread", "three", "question")
+	threeOff, _, _ := runCLI(t, "", "-spread", "three", "-interpret=false", "question")
+	if three != threeOff {
+		t.Error("quad spreads should not have interpretations yet")
+	}
+}
