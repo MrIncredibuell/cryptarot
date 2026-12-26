@@ -120,3 +120,4 @@ each batch covered.
 | Batch | Covers                                                                    | Lines |
 |-------|---------------------------------------------------------------------------|------:|
 | 1     | curated: Sun/Moon, King/Queen, Hero/Villain, Fire/Water, Spring/Winter, Rose/Wilted Rose, Key/Chest, Door/Wall, Angel/Devil, Fool/Death, all positions | 100 |
+| 2     | self tier, Present: People through Astrology (0x00–0x7F) | 128 |
