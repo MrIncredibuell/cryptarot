@@ -117,9 +117,54 @@ cmd/cryptarot/   the CLI
 
 ## Pull request readings
 
-Every pull request gets a Celtic Cross reading for its head commit, posted as
-a comment by [`.github/workflows/reading.yml`](.github/workflows/reading.yml)
-and updated on each push.
+Cryptarot is also a GitHub Action that comments a reading of each pull
+request's head commit, and updates the comment on every push. This repository
+uses it on its own PRs.
+
+To add it to your repository, create `.github/workflows/cryptarot.yml`:
+
+```yaml
+name: cryptarot
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  reading:
+    # PRs from forks get a read-only token and can't comment.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: MrIncredibuell/cryptarot@v0.1.0
+```
+
+Options (all optional):
+
+```yaml
+      - uses: MrIncredibuell/cryptarot@v0.1.0
+        with:
+          spread: three          # single, three or cross (default)
+          deck: classic          # or a path to a .deck file in your repo*
+          github-token: ${{ secrets.MY_TOKEN }}  # default: the workflow token
+```
+
+\* To use a custom deck file, add `- uses: actions/checkout@v4` before the
+cryptarot step so the file is available.
+
+Notes:
+
+- **No setup or binaries needed.** The action builds cryptarot from the
+  version you pin (`@v0.1.0`), which takes a few seconds. For extra supply-chain
+  safety, pin a full commit SHA instead of a tag.
+- **Readings for PRs from forks.** Use `on: pull_request_target` instead and
+  drop the `if:` line. This is safe *with this action alone* because it never
+  runs code from the PR. Don't add a step that checks out or runs the PR's
+  code in the same job.
+- The reading is deterministic: the same commit always gets the same reading.
 
 ## Development
 

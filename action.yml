@@ -1,0 +1,64 @@
+name: Cryptarot reading
+description: Comment a tarot-style reading of each pull request's head commit
+author: Joseph Buell
+branding:
+  icon: moon
+  color: purple
+
+inputs:
+  spread:
+    description: Spread to deal (single, three or cross).
+    default: cross
+  deck:
+    description: >-
+      Built-in deck name, or a path to a .deck file in your repository (check
+      out your repository first if you use a path).
+    default: classic
+  github-token:
+    description: Token used to post the comment. Needs pull-requests write.
+    default: ${{ github.token }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-go@v5
+      with:
+        go-version-file: ${{ github.action_path }}/go.mod
+        cache: false
+
+    - name: Deal the reading
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        SPREAD: ${{ inputs.spread }}
+        DECK: ${{ inputs.deck }}
+      run: |
+        if [ -z "$HEAD_SHA" ]; then
+          echo "::error::cryptarot only runs on pull_request or pull_request_target events"
+          exit 1
+        fi
+        # Build from the action's own source, i.e. the version the caller pinned.
+        (cd "$ACTION_PATH" && go build -o "$RUNNER_TEMP/cryptarot" ./cmd/cryptarot)
+        {
+          echo "<!-- cryptarot-reading -->"
+          echo "### 🔮 A reading for \`${HEAD_SHA:0:7}\`"
+          echo
+          "$RUNNER_TEMP/cryptarot" -format markdown -spread "$SPREAD" -deck "$DECK" "$HEAD_SHA"
+          echo "<sub>Dealt by [cryptarot](https://github.com/MrIncredibuell/cryptarot) from the head commit \`$HEAD_SHA\`. The reading changes with every push. For entertainment only.</sub>"
+        } > "$RUNNER_TEMP/reading.md"
+
+    - name: Post or update the comment
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        REPO: ${{ github.repository }}
+        PR: ${{ github.event.pull_request.number }}
+      run: |
+        id=$(gh api "repos/$REPO/issues/$PR/comments" --paginate \
+          --jq '[.[] | select(.body | startswith("<!-- cryptarot-reading -->"))][0].id // empty')
+        if [ -n "$id" ]; then
+          gh api -X PATCH "repos/$REPO/issues/comments/$id" -F body=@"$RUNNER_TEMP/reading.md" > /dev/null
+        else
+          gh api -X POST "repos/$REPO/issues/$PR/comments" -F body=@"$RUNNER_TEMP/reading.md" > /dev/null
+        fi
