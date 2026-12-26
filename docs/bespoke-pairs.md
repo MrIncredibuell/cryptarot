@@ -142,3 +142,4 @@ each batch covered.
 | 19     | self tier, Hopes & Fears: Alchemy through Signs (0x80–0xFF) | 128 |
 | 20     | self tier, Outcome: People through Astrology (0x00–0x7F) | 128 |
 | 21     | self tier, Outcome: Alchemy through Signs (0x80–0xFF) | 128 |
+| —     | polish: rewrote 118 self lines (Challenge 52, Present 25, Near Future 20, Foundation 11, others 10) that were too thin | 118 |
