@@ -8,12 +8,32 @@ several upright and reversed meanings. The same input always gives the same
 reading, and the reading is yours to interpret.
 
 ```
-$ echo "hello world" | cryptarot
-⛈️ 🌹 🤴 😈↓
-Storm · Rose · King · Devil (reversed)
+$ cryptarot "will it rain tomorrow?"
+Past, Present, Future  (deck: classic)
+
+PAST
+  setting  🛖  Hut           simplicity · humility
+  subject  🏛️  Temple        tradition · sanctuary
+  action   ⚜️  Fleur-de-lis  heraldry · purity
+  shadow   🩰  Dance ↓       stumble · out of step
+...
 ```
 
-*(Illustrative. The CLI doesn't exist yet.)*
+## Usage
+
+```
+go install github.com/MrIncredibuell/cryptarot/cmd/cryptarot@latest
+
+cryptarot "your question"            # hash the arguments
+echo "your question" | cryptarot     # or stdin (one trailing newline is trimmed)
+cryptarot -spread cross "..."        # choose a spread
+cryptarot -short "..."               # symbols only: 🛖🏛️⚜️🩰↓  ...
+cryptarot -deck my.deck "..."        # use a custom deck file
+cryptarot -list                      # list spreads and decks
+```
+
+Other flags: `-hex` prints the hashed bytes, and `-raw` hashes stdin exactly
+as given.
 
 ## The deck
 
@@ -58,17 +78,31 @@ Cards are dealt in **groups** (pairs or quads) that are read together. The
 position in the group, not from an extra bit, so the byte encoding stays
 simple and reversible.
 
-A **spread** names its positions (e.g. past / present / future) and sets how
-many bytes are hashed. Short spreads give short readings.
+Each card in a group has a role: **setting, subject, action, shadow** for
+quads, or **aspect, shadow** for pairs. The shadow is always the reversed card.
+
+A **spread** names its positions and sets how many bytes are hashed:
+
+| Spread   | Positions                       | Cards        | Bytes |
+|----------|---------------------------------|--------------|-------|
+| `single` | Reading                         | 1 × 4        | 4     |
+| `three`  | Past, Present, Future (default) | 3 × 4        | 12    |
+| `cross`  | Celtic Cross                    | 10 × 2       | 20    |
+
+Input is hashed with SHAKE256 to exactly the spread's size. The spread name is
+mixed into the hash, so each spread gives an independent reading of the same
+input.
 
 ## Layout
 
 ```
+cryptarot.go     Hash + Read: input → SHAKE256 → reading
 deck/            deck format, parser and validation
   decks/         built-in deck files (classic.deck)
+codec/           lossless bytes <-> cards
+spread/          spreads, groups, roles and reversal
+cmd/cryptarot/   the CLI
 ```
-
-More packages (codec, spreads, CLI) will be added as phase one progresses.
 
 ## Development
 

@@ -1,0 +1,153 @@
+// Command cryptarot hashes its input and deals the result as a tarot-style
+// reading.
+//
+//	cryptarot "will it rain tomorrow?"
+//	echo "hello world" | cryptarot -spread cross
+package main
+
+import (
+	"bytes"
+	"encoding/hex"
+	"flag"
+	"fmt"
+	"io"
+	"os"
+	"strings"
+	"unicode/utf8"
+
+	"github.com/MrIncredibuell/cryptarot"
+	"github.com/MrIncredibuell/cryptarot/deck"
+	"github.com/MrIncredibuell/cryptarot/spread"
+)
+
+func main() {
+	os.Exit(run(os.Args[1:], os.Stdin, os.Stdout, os.Stderr))
+}
+
+func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
+	fs := flag.NewFlagSet("cryptarot", flag.ContinueOnError)
+	fs.SetOutput(stderr)
+	fs.Usage = func() {
+		fmt.Fprintf(stderr, "Usage: cryptarot [flags] [text...]\n\n")
+		fmt.Fprintf(stderr, "Hashes text (or stdin, if no text is given) and deals a reading.\n\n")
+		fs.PrintDefaults()
+	}
+	spreadName := fs.String("spread", spread.DefaultName, "spread to deal (see -list)")
+	deckName := fs.String("deck", deck.DefaultName, "built-in deck name, or path to a .deck file")
+	short := fs.Bool("short", false, "print symbols only")
+	showHex := fs.Bool("hex", false, "also print the hashed bytes in hex")
+	raw := fs.Bool("raw", false, "hash stdin exactly, without trimming a trailing newline")
+	list := fs.Bool("list", false, "list built-in spreads and decks, then exit")
+	if err := fs.Parse(args); err != nil {
+		if err == flag.ErrHelp {
+			return 0
+		}
+		return 2
+	}
+
+	if *list {
+		printList(stdout)
+		return 0
+	}
+
+	s, err := spread.Builtin(*spreadName)
+	if err != nil {
+		fmt.Fprintln(stderr, "cryptarot:", err)
+		return 2
+	}
+	d, err := loadDeck(*deckName)
+	if err != nil {
+		fmt.Fprintln(stderr, "cryptarot:", err)
+		return 1
+	}
+
+	var input []byte
+	if fs.NArg() > 0 {
+		input = []byte(strings.Join(fs.Args(), " "))
+	} else {
+		input, err = io.ReadAll(stdin)
+		if err != nil {
+			fmt.Fprintln(stderr, "cryptarot: reading stdin:", err)
+			return 1
+		}
+		if !*raw {
+			input = bytes.TrimSuffix(input, []byte("\n"))
+			input = bytes.TrimSuffix(input, []byte("\r"))
+		}
+	}
+
+	r, err := cryptarot.Read(input, s, d)
+	if err != nil {
+		fmt.Fprintln(stderr, "cryptarot:", err)
+		return 1
+	}
+
+	if *short {
+		fmt.Fprintln(stdout, r.Short())
+	} else {
+		printReading(stdout, r)
+	}
+	if *showHex {
+		fmt.Fprintln(stdout, hex.EncodeToString(r.Bytes()))
+	}
+	return 0
+}
+
+// loadDeck treats name as a file path if it looks like one, otherwise as a
+// built-in deck name.
+func loadDeck(name string) (*deck.Deck, error) {
+	if strings.ContainsAny(name, `/\`) || strings.HasSuffix(name, ".deck") {
+		return deck.Load(name)
+	}
+	return deck.Builtin(name)
+}
+
+func printReading(w io.Writer, r spread.Reading) {
+	nameWidth := 0
+	for _, g := range r.Groups {
+		for _, c := range g.Cards {
+			nameWidth = max(nameWidth, utf8.RuneCountInString(cardLabel(c)))
+		}
+	}
+	fmt.Fprintf(w, "%s  (deck: %s)\n", r.Spread.Title, r.Deck)
+	for _, g := range r.Groups {
+		fmt.Fprintf(w, "\n%s\n", strings.ToUpper(g.Position))
+		for _, c := range g.Cards {
+			label := cardLabel(c)
+			pad := strings.Repeat(" ", nameWidth-utf8.RuneCountInString(label))
+			fmt.Fprintf(w, "  %-8s %s  %s%s  %s\n",
+				c.Role, c.Symbol, label, pad, strings.Join(c.Meanings(), " · "))
+		}
+	}
+}
+
+func cardLabel(c spread.Draw) string {
+	if c.Reversed {
+		return c.Name + " " + spread.ReversedMark
+	}
+	return c.Name
+}
+
+func printList(w io.Writer) {
+	fmt.Fprintln(w, "Spreads:")
+	for _, s := range spread.Builtins() {
+		def := ""
+		if s.Name == spread.DefaultName {
+			def = " (default)"
+		}
+		positions := "positions"
+		if len(s.Positions) == 1 {
+			positions = "position"
+		}
+		fmt.Fprintf(w, "  %-8s %s: %d %s × %d cards%s\n",
+			s.Name, s.Title, len(s.Positions), positions, s.GroupSize, def)
+	}
+	fmt.Fprintln(w, "\nDecks:")
+	for _, n := range deck.BuiltinNames() {
+		def := ""
+		if n == deck.DefaultName {
+			def = " (default)"
+		}
+		fmt.Fprintf(w, "  %s%s\n", n, def)
+	}
+}
