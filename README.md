@@ -69,3 +69,14 @@ deck/            deck format, parser and validation
 ```
 
 More packages (codec, spreads, CLI) will be added as phase one progresses.
+
+## Development
+
+Requires Go 1.27+.
+
+```
+go test ./...
+```
+
+The `deck` tests validate every built-in deck, so run them after editing a
+`.deck` file. Errors report line numbers.
