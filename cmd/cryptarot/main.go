@@ -35,7 +35,8 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	}
 	spreadName := fs.String("spread", spread.DefaultName, "spread to deal (see -list)")
 	deckName := fs.String("deck", deck.DefaultName, "built-in deck name, or path to a .deck file")
-	short := fs.Bool("short", false, "print symbols only")
+	format := fs.String("format", "text", "output format: text, short (symbols only) or markdown")
+	short := fs.Bool("short", false, "shorthand for -format short")
 	showHex := fs.Bool("hex", false, "also print the hashed bytes in hex")
 	raw := fs.Bool("raw", false, "hash stdin exactly, without trimming a trailing newline")
 	list := fs.Bool("list", false, "list built-in spreads and decks, then exit")
@@ -50,6 +51,15 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	if *list {
 		printList(stdout)
 		return 0
+	}
+	if *short {
+		*format = "short"
+	}
+	switch *format {
+	case "text", "short", "markdown":
+	default:
+		fmt.Fprintf(stderr, "cryptarot: unknown format %q (want text, short or markdown)\n", *format)
+		return 2
 	}
 
 	s, err := spread.Builtin(*spreadName)
@@ -84,9 +94,12 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 		return 1
 	}
 
-	if *short {
+	switch *format {
+	case "short":
 		fmt.Fprintln(stdout, r.Short())
-	} else {
+	case "markdown":
+		printMarkdown(stdout, r, *interpretOn)
+	default:
 		printReading(stdout, r, *interpretOn)
 	}
 	if *showHex {

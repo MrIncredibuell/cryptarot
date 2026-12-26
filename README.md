@@ -32,6 +32,7 @@ cryptarot "your question"            # hash the arguments
 echo "your question" | cryptarot     # or stdin (one trailing newline is trimmed)
 cryptarot -spread cross "..."        # choose a spread
 cryptarot -short "..."               # symbols only: 🛖🏛️⚜️🩰↓  ...
+cryptarot -format markdown "..."     # Markdown, with a diagram for the cross
 cryptarot -deck my.deck "..."        # use a custom deck file
 cryptarot -list                      # list spreads and decks
 ```
@@ -113,6 +114,12 @@ spread/          spreads, groups, roles and reversal
 interpret/       written interpretations for card pairs
 cmd/cryptarot/   the CLI
 ```
+
+## Pull request readings
+
+Every pull request gets a Celtic Cross reading for its head commit, posted as
+a comment by [`.github/workflows/reading.yml`](.github/workflows/reading.yml)
+and updated on each push.
 
 ## Development
 
