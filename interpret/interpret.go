@@ -10,6 +10,9 @@
 // Every choice (sentences and which of each card's meanings to use) comes from
 // a hash of the position and the two cards, so a given pair in a given
 // position always reads the same way.
+//
+// A deck may also supply bespoke, hand-written interpretations for some or
+// all pairs (see deck.Deck.WithPairs); those replace the generated ones.
 package interpret
 
 import (
@@ -18,6 +21,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
+	"github.com/MrIncredibuell/cryptarot/deck"
 	"github.com/MrIncredibuell/cryptarot/spread"
 )
 
@@ -244,26 +248,18 @@ func HasTemplates(position string) bool {
 	return ok
 }
 
-// Pair interprets an aspect/shadow pair dealt to position.
-func Pair(position string, aspect, shadow spread.Draw) string {
-	p, ok := positions[position]
-	if !ok {
-		p = fallback
-	}
-	shadows := append(append([]string(nil), p.Shadow...), sharedShadow...)
-
+// Pair interprets an aspect/shadow pair dealt to position. If deck d (which
+// may be nil) has a bespoke interpretation of the pair, that is used;
+// otherwise one is generated from the position's templates.
+func Pair(d *deck.Deck, position string, aspect, shadow spread.Draw) string {
 	h := fnv.New64a()
 	h.Write([]byte(position))
 	h.Write([]byte{0, aspect.Value, shadow.Value})
 	seed := mix(h.Sum64())
 
-	var t string
-	pairs := uint64(len(p.Aspect) * len(shadows))
-	n := seed % (pairs + uint64(len(p.Whole)))
-	if n < pairs {
-		t = p.Aspect[n/uint64(len(shadows))] + " " + shadows[n%uint64(len(shadows))]
-	} else {
-		t = p.Whole[n-pairs]
+	t, ok := d.PairText(position, aspect.Value, shadow.Value)
+	if !ok {
+		t = template(position, seed)
 	}
 
 	seed = mix(seed)
@@ -280,13 +276,30 @@ func Pair(position string, aspect, shadow spread.Draw) string {
 	).Replace(t)
 }
 
-// Group interprets a dealt group. It returns false for groups that aren't
-// pairs, which this package does not yet interpret.
-func Group(g spread.Group) (string, bool) {
+// template picks the generated template for position from seed.
+func template(position string, seed uint64) string {
+	p, ok := positions[position]
+	if !ok {
+		p = fallback
+	}
+	shadows := append(append([]string(nil), p.Shadow...), sharedShadow...)
+
+	pairs := uint64(len(p.Aspect) * len(shadows))
+	n := seed % (pairs + uint64(len(p.Whole)))
+	if n < pairs {
+		return p.Aspect[n/uint64(len(shadows))] + " " + shadows[n%uint64(len(shadows))]
+	}
+	return p.Whole[n-pairs]
+}
+
+// Group interprets a dealt group using deck d's bespoke interpretations, if
+// any (d may be nil). It returns false for groups that aren't pairs, which
+// this package does not yet interpret.
+func Group(d *deck.Deck, g spread.Group) (string, bool) {
 	if len(g.Cards) != 2 {
 		return "", false
 	}
-	return Pair(g.Position, g.Cards[0], g.Cards[1]), true
+	return Pair(d, g.Position, g.Cards[0], g.Cards[1]), true
 }
 
 // mix is the splitmix64 finalizer; it spreads FNV's output so every bit of

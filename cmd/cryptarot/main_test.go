@@ -2,6 +2,8 @@ package main
 
 import (
 	"bytes"
+	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 )
@@ -94,5 +96,20 @@ func TestMarkdownWithoutLayout(t *testing.T) {
 func TestUnknownFormat(t *testing.T) {
 	if _, _, code := runCLI(t, "", "-format", "yaml", "x"); code != 2 {
 		t.Errorf("code %d", code)
+	}
+}
+
+func TestBespokePairPositionTypo(t *testing.T) {
+	dir := t.TempDir()
+	src, err := os.ReadFile("../../deck/decks/classic.deck")
+	if err != nil {
+		t.Fatal(err)
+	}
+	deckPath := filepath.Join(dir, "mine.deck")
+	os.WriteFile(deckPath, src, 0o644)
+	os.WriteFile(filepath.Join(dir, "mine.pairs"), []byte("[Outcomes]\nKing | Storm | typo\n"), 0o644)
+	_, errOut, code := runCLI(t, "", "-deck", deckPath, "-spread", "cross", "x")
+	if code == 0 || !strings.Contains(errOut, `no spread has the position "Outcomes"`) {
+		t.Errorf("exit %d, stderr %q", code, errOut)
 	}
 }

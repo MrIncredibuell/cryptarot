@@ -106,7 +106,7 @@ func view(r spread.Reading) readingView {
 				Meanings: c.Meanings(),
 			}
 		}
-		if text, ok := interpret.Group(g); ok {
+		if text, ok := interpret.Group(deck.Default(), g); ok {
 			gv.Interpretation = text
 		}
 		v.Groups[i] = gv

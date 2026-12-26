@@ -13,7 +13,7 @@ import (
 // DefaultName is the name of the deck returned by Default.
 const DefaultName = "classic"
 
-//go:embed decks/*.deck
+//go:embed decks/*.deck decks/*.pairs
 var builtinFS embed.FS
 
 var (
@@ -21,7 +21,8 @@ var (
 	builtinCache = map[string]*Deck{}
 )
 
-// Builtin returns the embedded deck with the given name (e.g. "classic").
+// Builtin returns the embedded deck with the given name (e.g. "classic"),
+// along with its bespoke pair interpretations, if it has any.
 func Builtin(name string) (*Deck, error) {
 	builtinMu.Lock()
 	defer builtinMu.Unlock()
@@ -36,6 +37,12 @@ func Builtin(name string) (*Deck, error) {
 	d, err := Parse(name, f)
 	if err != nil {
 		return nil, err
+	}
+	if pf, err := builtinFS.Open(path.Join("decks", name+PairsExt)); err == nil {
+		defer pf.Close()
+		if d, err = d.WithPairs(pf); err != nil {
+			return nil, err
+		}
 	}
 	builtinCache[name] = d
 	return d, nil

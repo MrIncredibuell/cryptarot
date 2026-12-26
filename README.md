@@ -99,6 +99,34 @@ position, built from the position and the two cards' meanings. The same pair
 in the same position always reads the same way. Turn it off with
 `-interpret=false`.
 
+### Bespoke pair interpretations
+
+Pairs can also have hand-written interpretations, written per position.
+They go in a `.pairs` file next to the deck, e.g.
+[`deck/decks/classic.pairs`](deck/decks/classic.pairs) or `my.pairs` beside
+`my.deck`, and are loaded automatically. Any pair the file doesn't list is
+still generated from the templates.
+
+```
+[Outcome]
+Sun | Moon | If things continue as they are, this ends in success, out in the open. ...
+[*]
+King | Storm | A ruler who cannot weather the storm is no ruler at all.
+```
+
+Each line under a `[Position]` header applies to that position only. Lines
+under `[*]`, or before any header, apply to every position, and
+position-specific text takes priority. Cards can be given by name or symbol.
+The aspect is upright and the shadow reversed, so `King | Storm` and
+`Storm | King` are different pairs. Interpretations can use the template
+placeholders `{A}` `{S}` (card names) and `{a}` `{s}` (one of each card's
+meanings). The CLI rejects positions that no spread has, so a typo can't be
+silently ignored.
+
+The classic deck's pairs are being written a batch at a time; see
+[`docs/bespoke-pairs.md`](docs/bespoke-pairs.md) for the plan, writing guide
+and the `go run ./tools/pairs` progress tool.
+
 Input is hashed with SHAKE256 to exactly the spread's size. The spread name is
 mixed into the hash, so each spread gives an independent reading of the same
 input.
@@ -108,12 +136,14 @@ input.
 ```
 cryptarot.go     Hash + Read: input → SHAKE256 → reading
 deck/            deck format, parser and validation
-  decks/         built-in deck files (classic.deck)
+  decks/         built-in deck files (classic.deck, classic.pairs)
 codec/           lossless bytes <-> cards
 spread/          spreads, groups, roles and reversal
 interpret/       written interpretations for card pairs
 cmd/cryptarot/   the CLI
 cmd/cryptarot-wasm/  WebAssembly bindings for the web page
+tools/pairs/     progress tool for bespoke pair interpretations
+docs/            plans (bespoke-pairs.md)
 web/             the static web page
 ```
 
@@ -151,6 +181,7 @@ Options (all optional):
         with:
           spread: three          # single, three or cross (default)
           deck: classic          # or a path to a .deck file in your repo*
+                                 # (a .pairs file beside it is used too)
           github-token: ${{ secrets.MY_TOKEN }}  # default: the workflow token
 ```
 
