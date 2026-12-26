@@ -1,0 +1,21 @@
+# Build output
+/bin/
+/dist/
+/cryptarot
+
+# Go
+*.test
+*.out
+coverage.*
+go.work
+go.work.sum
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local config
+.env
+.claude/settings.local.json

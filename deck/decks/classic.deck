@@ -1,0 +1,306 @@
+# Cryptarot deck: classic
+#
+# Format
+#   [Suit Name]                           starts a new suit
+#   symbol | name | upright | reversed    one card
+#   # ...                                 comment (ignored)
+#
+#   upright and reversed are comma-separated lists of meanings (at least one
+#   each). The classic deck uses two of each; readers pick whichever speaks.
+#
+# Rules
+#   - Exactly 16 suits of exactly 16 cards.
+#   - Byte value = suit index (0-F, file order) * 16 + card index (0-F).
+#     ORDER MATTERS: moving a card changes every encoding that uses it.
+#   - Symbols must be unique and a single emoji (no ZWJ sequences or skin
+#     tones). A trailing U+FE0F variation selector is fine.
+#   - Natural sets (seasons, elements, zodiac, card suits, senses...) should
+#     be complete wherever emoji allow.
+
+[People]                                          # 0x0_
+🤴 | King          | authority, fatherhood        | tyranny, absent father
+👸 | Queen         | grace, influence             | vanity, cruelty
+👶 | Child         | innocence, play              | helplessness, tantrum
+👴 | Elder         | experience, counsel          | stubbornness, frailty
+👵 | Crone         | prophecy, cunning            | spite, bitterness
+🤰 | Mother        | nurture, creation            | smothering, guilt
+🤡 | Fool          | beginnings, spontaneity      | recklessness, folly
+🧙 | Magician      | skill, manifestation         | trickery, charlatanism
+🧘 | Hermit        | solitude, introspection      | isolation, withdrawal
+💂 | Guard         | duty, vigilance              | rigidity, blind obedience
+👷 | Builder       | effort, craftsmanship        | toil, cutting corners
+🥷 | Assassin      | precision, discretion        | treachery, ruthlessness
+🕵️ | Seeker        | curiosity, discovery         | suspicion, obsession
+👰 | Bride         | union, devotion              | obligation, cold feet
+🦸 | Hero          | courage, sacrifice           | arrogance, savior complex
+🦹 | Villain       | ambition, defiance           | malice, corruption
+
+[Spirits]                                         # 0x1_
+👻 | Ghost         | memory, the unseen           | haunting, unresolved past
+😈 | Devil         | indulgence, shadow self      | bondage, addiction
+👹 | Ogre          | brute force, appetite        | rage, bullying
+💀 | Death         | ending, transition           | stagnation, fear of change
+🧛 | Vampire       | allure, immortality          | exploitation, draining
+🧟 | Zombie        | persistence, hunger          | mindlessness, conformity
+🧜 | Mermaid       | longing, the subconscious    | temptation, siren song
+🧚 | Fairy         | enchantment, whimsy          | mischief, capriciousness
+🧞 | Genie         | wishes, potential            | consequences, careless words
+🧝 | Elf           | artistry, longevity          | aloofness, elitism
+🐉 | Dragon        | power, guardianship          | greed, wrath
+🦄 | Unicorn       | purity, rarity               | illusion, unattainable ideal
+👼 | Angel         | blessing, protection         | judgment, self-righteousness
+🧌 | Troll         | gatekeeping, tests           | obstruction, extortion
+🦑 | Kraken        | the unknown, primal power    | overwhelm, chaos
+🤖 | Golem         | service, endurance           | soullessness, runaway creation
+
+[Animals]                                         # 0x2_
+🦁 | Lion          | strength, leadership         | pride, domination
+🐺 | Wolf          | loyalty, the pack            | predation, lone wolf
+🦊 | Fox           | cleverness, adaptability     | deceit, slyness
+🐍 | Serpent       | rebirth, wisdom              | venom, betrayal
+🦉 | Owl           | insight, night watch         | secrecy, ill omen
+🦅 | Eagle         | perspective, ambition        | detachment, overreach
+🐇 | Hare          | fertility, quickness         | anxiety, haste
+🐢 | Tortoise      | patience, longevity          | sluggishness, hiding
+🐝 | Bee           | industry, cooperation        | sting, hive mind
+🦋 | Butterfly     | transformation, beauty       | fickleness, fleeting beauty
+🕷️ | Spider        | design, patience             | entrapment, schemes
+🐋 | Whale         | the deep, song               | drowning, loneliness
+🐎 | Horse         | freedom, stamina             | restlessness, wildness
+🦌 | Stag          | majesty, renewal             | being hunted, rivalry
+🦢 | Swan          | fidelity, beauty             | jealousy, aggression
+🐈 | Cat           | independence, mystery        | caprice, indifference
+
+[Plants]                                          # 0x3_
+🌹 | Rose          | love, beauty                 | thorns, fading
+🥀 | Wilted Rose   | grief, beauty past           | lingering, bitterness
+🌻 | Sunflower     | optimism, loyalty            | naivety, blind faith
+🌷 | Tulip         | hope, new love               | wishful thinking, rejection
+🎋 | Bamboo        | flexibility, resilience      | yielding, hollowness
+🪷 | Lotus         | enlightenment, purity        | escapism, detachment
+🪻 | Hyacinth      | sincerity, forgiveness       | regret, jealousy
+🌵 | Cactus        | endurance, self-reliance     | defensiveness, prickliness
+🌲 | Pine          | constancy, longevity         | coldness, rigidity
+🌳 | Oak           | rootedness, strength         | inflexibility, toppling
+🌴 | Palm          | ease, victory                | idleness, false paradise
+🍀 | Clover        | luck, blessing               | superstition, gambling
+🍄 | Mushroom      | hidden growth, networks      | poison, hallucination
+🌾 | Wheat         | harvest, prosperity          | scarcity, famine
+🌱 | Seedling      | promise, new life            | delay, stunted growth
+🌿 | Herb          | remedy, wisdom               | overgrowth, bitter medicine
+
+[Food]                                            # 0x4_
+🍎 | Apple         | knowledge, health            | the forbidden, temptation
+🍞 | Bread         | sustenance, sharing          | want, stale routine
+🍷 | Wine          | celebration, communion       | excess, drunkenness
+🧀 | Cheese        | maturation, patience         | spoilage, stubbornness
+🍯 | Honey         | sweetness, reward            | flattery, sticky situations
+🍓 | Strawberry    | pleasure, sensuality         | indulgence, bruising
+🍇 | Grapes        | abundance, fertility         | gluttony, sour grapes
+🍋 | Lemon         | clarity, zest                | sourness, bitterness
+🌶️ | Chili         | passion, spice               | heartburn, aggression
+🍰 | Cake          | reward, milestone            | entitlement, having it all
+🫖 | Teapot        | hospitality, calm            | gossip, tempest in a teapot
+🍖 | Meat          | appetite, vitality           | savagery, carnality
+🍒 | Cherries      | romance, sweetness           | infatuation, fleetingness
+🥛 | Milk          | nourishment, kindness        | dependence, spilled milk
+🍲 | Stew          | community, simmering         | resentment, muddle
+🍬 | Candy         | delight, treats              | empty promises, rot
+
+[Buildings]                                       # 0x5_
+🏰 | Castle        | security, heritage           | confinement, isolation
+🗼 | Tower         | aspiration, vantage          | collapse, hubris
+🏛️ | Temple        | tradition, sanctuary         | dogma, hollow faith
+🏠 | House         | home, family                 | complacency, domestic strife
+🛖 | Hut           | simplicity, humility         | poverty, exposure
+🏚️ | Ruin          | the past, lessons            | neglect, decay
+⛲ | Fountain      | flow, youth                  | waste, futile wishes
+🏭 | Factory       | production, efficiency       | drudgery, dehumanization
+🏟️ | Arena         | contest, glory               | bloodsport, spectacle
+🗿 | Monument      | legacy, honor                | idolatry, ossification
+🧱 | Wall          | boundaries, protection       | division, exclusion
+🏗️ | Scaffold      | progress, support            | instability, the gallows
+🏙️ | City          | bustle, opportunity          | anonymity, corruption
+🏯 | Fortress      | stronghold, resilience       | siege, walled heart
+🏥 | Hospital      | recovery, care               | illness, institution
+💒 | Chapel        | commitment, sanctity         | empty ritual, hasty vows
+
+[Weather]                                         # 0x6_
+⚡ | Lightning     | revelation, inspiration      | shock, sudden loss
+🌈 | Rainbow       | promise, diversity           | false hope, chasing illusions
+❄️ | Snowflake     | uniqueness, delicacy         | numbness, fragility
+🌪️ | Tornado       | upheaval, force of nature    | devastation, chaos
+🌫️ | Fog           | mystery, the liminal         | confusion, deception
+☔ | Rain          | release, nourishment         | gloom, washing away
+☁️ | Cloud         | daydreams, softness          | doubt, overcast mood
+🌬️ | Wind          | change, messages             | scattering, aimlessness
+⛈️ | Storm         | turmoil, catharsis           | wrath, brewing trouble
+🌊 | Tide          | ebb and flow, momentum       | undertow, swept away
+🌸 | Spring        | renewal, blossoming          | transience, late frost
+🏖️ | Summer        | leisure, vitality            | indolence, drought
+🍂 | Autumn        | letting go, harvest          | decline, melancholy
+☃️ | Winter        | stillness, introspection     | hardship, isolation
+🌡️ | Heat          | ardor, intensity             | fever, exhaustion
+🌑 | Eclipse       | shadow, hidden truths        | obscurity, omen
+
+[Astrology]                                       # 0x7_
+♈ | Aries         | initiative, courage          | impulsiveness, aggression
+♉ | Taurus        | steadfastness, sensuality    | possessiveness, stubbornness
+♊ | Gemini        | communication, versatility   | duplicity, scatteredness
+♋ | Cancer        | shelter, family              | moodiness, clinginess
+♌ | Leo           | confidence, generosity       | ego, showing off
+♍ | Virgo         | diligence, service           | perfectionism, criticism
+♎ | Libra         | fairness, partnership        | indecision, people pleasing
+♏ | Scorpio       | intensity, secrets           | vengeance, jealousy
+♐ | Sagittarius   | adventure, philosophy        | carelessness, tactlessness
+♑ | Capricorn     | discipline, mastery          | austerity, workaholism
+♒ | Aquarius      | innovation, friendship       | eccentricity, aloofness
+♓ | Pisces        | compassion, dreams           | martyrdom, escapism
+☀️ | Sun           | success, joy                 | exposure, burnout
+🌙 | Moon          | intuition, cycles            | delusion, anxiety
+⭐ | Star          | inspiration, hope            | disillusion, distance
+🌍 | World         | completion, wholeness        | unfinished business, stagnation
+
+[Alchemy]                                         # 0x8_
+⚗️ | Alembic       | refinement, purification     | overwork, loss of essence
+🧪 | Vial          | experiment, potions          | contamination, side effects
+🔥 | Fire          | will, passion                | destruction, burnout
+💧 | Water         | feeling, adaptability        | flood, stagnant pool
+🪨 | Stone         | foundation, permanence       | heaviness, immovability
+💨 | Air           | intellect, freedom           | hot air, detachment
+☿️ | Mercury       | swiftness, communication     | volatility, quicksilver moods
+🧂 | Salt          | preservation, purity         | sterility, rubbing wounds
+🌋 | Sulfur        | soul, eruption               | brimstone, smoldering anger
+⚛️ | Quintessence  | essence, spirit              | abstraction, unreachable ideal
+🪞 | Mirror        | reflection, self-knowledge   | narcissism, illusion
+⚱️ | Ashes         | remembrance, rebirth         | loss, burnt out
+🧬 | Lineage       | inheritance, identity        | fate, inherited curse
+✨ | Transmutation | magic, change                | glamour, fool's gold
+🕳️ | Void          | possibility, stillness       | nihilism, emptiness
+🥚 | Egg           | gestation, potential         | impatience, fragility
+
+[Tools]                                           # 0x9_
+🗡️ | Sword         | truth, intellect             | conflict, cruel words
+🪄 | Wand          | intention, creativity        | manipulation, misdirected energy
+🏹 | Bow           | focus, tension               | missed mark, overextension
+🛡️ | Shield        | defense, loyalty             | guardedness, hiding
+🪓 | Axe           | decisiveness, clearing       | severance, brutality
+🔨 | Hammer        | craft, determination         | force, smashing
+⚙️ | Gear          | systems, cooperation         | grind, cog in the machine
+🔗 | Chain         | connection, unity            | restraint, captivity
+🪝 | Hook          | opportunity, the catch       | snare, bait
+🧲 | Magnet        | attraction, charisma         | obsession, repulsion
+⚖️ | Scales        | justice, balance             | bias, judgmentalness
+🔭 | Telescope     | foresight, discovery         | distance, missing what's near
+🪡 | Needle        | repair, precision            | pain, nitpicking
+🪤 | Trap          | vigilance, cunning           | paranoia, ensnarement
+🧹 | Broom         | clearing, fresh start        | erasure, sweeping under the rug
+⛏️ | Pickaxe       | excavation, hard work        | exhaustion, digging too deep
+
+[Treasures]                                       # 0xA_
+🏆 | Chalice       | fulfillment, abundance       | hollow victory, overflowing
+🪙 | Coin          | wealth, trade                | avarice, transaction
+💎 | Gem           | value, clarity               | coldness, flaws
+🗝️ | Key           | access, solutions            | secrets kept, locked out
+🔮 | Orb           | divination, vision           | delusion, fixation on the future
+📜 | Scroll        | lore, contracts              | bureaucracy, fine print
+🕯️ | Candle        | vigil, hope                  | burning out, time running short
+👑 | Crown         | sovereignty, achievement     | burden, usurpation
+💍 | Ring          | vow, eternity                | possession, broken promise
+💰 | Purse         | gain, savings                | debt, stinginess
+🏮 | Lantern       | guidance, illumination       | wandering, false light
+🔔 | Bell          | announcement, awakening      | alarm, mourning toll
+📦 | Chest         | hidden treasure, legacy      | hoarding, locked away
+🫙 | Jar           | containment, patience        | repression, bottled up
+💌 | Letter        | confession, news             | unrequited, bad news
+🪶 | Feather       | lightness, the quill         | flightiness, triviality
+
+[Journeys]                                        # 0xB_
+🚪 | Door          | opening, invitation          | closed door, rejection
+🌉 | Bridge        | crossing, reconciliation     | burned bridges, impasse
+⚓ | Anchor        | stability, hope              | being stuck, dead weight
+🧭 | Compass       | direction, morals            | lost, moral drift
+🗺️ | Map           | plan, exploration            | misdirection, overplanning
+⛵ | Ship          | voyage, enterprise           | drifting, shipwreck
+🪜 | Ladder        | ascent, steps                | fall, social climbing
+🛤️ | Rails         | path, routine                | rut, derailment
+🛞 | Wheel         | fortune, cycles              | repeating cycles, bad luck
+🏁 | Finish        | victory, closure             | finality, anticlimax
+🚧 | Barrier       | obstacle, pause              | blockage, red tape
+🎈 | Balloon       | levity, rising               | slipping away, deflation
+🚀 | Rocket        | launch, breakthrough         | crash, flash in the pan
+🪂 | Parachute     | trust, safety net            | freefall, bailing out
+🧳 | Luggage       | departure, preparation       | baggage, unpreparedness
+🪧 | Signpost      | declaration, signs           | protest, mixed signals
+
+[Body]                                            # 0xC_
+👁️ | Eye           | perception, awareness        | blindness, voyeurism
+👂 | Ear           | listening, receptivity       | rumor, eavesdropping
+👃 | Nose          | instinct, discernment        | prying, scent of danger
+👄 | Mouth         | expression, taste            | lies, bitter taste
+🧠 | Mind          | thought, genius              | overthinking, madness
+🫀 | Heart         | life force, courage          | heartache, cold heart
+🫁 | Lungs         | breath, life                 | suffocation, panic
+🦴 | Bone          | structure, ancestry          | fracture, brittleness
+🦷 | Tooth         | bite, determination          | decay, grudge
+🩸 | Blood         | kinship, vitality            | wound, feud
+💪 | Strength      | vigor, willpower             | strain, overexertion
+✋ | Hand          | offering, help               | refusal, grasping
+✊ | Fist          | solidarity, resolve          | violence, clenching
+🤝 | Pact          | agreement, friendship        | broken deal, collusion
+👣 | Footprints    | journey, legacy              | trail gone cold, being followed
+💋 | Kiss          | affection, seal              | farewell, kiss of death
+
+[Revelry]                                         # 0xD_
+🎭 | Masks         | roles, play                  | hypocrisy, hiding
+🎻 | Violin        | yearning, virtuosity         | discord, melodrama
+🥁 | Drum          | rhythm, heartbeat            | noise, war drums
+🎺 | Trumpet       | proclamation, triumph        | bluster, false alarm
+🎨 | Palette       | creativity, color            | mess, blank canvas
+🎪 | Circus        | spectacle, wonder            | farce, chaos
+🪩 | Mirror Ball   | nightlife, glamour           | superficiality, scattered light
+🎁 | Gift          | generosity, talent           | strings attached, bribery
+🪅 | Piñata        | surprise, persistence        | disappointment, broken pieces
+🎉 | Celebration   | joy, festivity               | hangover, forced cheer
+🎆 | Fireworks     | brilliance, display          | fizzling out, danger
+🩰 | Dance         | grace, connection            | stumble, out of step
+🎠 | Carousel      | nostalgia, innocence         | going in circles, the ride ends
+🎀 | Ribbon        | adornment, achievement       | frivolity, tied up
+🎤 | Microphone    | speaking up, fame            | shouting down, feedback loop
+🎼 | Song          | melody, harmony              | earworm, off-key
+
+[Games]                                           # 0xE_
+♟️ | Pawn          | humility, promotion          | sacrifice, being used
+🎲 | Die           | chance, fate                 | risk, loaded dice
+🃏 | Joker         | wildcard, humor              | mockery, agent of chaos
+🀄 | Dragon Tile   | strategy, tradition          | stalemate, calculation
+🎯 | Target        | aim, goals                   | fixation, being targeted
+🪁 | Kite          | aspiration, play             | tangled, lost string
+♠️ | Spades        | intellect, action            | strife, cutting words
+♥️ | Hearts        | affection, emotion           | sentimentality, heart on sleeve
+♦️ | Diamonds      | value, material success      | materialism, cold calculation
+♣️ | Clubs         | growth, enterprise           | struggle, aggression
+🎱 | Eight Ball    | answers, fate                | ambiguity, ask again later
+🧩 | Puzzle        | problem solving, fitting in  | missing piece, confusion
+🪀 | Yo-yo         | return, rhythm               | vacillation, strung along
+🎰 | Slot Machine  | windfall, risk-taking        | addiction, the house wins
+🪆 | Nesting Doll  | layers, generations          | secrets, hidden self
+🧸 | Teddy Bear    | childhood, comfort           | regression, clinging
+
+[Signs]                                           # 0xF_
+☯️ | Balance       | harmony, duality             | imbalance, polarization
+♾️ | Infinity      | eternity, the limitless      | endless loop, obsession
+🧿 | Evil Eye      | protection, warding          | envy, curse
+⚠️ | Warning       | caution, alertness           | ignored warning, alarmism
+🔱 | Trident       | dominion, the sea            | oppression, wrath
+⚜️ | Fleur-de-lis  | heraldry, purity             | pretension, decadence
+☢️ | Hazard        | danger, raw power            | fallout, toxicity
+⏳ | Hourglass     | time, patience               | running out, wasted time
+☮️ | Peace         | peace, reconciliation        | appeasement, passivity
+⚕️ | Healing       | healing, medicine            | quackery, neglected wounds
+🚫 | Forbidden     | taboo, limits                | rebellion, prohibition
+❓ | Question      | inquiry, curiosity           | uncertainty, interrogation
+♻️ | Renewal       | renewal, sustainability      | repetition, recycled mistakes
+🔀 | Crossroads    | choice, meeting              | wrong turn, paralysis
+🪢 | Knot          | bond, binding magic          | tangle, complication
+💔 | Heartbreak    | sorrow, vulnerability        | mending, closure
