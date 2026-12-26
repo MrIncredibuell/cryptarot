@@ -113,6 +113,8 @@ codec/           lossless bytes <-> cards
 spread/          spreads, groups, roles and reversal
 interpret/       written interpretations for card pairs
 cmd/cryptarot/   the CLI
+cmd/cryptarot-wasm/  WebAssembly bindings for the web page
+web/             the static web page
 ```
 
 ## Pull request readings
@@ -165,6 +167,32 @@ Notes:
   runs code from the PR. Don't add a step that checks out or runs the PR's
   code in the same job.
 - The reading is deterministic: the same commit always gets the same reading.
+
+## Web page
+
+[`web/`](web/) is a static page that deals Celtic Cross readings in the
+browser, with a "How it works" page (`about.html`). It runs the same Go code
+compiled to WebAssembly, so it needs no server, and questions never leave the
+browser. The spread picker is hidden until the quad spreads get written
+interpretations, but links to other spreads still render.
+
+- **Generate a reading just for me** (on by default) adds the current time to
+  the question before hashing, so everyone gets their own reading. Turn it off
+  and the page gives the same reading as `cryptarot -spread cross "question"`.
+- The URL fragment holds the reading: `#s=<spread>&r=<hex bytes>&q=<question>`.
+  The bytes alone determine the cards, so **Share reading only** drops `q` and
+  still shows the same reading. Fragments are never sent to the server.
+
+Build it with `./web/build.sh`, which writes `dist/web/`. To try it locally:
+
+```
+./web/build.sh && python3 -m http.server -d dist/web
+```
+
+To host it for free on **Cloudflare Pages**, connect the repository and set
+the build command to `./web/build.sh`, the output directory to `dist/web`, and
+the environment variable `GO_VERSION` to `1.24` or later. Any static host
+works, as long as it serves `.wasm` files as `application/wasm`.
 
 ## Development
 

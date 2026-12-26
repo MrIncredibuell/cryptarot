@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works · cryptarot</title>
+  <meta name="description" content="How cryptarot turns a question into a tarot-style reading.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="./" class="home">cryptarot</a></h1>
+    <nav><a href="./">Get a reading</a> · <a href="https://github.com/MrIncredibuell/cryptarot">GitHub</a></nav>
+  </header>
+
+  <main class="prose">
+    <h2>How it works</h2>
+    <p>
+      Cryptarot is <em>crypto + tarot</em>. It doesn't shuffle a deck. It turns
+      your question into a number and reads that number as cards. The same
+      input always gives the same cards, and what they mean is up to you.
+    </p>
+
+    <h3>1. Your question becomes a hash</h3>
+    <p>
+      Your question is run through a hash function
+      (<a href="https://en.wikipedia.org/wiki/SHA-3">SHAKE256</a>). A hash
+      turns any text into bytes that look random. Changing a single letter
+      changes every byte, but the same text always gives the same bytes. The
+      Celtic Cross needs 20 bytes, one per card.
+    </p>
+    <p>
+      If <strong>Generate a reading just for me</strong> is checked, the
+      current time is added to your question before hashing, so you get your
+      own reading even if someone else asks the same thing. If it's unchecked,
+      the question alone decides the cards: ask again and you'll get the same
+      answer.
+    </p>
+
+    <h3>2. Each byte is a card</h3>
+    <p>
+      A byte has 256 possible values, and the deck has 256 cards:
+      <strong>16 suits of 16 cards</strong>. The first hex digit of a byte
+      picks the suit and the second picks the card in that suit, so every
+      byte maps to exactly one card.
+    </p>
+    <div class="suits">
+      <span><b>0</b> People</span><span><b>4</b> Food</span><span><b>8</b> Alchemy</span><span><b>C</b> Body</span>
+      <span><b>1</b> Spirits</span><span><b>5</b> Buildings</span><span><b>9</b> Tools</span><span><b>D</b> Revelry</span>
+      <span><b>2</b> Animals</span><span><b>6</b> Weather</span><span><b>A</b> Treasures</span><span><b>E</b> Games</span>
+      <span><b>3</b> Plants</span><span><b>7</b> Astrology</span><span><b>B</b> Journeys</span><span><b>F</b> Signs</span>
+    </div>
+    <p>
+      Every card is a simple idea (a King, a Storm, a Key) with a few upright
+      meanings and a few reversed ones.
+    </p>
+
+    <h3>3. Cards are dealt in pairs</h3>
+    <p>
+      The Celtic Cross has ten positions: Present, Challenge, Foundation,
+      Past, Potential, Near Future, Self, Environment, Hopes &amp; Fears and
+      Outcome. Each one gets a pair of cards. The first is the
+      <strong>aspect</strong> and is read upright. The second is the
+      <strong>shadow</strong> and is always reversed. Reversal comes from a
+      card's place in the pair, not from extra randomness.
+    </p>
+
+    <h3>4. Each pair is interpreted</h3>
+    <p>
+      Each position has a set of sentence templates. The two cards pick a
+      template and one meaning from each card, then fill in the blanks. The
+      same pair in the same position always reads the same way.
+    </p>
+
+    <h3>An example</h3>
+    <p>
+      With <strong>just for me</strong> unchecked, <q>will it rain
+      tomorrow?</q> hashes to these 20 bytes:
+    </p>
+    <pre>9e 77  75 74  2d b1  b8 40  f5 93  95 4a  5d 45  a0 e7  2e 07  77 7b</pre>
+    <p>
+      The first pair goes to the Present. <code>9e</code> is suit 9 (Tools),
+      card 14 (counting from 0): the <strong>Broom</strong>. <code>77</code> is suit 7
+      (Astrology), card 7: <strong>Scorpio</strong>, reversed because it's the
+      shadow. Together they read:
+    </p>
+    <blockquote>At the center of things stands the Broom card, and with it,
+      cleansing. The reversed Scorpio card casts its shadow here: jealousy.</blockquote>
+    <p><a href="./#s=cross&amp;r=9e7775742db1b840f593954a5d45a0e72e07777b&amp;q=will+it+rain+tomorrow%3F">See the whole reading</a>.</p>
+
+    <h3>Sharing and privacy</h3>
+    <p>
+      Everything happens in your browser. The page runs cryptarot's Go code
+      compiled to WebAssembly, and your question is never sent anywhere.
+    </p>
+    <p>
+      A reading's link holds its 20 bytes in hex, which is everything needed
+      to rebuild the cards. <strong>Share with question</strong> adds your
+      question to the link. <strong>Share reading only</strong> leaves it out,
+      so the recipient sees the cards but not what you asked. Either way, the
+      details sit after the <code>#</code> in the link, a part that browsers
+      never send to the website.
+    </p>
+
+    <h3>Is it real?</h3>
+    <p>
+      It's for fun. The "crypto" is a hash function, not security or
+      cryptocurrency, and the cards are exactly as meaningful as you decide
+      they are.
+    </p>
+    <p>
+      Cryptarot is open source and also works as a command-line tool and a
+      GitHub Action that reads every pull request. See
+      <a href="https://github.com/MrIncredibuell/cryptarot">the project on GitHub</a>.
+    </p>
+  </main>
+
+  <footer>
+    <p><a href="./">Get a reading</a> · <a href="https://github.com/MrIncredibuell/cryptarot">Source on GitHub</a></p>
+  </footer>
+</body>
+</html>
