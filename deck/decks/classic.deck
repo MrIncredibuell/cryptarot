@@ -73,7 +73,7 @@
 
 [Plants]                                          # 0x3_
 🌹 | Rose          | love, beauty                 | thorns, fading
-🥀 | Wilted Rose   | grief, beauty past           | lingering, bitterness
+🥀 | Wilted Rose   | grief, faded beauty          | lingering, bitterness
 🌻 | Sunflower     | optimism, loyalty            | naivety, blind faith
 🌷 | Tulip         | hope, new love               | wishful thinking, rejection
 🎋 | Bamboo        | flexibility, resilience      | yielding, hollowness
@@ -173,7 +173,7 @@
 🌋 | Sulfur        | soul, eruption               | brimstone, smoldering anger
 ⚛️ | Quintessence  | essence, spirit              | abstraction, unreachable ideal
 🪞 | Mirror        | reflection, self-knowledge   | narcissism, illusion
-⚱️ | Ashes         | remembrance, rebirth         | loss, burnt out
+⚱️ | Ashes         | remembrance, rebirth         | loss, spent fire
 🧬 | Lineage       | inheritance, identity        | fate, inherited curse
 ✨ | Transmutation | magic, change                | glamour, fool's gold
 🕳️ | Void          | possibility, stillness       | nihilism, emptiness
@@ -198,10 +198,10 @@
 ⛏️ | Pickaxe       | excavation, hard work        | exhaustion, digging too deep
 
 [Treasures]                                       # 0xA_
-🏆 | Chalice       | fulfillment, abundance       | hollow victory, overflowing
+🏆 | Chalice       | fulfillment, abundance       | hollow victory, overflow
 🪙 | Coin          | wealth, trade                | avarice, transaction
 💎 | Gem           | value, clarity               | coldness, flaws
-🗝️ | Key           | access, solutions            | secrets kept, locked out
+🗝️ | Key           | access, solutions            | kept secrets, being locked out
 🔮 | Orb           | divination, vision           | delusion, fixation on the future
 📜 | Scroll        | lore, contracts              | bureaucracy, fine print
 🕯️ | Candle        | vigil, hope                  | burning out, time running short
@@ -210,16 +210,16 @@
 💰 | Purse         | gain, savings                | debt, stinginess
 🏮 | Lantern       | guidance, illumination       | wandering, false light
 🔔 | Bell          | announcement, awakening      | alarm, mourning toll
-📦 | Chest         | hidden treasure, legacy      | hoarding, locked away
-🫙 | Jar           | containment, patience        | repression, bottled up
-💌 | Letter        | confession, news             | unrequited, bad news
+📦 | Chest         | hidden treasure, legacy      | hoarding, locked vaults
+🫙 | Jar           | containment, patience        | repression, bottled feelings
+💌 | Letter        | confession, news             | unrequited love, bad news
 🪶 | Feather       | lightness, the quill         | flightiness, triviality
 
 [Journeys]                                        # 0xB_
 🚪 | Door          | opening, invitation          | closed door, rejection
 🌉 | Bridge        | crossing, reconciliation     | burned bridges, impasse
 ⚓ | Anchor        | stability, hope              | being stuck, dead weight
-🧭 | Compass       | direction, morals            | lost, moral drift
+🧭 | Compass       | direction, morals            | losing your way, moral drift
 🗺️ | Map           | plan, exploration            | misdirection, overplanning
 ⛵ | Ship          | voyage, enterprise           | drifting, shipwreck
 🪜 | Ladder        | ascent, steps                | fall, social climbing
@@ -263,11 +263,11 @@
 🪅 | Piñata        | surprise, persistence        | disappointment, broken pieces
 🎉 | Celebration   | joy, festivity               | hangover, forced cheer
 🎆 | Fireworks     | brilliance, display          | fizzling out, danger
-🩰 | Dance         | grace, connection            | stumble, out of step
-🎠 | Carousel      | nostalgia, innocence         | going in circles, the ride ends
-🎀 | Ribbon        | adornment, achievement       | frivolity, tied up
+🩰 | Dance         | grace, connection            | stumble, missteps
+🎠 | Carousel      | nostalgia, innocence         | going in circles, the ride's end
+🎀 | Ribbon        | adornment, achievement       | frivolity, being tied down
 🎤 | Microphone    | speaking up, fame            | shouting down, feedback loop
-🎼 | Song          | melody, harmony              | earworm, off-key
+🎼 | Song          | melody, harmony              | earworm, sour notes
 
 [Games]                                           # 0xE_
 ♟️ | Pawn          | humility, promotion          | sacrifice, being used
@@ -275,15 +275,15 @@
 🃏 | Joker         | wildcard, humor              | mockery, agent of chaos
 🀄 | Dragon Tile   | strategy, tradition          | stalemate, calculation
 🎯 | Target        | aim, goals                   | fixation, being targeted
-🪁 | Kite          | aspiration, play             | tangled, lost string
+🪁 | Kite          | aspiration, play             | tangled lines, a lost string
 ♠️ | Spades        | intellect, action            | strife, cutting words
 ♥️ | Hearts        | affection, emotion           | sentimentality, heart on sleeve
 ♦️ | Diamonds      | value, material success      | materialism, cold calculation
 ♣️ | Clubs         | growth, enterprise           | struggle, aggression
-🎱 | Eight Ball    | answers, fate                | ambiguity, ask again later
+🎱 | Eight Ball    | answers, fate                | ambiguity, unclear answers
 🧩 | Puzzle        | problem solving, fitting in  | missing piece, confusion
-🪀 | Yo-yo         | return, rhythm               | vacillation, strung along
-🎰 | Slot Machine  | windfall, risk-taking        | addiction, the house wins
+🪀 | Yo-yo         | return, rhythm               | vacillation, being strung along
+🎰 | Slot Machine  | windfall, risk-taking        | addiction, a rigged game
 🪆 | Nesting Doll  | layers, generations          | secrets, hidden self
 🧸 | Teddy Bear    | childhood, comfort           | regression, clinging
 
