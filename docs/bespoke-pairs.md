@@ -123,3 +123,4 @@ each batch covered.
 | 2     | self tier, Present: People through Astrology (0x00–0x7F) | 128 |
 | 3     | self tier, Present: Alchemy through Signs (0x80–0xFF) | 128 |
 | 4     | self tier, Challenge: People through Astrology (0x00–0x7F) | 128 |
+| 5     | self tier, Challenge: Alchemy through Signs (0x80–0xFF) | 128 |
