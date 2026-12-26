@@ -137,3 +137,4 @@ each batch covered.
 | 14     | self tier, Self: People through Astrology (0x00–0x7F) | 128 |
 | 15     | self tier, Self: Alchemy through Signs (0x80–0xFF) | 128 |
 | 16     | self tier, Environment: People through Astrology (0x00–0x7F) | 128 |
+| 17     | self tier, Environment: Alchemy through Signs (0x80–0xFF) | 128 |
