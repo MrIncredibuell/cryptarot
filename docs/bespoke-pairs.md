@@ -152,3 +152,4 @@ each batch covered.
 | 28     | suit tier, Present: Plants suit, Tulip/Pine through Clover | 128 |
 | 29     | suit tier, Present: Plants suit, Mushroom through Herb; Food suit, Apple through Honey/Chili | 128 |
 | 30     | suit tier, Present: Food suit, Honey/Cake through Milk/Apple | 128 |
+| 31     | suit tier, Present: Food suit, Milk through Candy; Places suit, Castle through Ruin/Monument | 128 |
