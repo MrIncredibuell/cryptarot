@@ -148,3 +148,4 @@ each batch covered.
 | 24     | suit tier, Present: Mythical suit, Devil/Vampire through Elf/Unicorn | 128 |
 | 25     | suit tier, Present: Mythical suit, Elf/Angel through Golem; Animals suit, Lion through Fox/Eagle | 128 |
 | 26     | suit tier, Present: Animals suit, Fox/Hare through Spider/Stag | 128 |
+| 27     | suit tier, Present: Animals suit, Spider/Swan through Cat; Plants suit, Rose through Tulip/Cactus | 128 |
