@@ -150,3 +150,4 @@ each batch covered.
 | 26     | suit tier, Present: Animals suit, Fox/Hare through Spider/Stag | 128 |
 | 27     | suit tier, Present: Animals suit, Spider/Swan through Cat; Plants suit, Rose through Tulip/Cactus | 128 |
 | 28     | suit tier, Present: Plants suit, Tulip/Pine through Clover | 128 |
+| 29     | suit tier, Present: Plants suit, Mushroom through Herb; Food suit, Apple through Honey/Chili | 128 |
