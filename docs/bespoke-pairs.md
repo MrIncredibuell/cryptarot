@@ -160,3 +160,4 @@ each batch covered.
 | 36     | suit tier, Present: Astrology suit, Scorpio/Moon through World; Alchemy suit, Alembic/Vial through Alembic/Mercury | 128 |
 | 37     | suit tier, Present: Alchemy suit, Alembic/Salt through Sulfur | 128 |
 | 38     | suit tier, Present: Alchemy suit, Quintessence through Egg; Tools suit, Sword through Wand/Hook | 128 |
+| 39     | suit tier, Present: Tools suit, Wand/Magnet through Scales/Sword | 128 |
