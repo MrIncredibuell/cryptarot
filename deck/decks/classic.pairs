@@ -3000,6 +3000,135 @@ Compass | Wheel | Your direction is true and your values steady. Someone is caug
 Compass | Finish | You know which way is right. Someone is facing a hard ending, or an anticlimax that left them adrift; the race may be over for them, but the compass still works, so help them pick the next direction.
 Compass | Barrier | Your direction is clear, your morals sound. Someone is blocked by red tape, barriers on every side; a good compass finds the way around, so don't let them confuse a wall with the end of the road.
 Compass | Balloon | You know your direction and you trust it. Someone near you is deflated, a fleeting joy already gone; balloons go where the wind takes them, but you can show them how to choose a heading.
+# Suit tier, Journeys: Compass to Rocket (batch 43).
+Compass | Rocket | You know where you're headed and why. Someone has just crashed after a short-lived glory, or watched a big launch fail; speed without direction burns out, and your compass is the thing their rocket was missing.
+Compass | Parachute | Your direction is clear, your morals steady. Someone is in freefall, or feels deserted by people who promised to catch them; you can't stop the fall, but you can tell them which way is solid ground.
+Compass | Luggage | You know which way to go. Someone is weighed down with baggage, or setting out unprepared; a compass weighs nothing, so offer them direction before they try to carry everything at once.
+Compass | Signpost | Your heading is true and your values clear. Someone is sending mixed signals, or protesting every direction offered; signs can lie or argue, but north stays north, so trust your own needle.
+Map | Door | You've planned this well, and the exploration is underway. Someone has shut a door on you, or answered with a flat rejection; a good map has more than one route, so mark this one closed and take the next.
+Map | Bridge | Your plan is sound, the route laid out. Someone has burned a bridge, or drifted into estrangement, and your map runs right through the gap; plan for a ferry, or for a conversation that rebuilds the crossing.
+Map | Anchor | Planning and exploration are with you now. Someone is stuck in inertia, the dead weight of habit keeping them from setting out; a map is an invitation, so show them the first easy step.
+Map | Compass | You have a plan and the curiosity to follow it. Someone is disoriented, or drifting from their values; a map shows roads, but they need to know which destination is right before any road will help.
+Map | Ship | Your plans are good, and you're ready to explore. Someone is drifting, or still picking through the wreckage of their last voyage; share your chart, because a map is wasted on a ship with no one at the helm.
+Map | Ladder | You've mapped the way forward. Someone is social climbing, treating every route as a way up, or has taken a hard fall; your map goes places, not just higher, and that's worth showing them.
+Map | Rails | Your planning is strong, the territory charted. Someone is stuck in monotony, or knocked off their usual track; a map is how you find a new line, so unfold it together.
+Map | Wheel | You know the terrain, and you've planned well. Someone is caught in a repeating cycle, the same bad luck on the same road; your map shows the turn they keep missing, so point it out.
+Map | Finish | Planning and exploration carry you forward. Someone is facing a hard ending, or an anticlimax at the end of their road; every map has edges, and beyond them is the next sheet, so help them turn the page.
+Map | Barrier | You've planned your route carefully. Someone is blocked by red tape, every road on their map marked closed; your exploring spirit can find the side path the official chart forgot.
+Map | Balloon | Your plans are laid, the exploration exciting. Someone near you is deflated, a fleeting joy already gone; a map gives you somewhere to go next, and that's often the cure for a sinking heart.
+Map | Rocket | You've charted your course with care. Someone just crashed after a short-lived glory, or saw their launch fail; rockets skip the map and pay for it, so offer them yours for the next attempt.
+Map | Parachute | You have a plan and the nerve to explore. Someone is in freefall, or abandoned by people who swore they'd be there; your map can show them where to land, and that matters when the ground is rushing up.
+Map | Luggage | Your planning is thorough, the route clear. Someone is weighed down with baggage, or setting out with nothing packed; a good map tells you what to bring, so help them pack for the trip that's really ahead.
+Map | Signpost | You've mapped this out, and you're ready to explore. Someone is giving mixed signals, or protesting the direction everyone else agreed on; your map doesn't need their sign, but listening may show you a road you missed.
+Ship | Door | Wanderlust is calling, and the enterprise is ready to sail. Someone has closed a door, or turned you away; a ship doesn't need a door, only open water, so set out for the harbor that wants you.
+Ship | Bridge | You're ready to set sail, the venture underway. Someone has burned a bridge, or drifted into estrangement; ships cross where bridges can't, so maybe you're the one who sails to them.
+Ship | Anchor | Your enterprise is afloat, the sails full. Someone is stuck in inertia, dead weight dragging along the bottom; you can't sail with their anchor down, so ask them to lift it or cut the line.
+Ship | Compass | The voyage is on, your spirit eager. Someone is disoriented, or drifting from their values, and they're on your crew; a ship needs a bearing as much as wind, so settle the direction before you leave port.
+Ship | Map | Wanderlust and enterprise are with you now. Someone is following misdirection, or overplanning a voyage that never leaves the dock; you've got the ship and the wind, so let them plan while you sail.
+Ship | Ladder | You're setting sail, the enterprise exciting. Someone is social climbing, eyeing your venture as their next rung, or recovering from a fall; welcome them aboard as crew, not as captain.
+Ship | Rails | The voyage calls you, wanderlust strong. Someone is stuck in monotony, or knocked off their track; a ship goes where rails can't, so invite them along for a stretch of open water.
+Ship | Wheel | Your enterprise is underway, sails catching wind. Someone is caught in repeating cycles, or sure they're cursed with bad luck; luck changes at sea, so offer them a place on the next voyage.
+Ship | Finish | You're ready to sail, eager for what's next. Someone is facing a hard ending, or an anticlimax that left them stranded on the dock; one voyage ending is how the next begins, so wave them aboard.
+Ship | Barrier | Wanderlust is with you and the enterprise is ready. Someone is blocked by red tape, the harbor closed to them; ships find other ports, so help them chart a course around the blockade.
+Ship | Balloon | Your venture is afloat, the wind fair. Someone near you is deflated, a fleeting joy already sinking; a ship is built for long journeys, so show them what lasting momentum looks like.
+Ship | Rocket | You're setting out on a real enterprise. Someone has just crashed after a burst of short-lived glory; ships are slower than rockets, but they arrive, so steady them with the long view.
+Ship | Parachute | The voyage is calling, sails full. Someone is in freefall, or feels deserted by their crew; a ship is a place to land and a crew to belong to, so throw them a line.
+Ship | Luggage | Wanderlust is strong in you, the enterprise ready. Someone is dragging old baggage aboard, or showing up without anything packed; a ship has limited hold space, so help them decide what's worth bringing.
+Ship | Signpost | You're ready to sail, your venture underway. Someone is sending mixed signals, or protesting the voyage from the dock; you can't steer by every sign on the shore, so trust your heading and cast off.
+Ladder | Door | You're climbing, advancement within reach. Someone has closed a door, or rejected you outright; a ladder goes over what a door won't open, so keep going up.
+Ladder | Bridge | Ascent is yours right now, each rung earned. Someone has burned a bridge, or grown estranged as you've climbed; rising shouldn't mean leaving everyone behind, so look down and wave.
+Ladder | Anchor | You're moving up, advancement steady. Someone is stuck in inertia, dead weight holding them at the bottom; you can't climb for them, but you can show them the first rung is closer than they think.
+Ladder | Compass | Ascent and advancement are with you now. Someone is disoriented, or drifting morally, climbing without asking where the ladder leads; know which wall yours is leaning on before you reach the top.
+Ladder | Map | You're climbing, rung by rung. Someone is following misdirection, or overplanning every step until they never start; a ladder is simple, one rung and then the next, so keep it simple.
+Ladder | Ship | Advancement is coming, the climb going well. Someone is drifting, or salvaging wreckage from a failed venture; your ladder might be what helps them climb back aboard, so lower it.
+Ladder | Rails | You're rising, each step a real advance. Someone is stuck in monotony, or has jumped the tracks; a ladder is a different way forward, upward rather than onward, so offer them a rung.
+Ladder | Wheel | Ascent is with you, the climb steady. Someone is caught in a repeating cycle, sure it's just bad luck; a ladder breaks the circle because it goes somewhere new, so share how you got your foot on it.
+Ladder | Finish | You're advancing, the climb paying off. Someone faces a hard ending, or an anticlimax at the top of their own ladder; the view from the top isn't the point, the climbing is, so remind them.
+Ladder | Barrier | Advancement is coming, rung by rung. Someone is blocked by red tape, a wall of rules they can't get through; a ladder goes over walls, so help them find the right place to lean it.
+Ladder | Balloon | You're climbing steadily, the ascent earned. Someone near you is deflated, a quick lift that's already sinking; ladders are slower than balloons, but they hold, so offer them a steadier way up.
+Ladder | Rocket | Ascent is yours, one honest rung at a time. Someone just fell after a short-lived glory, a rocket ride that ended in a crash; your way up lasts, so show them that slow climbing beats fast falling.
+Ladder | Parachute | You're advancing, the climb going well. Someone is in freefall, or deserted by the people who were meant to hold the ladder; when you're high enough, look down and steady it for them.
+Ladder | Luggage | You're moving up, each step earned. Someone is weighed down with baggage, or trying to climb unprepared; you can't climb with both arms full, so help them set down what they don't need.
+Ladder | Signpost | Ascent and advancement are with you. Someone is sending mixed signals, or protesting your rise from below; listen to the honest complaints, but don't let every sign on the way up turn you back.
+Rails | Door | Order and routine are serving you well, the days on track. Someone has shut a door, or turned you away; a closed door is only a stop on the line, so ride on to the next station.
+Rails | Bridge | You're on track, your routine steady. Someone has burned a bridge, or drifted into estrangement; trains need bridges, so ask whether your line could carry you back to them.
+Rails | Anchor | Order is your friend right now, the rhythm reliable. Someone is stuck in inertia, dead weight on the tracks; routine is momentum, and inertia is its imitation, so know which one you're living.
+Rails | Compass | You're on the rails, the routine working. Someone is disoriented, or drifting morally; a track only goes where it was laid, so make sure yours is heading somewhere you'd choose.
+Rails | Map | Your routine is steady, order keeping things on track. Someone is following misdirection, or overplanning every detail of the journey; rails don't need a map, just a schedule, so keep yours simple.
+Rails | Ship | Order and routine are with you. Someone is drifting, or salvaging wreckage from a voyage that went wrong; your steady track is a place they can step aboard while they find their feet.
+Rails | Ladder | You're on track, the routine solid. Someone is social climbing, or recovering from a hard fall; rails go forward, not up, and the steady way may get you further than their scramble.
+Rails | Wheel | Your routine is working, order holding firm. Someone is caught in a repeating cycle, convinced bad luck is following them; a track and a rut look alike from above, so check which one you're on.
+Rails | Finish | You're running on schedule, steady and orderly. Someone faces a hard finality, or an anticlimax at the end of the line; every line has a terminus, and the routine you've built will carry you to the next one.
+Rails | Barrier | Order and routine are serving you. Someone is blocked by red tape, the line closed ahead of them; rails can be rerouted, so help them find the switch.
+Rails | Balloon | You're on track, steady and reliable. Someone near you is deflated, a fleeting joy already sinking; your routine isn't thrilling, but it's still there tomorrow, and that matters to someone falling.
+Rails | Rocket | Your routine is solid, the days in order. Someone just crashed after a short-lived glory, or watched a launch fail; rails are slow and dull and they get there, so offer them a seat.
+Rails | Parachute | Order keeps you on track. Someone is in freefall, or feels deserted by everyone who promised to catch them; your steady routine can be the ground they land on, so make room.
+Rails | Luggage | You're on track, the routine reliable. Someone is weighed down with baggage, or boarding unprepared; a train carries luggage easily, so help them stow it and enjoy the ride.
+Rails | Signpost | Order and routine are with you. Someone is sending mixed signals, or protesting the schedule; trains run on clear signals, so ask them to make theirs clear before you change course.
+Wheel | Door | Fortune is turning in your favor, the cycle on the rise. Someone has closed a door, or answered with rejection; the wheel keeps turning, and doors that shut today open again on the next spin.
+Wheel | Bridge | Your luck is good, the cycle favorable. Someone has burned a bridge, or drifted into estrangement; fortunes change, and so do feelings, so leave the way back open.
+Wheel | Anchor | The wheel is turning your way. Someone is stuck in inertia, dead weight keeping them from riding the cycle up; fortune favors those who move, so give them a reason to.
+Wheel | Compass | Fortune smiles on you right now. Someone is disoriented, or drifting morally, letting the wheel decide for them; luck is a tide, not a direction, so help them choose a heading.
+Wheel | Map | The cycle is turning up, fortune in your favor. Someone is overplanning, or following misdirection, trying to chart a wheel that won't hold still; luck can't be mapped, only met, so stay open.
+Wheel | Ship | Your fortune is rising, the wheel kind. Someone is drifting, or salvaging wreckage from their last venture; the wheel that sank them can lift them, so encourage them to set sail again.
+Wheel | Ladder | Luck is with you, the cycle good. Someone is social climbing, riding your fortune as their next rung, or has just fallen; wheels go down as well as up, so stay humble and generous.
+Wheel | Rails | Fortune is turning your way. Someone is stuck in monotony, or knocked off track; luck loves a change of routine, so maybe the turn of the wheel is their chance too.
+Wheel | Finish | The wheel is on your side, fortune rising. Someone faces a hard ending, or an anticlimax; every ending is a point on the wheel, not the end of it, so remind them it keeps turning.
+Wheel | Barrier | Your luck is good and the cycle kind. Someone is blocked by red tape, stuck behind barriers that seem permanent; fortune shifts, and so do obstacles, so help them hold on until the wheel comes round.
+Wheel | Balloon | Fortune is with you, the wheel turning up. Someone near you is deflated, a fleeting joy already gone; joys come round again, and your good luck is proof that the cycle continues.
+Wheel | Rocket | The wheel favors you now. Someone just crashed after a short-lived glory; fortune's wheel turns for them too, so encourage them to rebuild while it's on the way back up.
+Wheel | Parachute | Your fortune is turning, luck on your side. Someone is in freefall, or deserted by the people meant to catch them; the bottom of the wheel is where the rise begins, so stay close.
+Wheel | Luggage | Luck is with you, the cycle favorable. Someone is weighed down by baggage, or caught unprepared by a sudden turn; fortune doesn't wait, so help them travel light enough to catch it.
+Wheel | Signpost | The wheel is turning your way. Someone is sending mixed signals, or protesting every change; the wheel doesn't listen to protests, so help them stop fighting it and start riding.
+Finish | Door | Victory is yours, a real sense of closure. Someone has closed a door, or turned you down along the way; you finished anyway, and their rejection is now part of the story of how.
+Finish | Bridge | You've crossed the line, victory and closure at last. Someone has burned a bridge, or grown estranged during the race; winning is sweeter shared, so consider who you'd like at the finish with you.
+Finish | Anchor | The race is won, the chapter closed. Someone is stuck in inertia, dead weight that kept them from even starting; your victory can inspire them, so tell them how you crossed the starting line.
+Finish | Compass | Victory is yours, closure at hand. Someone is disoriented, or drifting morally, unsure what the race was even for; you know why you ran, so help them find their own reason.
+Finish | Map | You've finished, the goal reached. Someone is following misdirection, or still overplanning a race that's already over; put down the map and enjoy the moment.
+Finish | Ship | You've won, the closure earned. Someone is drifting, or salvaging wreckage from a voyage that didn't make port; your finish line is proof there's a shore, so tell them it's close.
+Finish | Ladder | Victory and closure are yours. Someone is social climbing, eager to share credit they didn't earn, or has just fallen; be generous, but keep the record honest.
+Finish | Rails | You've crossed the finish, the task complete. Someone is stuck in monotony, or knocked off their track; your victory shows that routine can lead somewhere, so share how you stayed on it.
+Finish | Wheel | The race is won, the chapter closed. Someone is caught in a repeating cycle, luck going round and round; finishing is how you step off the wheel, so help them see where their finish line is.
+Finish | Barrier | Victory is yours, closure at last. Someone is still stuck behind red tape, blocked from finishing their own race; you know the way past, so go back and show them.
+Finish | Balloon | You've won, and the closure feels real. Someone near you is deflated, a joy that came and went too fast; your victory lasts, so let them share in it rather than watch it float away.
+Finish | Rocket | The race is over and you've won. Someone just crashed after a short-lived glory, the fast start ending in failure; your steady finish is the lesson, so share it kindly.
+Finish | Parachute | Victory and closure are with you. Someone is in freefall, or feels deserted by the people meant to see them through; the finish line can be a place to catch them, so stay at the end and wait.
+Finish | Luggage | You've finished, the chapter closed. Someone is carrying old baggage across the line, or arrived at the end unprepared for what comes after; closure means unpacking, so help them set it down.
+Finish | Signpost | The race is won, the victory clear. Someone is sending mixed signals about it, or protesting the result; a finish line isn't up for debate, so accept their noise and enjoy what you earned.
+Barrier | Door | An obstacle stands in your way, but it's also a chance to rest. Someone has closed a door, or turned you down; between the barrier and the shut door, take the pause they're forcing on you.
+Barrier | Bridge | You've hit an obstacle, a natural place to stop and breathe. Someone has burned a bridge, or grown estranged; the barrier gives you time to think about whether that bridge is worth rebuilding.
+Barrier | Anchor | There's an obstacle in front of you, and it's a welcome respite. Someone is stuck in inertia, dead weight that's been holding them for longer than any barrier; resting is good, but don't let the pause turn into their kind of stillness.
+Barrier | Compass | You've reached an obstacle, a moment to catch your breath. Someone is disoriented, or drifting morally; use the pause to check your own compass before you push past.
+Barrier | Map | An obstacle blocks the way, but it gives you time. Someone is following misdirection, or overplanning a route around every barrier; sometimes the obstacle is the plan, so rest while it lasts.
+Barrier | Ship | There's an obstacle ahead, a forced respite. Someone is drifting, or salvaging wreckage from their last attempt; the pause is a chance to repair the ship before setting sail again.
+Barrier | Ladder | You've hit a barrier, and it's not a bad place to rest. Someone is social climbing, trying to use your obstacle as their rung, or has just fallen; take the respite and keep your footing.
+Barrier | Rails | An obstacle is in the way, and with it a pause. Someone is stuck in monotony, or knocked off their track; the barrier breaks the routine for everyone, so use it to rethink the line.
+Barrier | Wheel | You've met an obstacle, a natural place to stop. Someone is caught in a repeating cycle, bad luck coming round again; a barrier can interrupt the loop, so let it.
+Barrier | Finish | There's an obstacle in front of you, a moment's rest. Someone is facing a hard ending, or an anticlimax; the barrier you face isn't the end, it's a pause before the last stretch.
+Barrier | Balloon | You've hit an obstacle, and you can rest here. Someone near you is deflated, a fleeting joy that didn't last; the pause gives you both time to find something that floats longer.
+Barrier | Rocket | An obstacle blocks your way, a forced pause. Someone just crashed after a short-lived glory; slow down with them, because barriers keep rockets from launching before they're ready.
+Barrier | Parachute | There's an obstacle in front of you, a moment to stop. Someone is in freefall, or feels deserted; your barrier can be the ledge they catch on, so reach out while you're both paused.
+Barrier | Luggage | You've hit an obstacle, and the respite is welcome. Someone is weighed down by baggage, or unprepared for the road ahead; use the pause to help them repack before the way opens.
+Barrier | Signpost | An obstacle stands in the way, but the rest is real. Someone is sending mixed signals, or protesting the barrier loudly; you don't have to fight it with them, so take the pause and let the noise pass.
+Balloon | Door | Levity is lifting you up, a lightness in the air. Someone has closed a door, or turned you down flat; float over it, because a balloon doesn't need doors to rise.
+Balloon | Bridge | You're feeling uplifted, the mood light. Someone has burned a bridge, or drifted into estrangement; your lightness can carry you over the gap, so drift their way and see what happens.
+Balloon | Anchor | Levity and uplift are with you now. Someone is stuck in inertia, dead weight holding them down; you can't pull an anchor with a balloon, but you can remind them what rising feels like.
+Balloon | Compass | You're lifted, the mood light and bright. Someone is disoriented, or drifting from their values; a balloon goes where the wind goes, so make sure your lightness isn't carrying you somewhere you'd regret.
+Balloon | Map | Levity is with you, spirits rising. Someone is following misdirection, or overplanning the fun out of everything; balloons don't follow maps, so let yourself drift a little.
+Balloon | Ship | You're uplifted, the moment light. Someone is drifting, or picking through the wreckage of a voyage gone wrong; your lightness can be a signal flare, so float high enough that they see it.
+Balloon | Ladder | Levity and uplift are yours. Someone is social climbing, or has fallen hard from the top; a balloon rises without stepping on anyone, and that's a lesson worth sharing.
+Balloon | Rails | You're floating, the mood buoyant. Someone is stuck in monotony, or has jumped the tracks; your lightness is exactly what a dull routine needs, so invite them up for a while.
+Balloon | Wheel | You're lifted up, spirits high. Someone is caught in a repeating cycle, sure their bad luck will never break; a balloon floats above the wheel, and maybe you can help them see it from up there.
+Balloon | Finish | Levity is with you, the mood light. Someone faces a hard ending, or an anticlimax that fell flat; your lightness won't undo the ending, but it can soften the landing.
+Balloon | Barrier | You're uplifted, floating above it all. Someone is blocked by red tape, stuck behind barriers; balloons go over walls, so show them that lightness can find a way through.
+Balloon | Rocket | Levity and uplift are yours right now. Someone just crashed after a short-lived glory; a balloon rises gently and a rocket burns out, so offer them the gentler way up.
+Balloon | Parachute | You're floating, spirits light. Someone is in freefall, or deserted by the people meant to catch them; your lightness can slow their fall if you reach out, so drift close.
+Balloon | Luggage | You're lifted, the mood easy. Someone is weighed down by baggage, or unprepared for the trip; a balloon can't carry heavy bags, so help them choose what to leave on the ground.
+Balloon | Signpost | Levity and uplift are with you. Someone is sending mixed signals, or protesting the good mood; let them, because a balloon doesn't argue, it just rises.
+Rocket | Door | A breakthrough is igniting, the moment ready to launch. Someone has closed a door, or rejected you outright; rockets don't need doors, they go up and over, so light the fuse.
+Rocket | Bridge | Ignition is here, a breakthrough at hand. Someone has burned a bridge, or grown estranged; a launch is a good time to reach back, because you'll want them watching when you rise.
+Rocket | Anchor | You're on the verge of a breakthrough, the engines firing. Someone is stuck in inertia, dead weight holding them on the pad; you can't launch with an anchor attached, so cut loose before the countdown.
+Rocket | Compass | Ignition is happening, a breakthrough close. Someone is disoriented, or drifting morally; a rocket goes where it's pointed, so check the heading before you light the fuse.
 
 [Challenge]
 Sun | Moon | What crosses you is success itself: everyone is watching, and the glare is hard to bear. The reversed Moon shows the trap, an anxiety that tells you it's all about to go wrong.
