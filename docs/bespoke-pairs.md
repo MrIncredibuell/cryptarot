@@ -179,3 +179,4 @@ each batch covered.
 | 48     | suit tier, Present: Revelry: Microphone to Song; Games: Pawn to Spades | 128 |
 | 49     | suit tier, Present: Games: Spades to Teddy Bear | 128 |
 | 50     | suit tier, Present: Games: Teddy Bear; Signs: Balance to Hourglass | 128 |
+| 51     | suit tier, Present: Signs: Peace to Heartbreak (completes the Present suit tier) | 120 |
