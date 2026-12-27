@@ -175,3 +175,4 @@ each batch covered.
 | 45     | suit tier, Present: Body: Mind to Pact | 128 |
 | 46     | suit tier, Present: Body: Pact to Kiss; Revelry: Masks to Circus | 128 |
 | —     | polish: rewrote 447 same-suit Present lines in batches 41–46 that had fallen into one sentence template | 447 |
+| 47     | suit tier, Present: Revelry: Circus to Microphone | 128 |
