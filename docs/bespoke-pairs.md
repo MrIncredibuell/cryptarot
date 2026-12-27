@@ -103,11 +103,12 @@ Review the batch before merging: it's your deck's voice.
 
 ## Checkpoints
 
-- **File size.** `classic.pairs` is embedded in the CLI and in the web
-  page's wasm (currently about 1.3 MB gzipped). Revisit when the file
-  passes about 1 MB, roughly 7,000 lines. Options: split it into
-  per-position files, lazy-load it on the web, or leave it out of the wasm
-  build.
+- **File size.** `classic.pairs` is embedded in the CLI. The web page's
+  wasm is built without it (`-tags nopairs`) and fetches it separately, so
+  the page is usable before the pairs arrive. At about 1 MB (287 KB
+  gzipped) the file is cheap; if a full tier for every position (about
+  6 MB) makes the fetch slow, split it per position and fetch only the
+  positions a spread uses.
 - **Variety.** Once a pair has bespoke text, it always reads the same way in
   that position. If that gets stale, allow several alternatives per pair and
   let the hash choose between them.

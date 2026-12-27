@@ -8,8 +8,8 @@ import (
 	"syscall/js"
 )
 
-// main registers a global `cryptarot` object with read, lay and spreads
-// functions. Each returns a JSON string; failures are {"error": "..."}.
+// main registers a global `cryptarot` object with read, lay, spreads and
+// pairs functions. Each returns a JSON string; failures are {"error": "..."}.
 func main() {
 	js.Global().Set("cryptarot", js.ValueOf(map[string]any{
 		"read": js.FuncOf(func(_ js.Value, args []js.Value) any {
@@ -26,6 +26,12 @@ func main() {
 		}),
 		"spreads": js.FuncOf(func(js.Value, []js.Value) any {
 			return encode(spreads(), nil)
+		}),
+		"pairs": js.FuncOf(func(_ js.Value, args []js.Value) any {
+			if len(args) != 1 {
+				return encode(nil, errors.New("expected 1 argument"))
+			}
+			return encode(loadPairs(args[0].String()))
 		}),
 	}))
 	// Tell the page the functions are ready, then keep the program alive.

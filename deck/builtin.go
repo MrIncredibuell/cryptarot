@@ -1,7 +1,6 @@
 package deck
 
 import (
-	"embed"
 	"fmt"
 	"io/fs"
 	"path"
@@ -12,9 +11,6 @@ import (
 
 // DefaultName is the name of the deck returned by Default.
 const DefaultName = "classic"
-
-//go:embed decks/*.deck decks/*.pairs
-var builtinFS embed.FS
 
 var (
 	builtinMu    sync.Mutex

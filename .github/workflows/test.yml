@@ -20,5 +20,7 @@ jobs:
         run: test -z "$(gofmt -l .)" || (gofmt -l . && exit 1)
       - run: go vet ./...
       - run: go test ./...
+      - name: test the web build's nopairs mode
+        run: go test -tags nopairs ./deck ./cmd/cryptarot-wasm
       - name: vet and build the web page
-        run: GOOS=js GOARCH=wasm go vet ./cmd/cryptarot-wasm && ./web/build.sh
+        run: GOOS=js GOARCH=wasm go vet -tags nopairs ./cmd/cryptarot-wasm && ./web/build.sh

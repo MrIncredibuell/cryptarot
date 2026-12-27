@@ -198,6 +198,30 @@ function init() {
   btn.disabled = false;
   btn.textContent = "Draw";
   fromHash();
+  loadPairs();
+}
+
+// The wasm is built without the bespoke pair interpretations to keep it
+// small. They're fetched once the page is usable; until they arrive (or if
+// the fetch fails), readings use the generated interpretations. Once loaded,
+// the reading on screen is redrawn with the bespoke text.
+async function loadPairs() {
+  try {
+    const res = await fetch("classic.pairs.txt");
+    if (!res.ok) throw new Error(res.status + " " + res.statusText);
+    call("pairs", await res.text());
+  } catch (e) {
+    console.warn("cryptarot: using generated interpretations only:", e.message);
+    return;
+  }
+  if (!$("reading").hidden) redraw();
+}
+
+// redraw re-renders the current reading in place, keeping the scroll position.
+function redraw() {
+  const y = window.scrollY;
+  fromHash();
+  window.scrollTo(0, y);
 }
 
 window.addEventListener("cryptarot-ready", init, { once: true });
