@@ -165,3 +165,4 @@ each batch covered.
 | 40     | suit tier, Present: Tools suit, Scales/Wand through Pickaxe; Treasures suit, Chalice through Gem/Purse | 128 |
 | 41     | suit tier, Present: Treasures: Gem to Bell | 128 |
 | 42     | suit tier, Present: Treasures: Bell to Feather; Journeys: Door to Compass | 128 |
+| 43     | suit tier, Present: Journeys: Compass to Rocket | 128 |
