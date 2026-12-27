@@ -214,7 +214,12 @@ interpretations, but links to other spreads still render.
   The bytes alone determine the cards, so **Share reading only** drops `q` and
   still shows the same reading. Fragments are never sent to the server.
 
-Build it with `./web/build.sh`, which writes `dist/web/`. To try it locally:
+Build it with `./web/build.sh`, which writes `dist/web/`. The wasm is built
+with `-tags nopairs`, leaving out the bespoke interpretations to keep the
+download small. The page fetches them separately once it's running (as
+`classic.pairs.txt`, so hosts serve it compressed) and redraws the reading.
+Until they arrive, or if they can't be fetched, readings use the generated
+interpretations. To try it locally:
 
 ```
 ./web/build.sh && python3 -m http.server -d dist/web

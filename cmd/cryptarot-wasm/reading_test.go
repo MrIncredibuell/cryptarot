@@ -2,10 +2,14 @@ package main
 
 import (
 	"encoding/hex"
+	"fmt"
+	"os"
+	"strings"
 	"testing"
 
 	"github.com/MrIncredibuell/cryptarot"
 	"github.com/MrIncredibuell/cryptarot/deck"
+	"github.com/MrIncredibuell/cryptarot/interpret"
 	"github.com/MrIncredibuell/cryptarot/spread"
 )
 
@@ -75,5 +79,62 @@ func TestLayErrors(t *testing.T) {
 		if _, err := lay(tc.hex, tc.spread); err == nil {
 			t.Errorf("lay(%q, %q): want error", tc.hex, tc.spread)
 		}
+	}
+}
+
+// The page fetches classic.pairs and passes it to loadPairs; afterwards
+// readings must use the bespoke text, matching the CLI.
+func TestLoadPairs(t *testing.T) {
+	text, err := os.ReadFile("../../deck/decks/classic.pairs")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer func(d *deck.Deck) { current = d }(current)
+
+	if _, err := loadPairs("[Present]\nNoSuchCard | King | nope\n"); err == nil {
+		t.Error("loadPairs with a bad card: want error")
+	}
+	n, err := loadPairs(string(text))
+	if err != nil {
+		t.Fatal(err)
+	}
+	want, err := deck.Default().WithPairs(strings.NewReader(string(text)))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if n == 0 || n != want.NumPairs() {
+		t.Fatalf("loadPairs: %d pairs, want %d", n, want.NumPairs())
+	}
+	plain, err := deck.Default().WithPairs(strings.NewReader(""))
+	if err != nil {
+		t.Fatal(err)
+	}
+	cross, err := spread.Builtin("cross")
+	if err != nil {
+		t.Fatal(err)
+	}
+	bespoke := 0
+	for i := 0; i < 200; i++ {
+		q := fmt.Sprint("question ", i)
+		r, err := cryptarot.Read([]byte(q), cross, want)
+		if err != nil {
+			t.Fatal(err)
+		}
+		v, err := read(q, "cross")
+		if err != nil {
+			t.Fatal(err)
+		}
+		for j, g := range r.Groups {
+			text, _ := interpret.Group(want, g)
+			if got := v.Groups[j].Interpretation; got != text {
+				t.Errorf("%q %s: got %q, want %q", q, g.Position, got, text)
+			}
+			if generated, _ := interpret.Group(plain, g); text != generated {
+				bespoke++
+			}
+		}
+	}
+	if bespoke == 0 {
+		t.Error("no reading used a bespoke interpretation; pick more inputs")
 	}
 }
