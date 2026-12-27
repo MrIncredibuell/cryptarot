@@ -161,3 +161,4 @@ each batch covered.
 | 37     | suit tier, Present: Alchemy suit, Alembic/Salt through Sulfur | 128 |
 | 38     | suit tier, Present: Alchemy suit, Quintessence through Egg; Tools suit, Sword through Wand/Hook | 128 |
 | 39     | suit tier, Present: Tools suit, Wand/Magnet through Scales/Sword | 128 |
+| 40     | suit tier, Present: Tools suit, Scales/Wand through Pickaxe; Treasures suit, Chalice through Gem/Purse | 128 |
