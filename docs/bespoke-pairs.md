@@ -156,3 +156,4 @@ each batch covered.
 | 32     | suit tier, Present: Places suit, Ruin/Wall through Hospital/Tower | 128 |
 | 33     | suit tier, Present: Places suit, Hospital/Temple through Chapel; Weather suit, Lightning through Cloud/Spring | 128 |
 | 34     | suit tier, Present: Weather suit, Cloud/Summer through Eclipse/Tornado | 128 |
+| 35     | suit tier, Present: Weather suit, Eclipse/Fog through Heat; Astrology suit, Aries through Scorpio/Sun | 128 |
