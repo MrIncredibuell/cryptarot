@@ -155,3 +155,4 @@ each batch covered.
 | 31     | suit tier, Present: Food suit, Milk through Candy; Places suit, Castle through Ruin/Monument | 128 |
 | 32     | suit tier, Present: Places suit, Ruin/Wall through Hospital/Tower | 128 |
 | 33     | suit tier, Present: Places suit, Hospital/Temple through Chapel; Weather suit, Lightning through Cloud/Spring | 128 |
+| 34     | suit tier, Present: Weather suit, Cloud/Summer through Eclipse/Tornado | 128 |
