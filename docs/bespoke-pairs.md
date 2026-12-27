@@ -153,3 +153,4 @@ each batch covered.
 | 29     | suit tier, Present: Plants suit, Mushroom through Herb; Food suit, Apple through Honey/Chili | 128 |
 | 30     | suit tier, Present: Food suit, Honey/Cake through Milk/Apple | 128 |
 | 31     | suit tier, Present: Food suit, Milk through Candy; Places suit, Castle through Ruin/Monument | 128 |
+| 32     | suit tier, Present: Places suit, Ruin/Wall through Hospital/Tower | 128 |
