@@ -167,3 +167,4 @@ each batch covered.
 | 42     | suit tier, Present: Treasures: Bell to Feather; Journeys: Door to Compass | 128 |
 | 43     | suit tier, Present: Journeys: Compass to Rocket | 128 |
 | 44     | suit tier, Present: Journeys: Rocket to Signpost; Body: Eye to Mind | 128 |
+| 45     | suit tier, Present: Body: Mind to Pact | 128 |
