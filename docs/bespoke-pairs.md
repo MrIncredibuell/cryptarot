@@ -159,3 +159,4 @@ each batch covered.
 | 35     | suit tier, Present: Weather suit, Eclipse/Fog through Heat; Astrology suit, Aries through Scorpio/Sun | 128 |
 | 36     | suit tier, Present: Astrology suit, Scorpio/Moon through World; Alchemy suit, Alembic/Vial through Alembic/Mercury | 128 |
 | 37     | suit tier, Present: Alchemy suit, Alembic/Salt through Sulfur | 128 |
+| 38     | suit tier, Present: Alchemy suit, Quintessence through Egg; Tools suit, Sword through Wand/Hook | 128 |
