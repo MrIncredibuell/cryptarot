@@ -100,6 +100,11 @@ Review the batch before merging: it's your deck's voice.
 - Meanings can be paraphrased; you don't have to quote them. Placeholders
   (`{a}`, `{s}`, …) work, but fixed text usually reads better.
 - Don't use ` #` inside an interpretation; it starts a comment.
+- Vary the sentence shape. In long same-suit runs it's easy to fall into
+  one template ("X is with you. Someone is [shadow], or [shadow];
+  [advice]"). Lead with the image, the other person, the advice or a
+  question instead, and don't always name both shadow meanings. Check
+  each group of 8 lines; more than 2 in the same shape is too many.
 
 ## Checkpoints
 
@@ -169,3 +174,4 @@ each batch covered.
 | 44     | suit tier, Present: Journeys: Rocket to Signpost; Body: Eye to Mind | 128 |
 | 45     | suit tier, Present: Body: Mind to Pact | 128 |
 | 46     | suit tier, Present: Body: Pact to Kiss; Revelry: Masks to Circus | 128 |
+| —     | polish: rewrote 447 same-suit Present lines in batches 41–46 that had fallen into one sentence template | 447 |
