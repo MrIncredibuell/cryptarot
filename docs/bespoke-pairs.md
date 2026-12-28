@@ -180,3 +180,4 @@ each batch covered.
 | 49     | suit tier, Present: Games: Spades to Teddy Bear | 128 |
 | 50     | suit tier, Present: Games: Teddy Bear; Signs: Balance to Hourglass | 128 |
 | 51     | suit tier, Present: Signs: Peace to Heartbreak (completes the Present suit tier) | 120 |
+| 52     | suit tier, Challenge: People: King through Hermit | 128 |
