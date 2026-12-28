@@ -182,3 +182,4 @@ each batch covered.
 | 51     | suit tier, Present: Signs: Peace to Heartbreak (completes the Present suit tier) | 120 |
 | 52     | suit tier, Challenge: People: King through Hermit | 128 |
 | 53     | suit tier, Challenge: People: Hermit through Villain; Mythical: Ghost to Devil | 128 |
+| 54     | suit tier, Challenge: Mythical: Devil through Elf | 128 |
