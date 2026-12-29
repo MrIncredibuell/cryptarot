@@ -25,3 +25,22 @@ func TestNegativeNext(t *testing.T) {
 		t.Errorf("error doesn't mention -next: %q", errOut.String())
 	}
 }
+
+// -next must print exactly as many blank pairs as requested. The "all" tier
+// is used because it is far too large to run out of missing pairs.
+func TestNextPrintsRequestedCount(t *testing.T) {
+	var out, errOut bytes.Buffer
+	code := run([]string{"-next", "3", "-position", "Outcome", "-tier", "all"}, &out, &errOut)
+	if code != 0 {
+		t.Fatalf("exit code %d, want 0: %s", code, errOut.String())
+	}
+	got := 0
+	for _, line := range strings.Split(out.String(), "\n") {
+		if strings.HasSuffix(line, "|") {
+			got++
+		}
+	}
+	if got != 3 {
+		t.Errorf("got %d blank pairs, want 3:\n%s", got, out.String())
+	}
+}
