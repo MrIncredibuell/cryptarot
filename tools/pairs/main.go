@@ -36,6 +36,9 @@ func main() {
 	os.Exit(run(os.Args[1:], os.Stdout, os.Stderr))
 }
 
+// run executes the command with the given arguments (excluding the program
+// name) and returns its exit code: 0 on success or when help is requested,
+// 1 if the deck can't be loaded, and 2 for invalid flags.
 func run(args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet("pairs", flag.ContinueOnError)
 	fs.SetOutput(stderr)
@@ -44,6 +47,16 @@ func run(args []string, stdout, stderr io.Writer) int {
 	position := fs.String("position", "", "position for -next, e.g. Outcome")
 	tierName := fs.String("tier", "self", "tier for -next: self, suit or all")
 	if err := fs.Parse(args); err != nil {
+		// Parse has already printed the usage; asking for help isn't a failure.
+		if err == flag.ErrHelp {
+			return 0
+		}
+		return 2
+	}
+	// The loop below stops when its count equals *next, which a negative
+	// value would never reach.
+	if *next < 0 {
+		fmt.Fprintln(stderr, "pairs: -next must not be negative")
 		return 2
 	}
 
