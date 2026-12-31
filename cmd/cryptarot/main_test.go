@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"fmt"
 	"os"
 	"path/filepath"
 	"strings"
@@ -99,17 +100,24 @@ func TestUnknownFormat(t *testing.T) {
 	}
 }
 
-func TestBespokePairPositionTypo(t *testing.T) {
-	dir := t.TempDir()
+// Pair text for a position that never deals pairs would never be shown, so
+// the CLI must reject it, whether it's a typo or a quad-only position.
+func TestBespokePairPositionUnused(t *testing.T) {
 	src, err := os.ReadFile("../../deck/decks/classic.deck")
 	if err != nil {
 		t.Fatal(err)
 	}
-	deckPath := filepath.Join(dir, "mine.deck")
-	os.WriteFile(deckPath, src, 0o644)
-	os.WriteFile(filepath.Join(dir, "mine.pairs"), []byte("[Outcomes]\nKing | Storm | typo\n"), 0o644)
-	_, errOut, code := runCLI(t, "", "-deck", deckPath, "-spread", "cross", "x")
-	if code == 0 || !strings.Contains(errOut, `no spread has the position "Outcomes"`) {
-		t.Errorf("exit %d, stderr %q", code, errOut)
+	for _, position := range []string{"Outcomes", "Future", "Reading"} {
+		t.Run(position, func(t *testing.T) {
+			dir := t.TempDir()
+			deckPath := filepath.Join(dir, "mine.deck")
+			os.WriteFile(deckPath, src, 0o644)
+			os.WriteFile(filepath.Join(dir, "mine.pairs"), []byte("["+position+"]\nKing | Storm | unused\n"), 0o644)
+			_, errOut, code := runCLI(t, "", "-deck", deckPath, "-spread", "cross", "x")
+			want := fmt.Sprintf("no pair spread has the position %q", position)
+			if code != 1 || !strings.Contains(errOut, want) {
+				t.Errorf("exit %d, stderr %q; want exit 1 and %q", code, errOut, want)
+			}
+		})
 	}
 }

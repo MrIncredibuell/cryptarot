@@ -42,10 +42,14 @@ func Builtins() []Spread {
 	return out
 }
 
-// HasPosition reports whether any built-in spread has the named position,
-// ignoring case.
-func HasPosition(name string) bool {
+// HasPairPosition reports whether any built-in spread that deals pairs has
+// the named position, ignoring case. Other spreads don't count because only
+// pairs are interpreted.
+func HasPairPosition(name string) bool {
 	for _, s := range builtins {
+		if s.GroupSize != 2 {
+			continue
+		}
 		for _, p := range s.Positions {
 			if strings.EqualFold(p, strings.TrimSpace(name)) {
 				return true
