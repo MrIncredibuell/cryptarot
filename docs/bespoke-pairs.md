@@ -210,3 +210,4 @@ each batch covered.
 | 74     | suit tier, Challenge: Alchemy: Transmutation through Egg; Objects: Sword to Wand | 64 |
 | 75     | suit tier, Challenge: Objects: Wand through Hammer | 64 |
 | 76     | suit tier, Challenge: Objects: Hammer through Magnet; Scales / Sword | 64 |
+| 77     | suit tier, Challenge: Objects: Scales through Broom | 64 |
