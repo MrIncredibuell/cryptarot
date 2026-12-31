@@ -206,3 +206,4 @@ each batch covered.
 | 70     | suit tier, Challenge: Astrology: Sun through World; Alchemy: Alembic | 64 |
 | 71     | suit tier, Challenge: Alchemy: Alembic through Stone | 64 |
 | 72     | suit tier, Challenge: Alchemy: Stone through Sulfur | 64 |
+| 73     | suit tier, Challenge: Alchemy: Quintessence through Transmutation | 64 |
