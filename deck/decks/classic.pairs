@@ -420,7 +420,7 @@ Hermit | Mother | You need time alone with your thoughts. Someone's care is smot
 Hermit | Fool | Introspection is the right path right now, slow and inward. Someone nearby is acting recklessly, and their folly pulls you back to the world; you don't have to fix it, just keep your lantern lit.
 Hermit | Magician | You're turning inward, seeking truth in solitude. A charlatan is offering easy answers to pull you out of your search; the quiet work is slower, but what you find there will be real.
 Hermit | Guard | Solitude and reflection are calling, and you need time alone. Rigid rules and blind obedience make the outside world feel suffocating; step away from the noise, but remember to return with what you learn.
-# Suit tier, People: Hermit through Villain; Mythical: Ghost to Devil (batch 23).
+# Suit tier, People: Hermit through Villain; Spirits: Ghost to Devil (batch 23).
 Hermit | Builder | You need solitude to think, and the quiet is doing you good. The work keeps calling, though, endless toil or a tempting shortcut; step back long enough to see whether the job needs more hours or simply a better plan.
 Hermit | Assassin | Time alone is helping you see clearly right now. Someone is using your absence to move quietly against you, ruthless while you're away; reflect, but keep one window facing the road.
 Hermit | Seeker | You're turning inward, and the introspection is honest. The risk is that inner searching turns suspicious and obsessive, picking at every motive including your own; look gently, and know when to put the lantern down.
@@ -549,7 +549,7 @@ Ghost | Golem | Something from the past lingers, felt but unseen. A soulless rou
 Devil | Ghost | Indulgence and the shadow self are in charge right now, and part of you is enjoying it. Underneath is a haunting, an unresolved past that the indulgence helps you avoid; face it, and the craving loses its grip.
 Devil | Ogre | Your shadow self is loose, and indulgence feels easy. Rage or bullying is close by, maybe someone else's, maybe yours; the shadow is worth knowing, but it shouldn't be holding the club.
 Devil | Death | Indulgence is tempting you, the shadow self whispering yes. Beneath it is a fear of change, the comfort of staying exactly where you are; pleasure is fine, but not as a hiding place from what needs to end.
-# Suit tier, Mythical: Devil through Elf (batch 24).
+# Suit tier, Spirits: Devil through Elf (batch 24).
 Devil | Vampire | Indulgence has the upper hand right now, and the shadow self is enjoying the feast. Someone, or something, is quietly feeding on you while you're distracted; enjoy what you enjoy, but notice who is getting fat on your appetite.
 Devil | Zombie | Your shadow self is awake, and indulgence feels like freedom. The trouble is that it's become mindless, the same craving on repeat because everyone around you does it too; real rebellion would be choosing on purpose.
 Devil | Mermaid | Indulgence is calling, and the shadow self wants to answer. A sweeter temptation is singing underneath, promising this one will be different; it's the same rocks with better music, so keep your hands on the wheel.
@@ -678,7 +678,7 @@ Elf | Fairy | You're creating with long-practiced skill, refined and graceful. M
 Elf | Genie | Your artistry is strong, and you have time to make it last. Careless words, a hasty promise or a flippant commission, could bind you to work you'll regret; choose carefully what you agree to make.
 Elf | Dragon | You're crafting something enduring, elegant and skilled. Greed or wrath is stirring, someone wanting to hoard your work or your own frustration rising; the art matters more than who owns it.
 Elf | Unicorn | Artistry and longevity are your gifts, refined over time. You're chasing an unattainable ideal, perfection that keeps receding; good work is better than perfect work that never gets done.
-# Suit tier, Mythical: Elf through Golem; Animals: Lion to Fox (batch 25).
+# Suit tier, Spirits: Elf through Golem; Animals: Lion to Fox (batch 25).
 Elf | Angel | Your artistry is long-practiced and you're making something to outlast you. Someone self-righteous is judging the work by their own narrow standard; take the useful note, if there is one, and let the rest of the sermon go.
 Elf | Troll | You're crafting with patience and grace, thinking in decades rather than days. A gatekeeper is demanding a toll before the work can be shown, a fee or a favor; find out whether the bridge is worth crossing before you pay.
 Elf | Kraken | Artistry and endurance are on your side, refined and calm. Something chaotic is rising under the work, a flood of feeling or events that threatens to swamp the careful craft; let some of that wildness into the art instead of fighting it.
@@ -1452,7 +1452,7 @@ Cherries | Milk | Sweetness and romance are with you. Someone has grown dependen
 Cherries | Stew | You're enjoying a sweet season, romantic and bright. Resentment is simmering nearby, a muddled pot of grievances; enjoy the cherries, but don't ignore the smell from the stove.
 Cherries | Candy | Romance and sweetness define this moment. Someone is offering empty promises, candy-coated and hollow; real cherries have pits, and real romance has substance.
 Milk | Apple | Nourishment and kindness are flowing from you right now; you're caring for others gently. Someone nearby is tempted by forbidden fruit, wanting what they shouldn't; your kindness can steady them, but you can't make the choice for them.
-# Suit tier, Food: Milk through Candy; Places: Castle to Ruin (batch 31).
+# Suit tier, Food: Milk through Candy; Buildings: Castle to Ruin (batch 31).
 Milk | Bread | Nourishment and kindness are flowing from you right now, gentle and steady. Someone close is going without, or stuck in a routine so stale it's lost its taste; a warm glass and a fresh loaf can say more than advice.
 Milk | Wine | You're offering simple kindness, the kind that sustains. Around you the celebration is sliding into excess, someone drinking past the point of joy; be the one who brings warm milk at the end of the night.
 Milk | Cheese | Kindness and nourishment are your gifts at the moment. Someone has gone stubborn, or an old arrangement is quietly spoiling; remember that milk becomes cheese with patience, and patience may turn this too.
@@ -1581,7 +1581,7 @@ Ruin | Fountain | You're surrounded by history, learning from what came before. 
 Ruin | Factory | History and its lessons are with you. Drudgery and dehumanization are grinding people nearby; every great ruin has a story about what happened when people were treated as tools.
 Ruin | Arena | You're walking through the past, learning its lessons. Someone is turning conflict into bloodsport; the ruined arenas of history are full of crowds who cheered and forgot.
 Ruin | Monument | History is speaking, and you're listening. Someone is idolizing the past, ossifying around old glories; ruins teach that monuments crumble, and what lasts is what you learn.
-# Suit tier, Places: Ruin through Hospital (batch 32).
+# Suit tier, Buildings: Ruin through Hospital (batch 32).
 Ruin | Wall | History has lessons for you right now, written in broken stone. Nearby, walls are going up between people, dividing and excluding; every ruin you walk through once had walls like that, and they didn't save it.
 Ruin | Scaffold | You're learning from the past, reading the old foundations. Someone's situation is shaky, a scaffold that might give way, or they're facing public condemnation; history says that how a community treats its condemned is what it's remembered for.
 Ruin | City | The past is speaking, and you're listening carefully. The city around you has grown anonymous and corrupt, too busy to remember anything; ruins are what cities become when nobody pays attention, so pay attention.
@@ -1710,7 +1710,7 @@ Fortress | Hospital | Strength and resilience are with you. Someone you care abo
 Fortress | Chapel | You're resilient, standing strong after much testing. Nearby, people are making hasty vows or performing empty rituals; your strength comes from commitments that actually held, so share what that took.
 Hospital | Castle | Recovery and care are the theme right now; something is healing, slowly and properly. Someone close has shut themselves inside castle walls, safe but isolated; healing works better with visitors, so knock gently on the gate.
 Hospital | Tower | You're in a season of care and recovery, mending what was broken. Someone nearby is building too high too fast, hubris that could send them crashing; recovery teaches patience, and that's a lesson worth sharing.
-# Suit tier, Places: Hospital and Chapel; Weather: Lightning to Cloud (batch 33).
+# Suit tier, Buildings: Hospital and Chapel; Weather: Lightning to Cloud (batch 33).
 Hospital | Temple | Recovery and care are the work of this moment; something is mending, and it's being tended properly. Nearby, an old faith has hardened into dogma, offering rules where comfort is needed; healing comes from what helps, not from what's prescribed by habit.
 Hospital | House | You're in a season of care, either giving it or receiving it. At home, complacency has crept in, or the strain of illness is turning into domestic strife; tired caregivers snap, so share the load before tempers fray.
 Hospital | Hut | Recovery is underway, slow and real. Someone close doesn't have the resources for the same care, living in poverty and exposure; healing shouldn't depend on what you can afford, so look for ways to share what you have.
@@ -4552,7 +4552,7 @@ Hermit | Mother | You need distance, and someone keeps closing it. Smothering co
 Hermit | Fool | You've been thinking for a long time, maybe too long. The overcorrection is a reckless leap taken just to end the waiting, with all that careful thought thrown out at once.
 Hermit | Magician | A pause threatens to become permanent. Someone may offer a false shortcut back, promising instant answers that real reflection would never give; distrust anything that easy.
 Hermit | Guard | Your mind is turned inward while the world keeps moving. Outside pressure can replace it with rigid duty and blind obedience, so that you stop thinking altogether.
-# Suit tier, Challenge: People: Hermit through Villain; Mythical: Ghost to Devil (batch 53).
+# Suit tier, Challenge: People: Hermit through Villain; Spirits: Ghost to Devil (batch 53).
 Hermit | Builder | You want to work alone and answer to no one. Fine, but who checks the joints? Grinding away in private invites both kinds of failure: toil nobody sees, and corners cut because nobody will.
 Hermit | Assassin | You keep your thoughts hidden, and quiet has its uses. Silence can be turned against you, though: while you look inward, someone else may be planning a betrayal in the same dark.
 Hermit | Seeker | You want to understand everything before you act. Endless questioning curdles into suspicion, and the search for meaning becomes its own obsession. At some point, decide with what you know.
@@ -4681,7 +4681,7 @@ Ghost | Golem | You tried to replace a memory. A soulless routine built to fill 
 Devil | Ghost | A craving feels new, but it isn't. Look at its root: an unresolved past the indulgence is trying to numb, haunting you more each time you reach for it.
 Devil | Ogre | Your shadow self is a side you'd rather not admit. When it breaks out, it comes as rage that bullies the people nearby, appetite turned ugly when denied.
 Devil | Death | A pleasure has gone on too long. Stagnation in a comfortable habit, and fear of change dressed up as enjoying life, are keeping you in it.
-# Suit tier, Challenge: Mythical: Devil through Elf (batch 54).
+# Suit tier, Challenge: Spirits: Devil through Elf (batch 54).
 Devil | Vampire | A craving tastes sweet at first. Feed it, and it starts feeding on you: your time, money, and energy draining away into something that lives off you instead of the other way around.
 Devil | Zombie | The part of you that wants what it wants won't go away if ignored; it goes numb. Life slides onto autopilot, mindless habits repeated because everyone around you does them too.
 Devil | Mermaid | Temptation knows your name and sings it. Just one more, it promises, and each time you listen you drift a little further from shore.
@@ -4810,7 +4810,7 @@ Elf | Fairy | High craft and a light heart don't always mix. Capricious changes 
 Elf | Genie | Your talent seems endless. Careless words to patrons or friends, and a gift used without thought, can bring consequences that talent can't fix.
 Elf | Dragon | A long-lived skill attracts someone who wants to own it. Greed that hoards beautiful things grows furious when they're shared with anyone else.
 Elf | Unicorn | Your art chases an ideal. That ideal is an illusion, a perfection that can't be reached, and a standard so high that nothing you make satisfies.
-# Suit tier, Challenge: Mythical: Elf through Golem; Animals: Lion to Fox (batch 55).
+# Suit tier, Challenge: Spirits: Elf through Golem; Animals: Lion to Fox (batch 55).
 Elf | Angel | Your standards for the work are very high, and they're starting to look like a moral position. Judging others for sloppier craft, self-righteous about taste, turns artistry into a pulpit nobody asked you to climb.
 Elf | Troll | You've spent years getting good, and now someone stands at the gate demanding a fee before your work can be seen. Pay too readily and the toll keeps rising; that's extortion, however official it looks.
 Elf | Kraken | Long, patient craft meets something huge and wild. When the unknown rises all at once, careful work can be swamped by chaos. Protect what you've made before the wave arrives, not after.
@@ -5068,7 +5068,7 @@ Spider | Butterfly | You're weaving something patient. A fickle shift of interes
 Spider | Whale | Careful design takes long, solitary work. The loneliness of it can deepen until it feels like drowning in your own head. Show someone the web, even unfinished.
 Spider | Horse | Patience in building is your task. Restless wildness can tear through the threads before they're set, undoing the quiet work of days. Slow your hands, and let the glue dry.
 Spider | Stag | Your design attracts a rival. Rivalry can become persecution, someone proud trying to tear down the web because they didn't spin it.
-# Suit tier, Challenge: Animals: Spider through Cat; Nature: Rose to Tulip (batch 57).
+# Suit tier, Challenge: Animals: Spider through Cat; Plants: Rose to Tulip (batch 57).
 Spider | Swan | Your careful plan involves someone graceful and loyal. If they sense they're part of a design, jealousy and sharp words may follow; nobody likes discovering they were a thread in someone else's web.
 Spider | Cat | Patience and design meet someone who won't be planned around. Caprice and indifference slip through every web; build in room for the one person who will always do as they please.
 Whale | Lion | Depth is the obstacle: feelings too big to surface easily. Pride makes it worse, insisting on strength and command when what's needed is the long, quiet dive.
@@ -5197,7 +5197,7 @@ Tulip | Bamboo | Hope is new and fragile. Yield too quickly to someone you've ju
 Tulip | Lotus | New love is frightening. Escapism floats above it, detached and serene, so you never risk falling. You also never get to land.
 Tulip | Hyacinth | Hope blooms, and regret over a past love lingers. Jealousy of an ex, or of your own younger self, can spoil the new flower.
 Tulip | Cactus | You're hoping for love, and the person you like is prickly. Defensiveness keeps new love out. Be gentle, but don't bleed for someone who won't soften.
-# Suit tier, Challenge: Nature: Tulip through Clover (batch 58).
+# Suit tier, Challenge: Plants: Tulip through Clover (batch 58).
 Tulip | Pine | New love is opening, and someone meets it with a cold, rigid face. Coldness can freeze a bud before it blooms; don't mistake their winter for a verdict on your spring.
 Tulip | Oak | Hope wants to plant something new, and an old, unbending loyalty refuses to make room. Inflexibility can uproot a fresh start as surely as a storm; ask which roots still feed you.
 Tulip | Palm | A new romance feels effortless, and that's the warning. A false paradise lets you skip the work of knowing someone, and idleness in early love grows into indifference later.
@@ -5326,7 +5326,7 @@ Clover | Mushroom | Blessings feel magical, and that makes hallucination easy. W
 Clover | Wheat | You're lucky, but resources are thin. Scarcity behind a lucky streak is the gambler's trap. Store some fortune for the lean season.
 Clover | Seedling | Luck is on your side, but growth is slow. Delay can make blessings feel empty. Good fortune needs time to turn into something real.
 Clover | Herb | Fortune has smiled, and something has grown out of hand in the good weather. Bitter medicine is needed to prune what luck let run wild, before it crowds out the clover itself.
-# Suit tier, Challenge: Nature: Mushroom through Herb; Food: Apple to Honey (batch 59).
+# Suit tier, Challenge: Plants: Mushroom through Herb; Food: Apple to Honey (batch 59).
 Mushroom | Rose | Hidden growth is the obstacle: something spreading underground that you can't see yet. In love, it shows up as thorns nobody expected, an affection that has been quietly fading below the surface.
 Mushroom | Wilted Rose | Beneath the surface, an old network of grief is still spreading. Stagnant bitterness feeds on what you never dealt with; the rot you can't see is the rot that keeps growing.
 Mushroom | Sunflower | What you can't see is connected to everything. Blind faith that all is well up top ignores the web of roots below. Naivety about hidden ties will cost you.
