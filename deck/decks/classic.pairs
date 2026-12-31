@@ -5842,6 +5842,71 @@ Fortress | Hospital | Strength faces illness. No walls defend against what's hap
 Fortress | Chapel | Under pressure, you're tempted to make a quick vow. Promises made during a siege, out of fear or desperation, can become empty rituals once the danger passes. Wait for peacetime.
 Hospital | Castle | Recovery is what stands in your way, slow and unglamorous. Retreating into confinement during healing can become isolation that outlasts the illness.
 Hospital | Tower | Recovery needs time, and ambition won't wait. Climbing back to full speed too soon is hubris, and collapse follows a healing that was rushed. The tower will still be there in a month.
+# Suit tier, Challenge: Buildings: Hospital, Chapel; Weather: Lightning to Snowflake (batch 63).
+Hospital | Temple | Recovery is the hard part now, and tradition has opinions about how it should go. When dogma overrules the doctor, or faith becomes a hollow substitute for treatment, healing stalls. Take the medicine and say the prayer.
+Hospital | House | You're getting better, slowly, and home is where it has to happen. Complacency about the routine, or strife over who does the caring, can make a sickroom of the whole house. Share the load out loud.
+Hospital | Hut | Care is needed, and money is short. Poverty turns recovery into a series of impossible choices, and exposure makes every small illness worse. Ask about every kind of help available; there's usually more than you think.
+Hospital | Ruin | Healing has been put off for too long. Neglect of an old injury, physical or otherwise, has let it decay into something harder to treat. It's late, but it isn't too late; start today.
+Hospital | Fountain | Recovery takes resources, and they're draining away. Treatments that don't help and wishes for a miracle cure waste what you'll need for the slow path that actually works.
+Hospital | Factory | Care has become an assembly line. Rushed appointments and paperwork make you feel like a part being serviced rather than a person being healed. Insist on being seen, and bring someone who'll insist with you.
+Hospital | Arena | Getting well has become a public contest. Comparing recoveries, or having your illness turned into a spectacle for others' opinions, adds a fight you don't need. Heal at your own pace and in private.
+Hospital | Monument | Care is shaped by how it's always been done. Ossified practice, treatment that's revered rather than reviewed, can miss what's new. It's fine to ask for a second opinion.
+Hospital | Wall | You need care, and something keeps you apart from it. A boundary, a rule, or a gap between departments leaves you on the wrong side of the help you need. Find the person who can open the door.
+Hospital | Scaffold | Recovery is underway, propped up by support that feels shaky. Instability in the plan invites condemnation, yours or others'. Scaffolding is supposed to look temporary; lean on it anyway.
+Hospital | City | Care is available in the crowded city, but you're one of thousands. Anonymity in a big system means things slip, and corners get cut where no one's watching. Keep your own notes.
+Hospital | Fortress | Healing needs openness, and you've put up walls. Defensiveness about being ill, treating every helper as an intruder, keeps the recovery under siege. Let one person past the gate.
+Hospital | Chapel | Illness is pushing toward a hasty promise. Vows made in a hospital bed, bargains and resolutions in a frightening moment, can become empty rituals once you're well. Promise less, and keep it.
+Chapel | Castle | Commitment is what stands in your way: a vow that asks for your whole life. Sanctity can harden into confinement, a promise that walls you off from everyone who isn't part of it.
+Chapel | Tower | You're about to commit, and ambition is part of the reason. A vow made to climb, for status or advantage, carries hubris; when the tower wobbles, so will the promise.
+Chapel | Temple | A personal commitment is being shaped by someone else's tradition. Dogma about how vows must be made can leave the faith behind them hollow. Make the promise in words you actually mean.
+Chapel | House | The vow was made, and now there's a household to run. Complacency sets in once the ceremony is over, and domestic strife fills the gap where attention used to be. Keep courting.
+Chapel | Hut | Commitment asks for sacrifice, and resources are thin. Poverty strains even sacred vows; exposure to hardship tests what the promise was really built on. Hold each other through it.
+Chapel | Ruin | An old commitment has been neglected. Decay creeps into vows that nobody renews, and one day the chapel is a ruin. Revisit the promise while it can still be repaired.
+Chapel | Fountain | Sanctity is being spent on show. Wasteful ceremony, a wedding bigger than the marriage, and futile wishes poured into rituals leave little for the years that follow.
+Chapel | Factory | Commitment has become routine. Anniversaries on autopilot, vows renewed like a chore, and the drudgery of devotion without feeling hollow out what was once sacred.
+Chapel | Arena | A private vow has become a public spectacle. Bloodsport around a relationship, everyone with an opinion and a side, can tear apart what two people promised in quiet.
+Chapel | Monument | Commitment is being honored so much it can't change. Idolatry of the original vow ossifies a relationship that needs to grow. Promises can be renewed in new words.
+Chapel | Wall | Sanctity is being used to exclude. Division in the name of commitment, keeping out those who don't fit, betrays what a chapel's door is supposed to mean.
+Chapel | Scaffold | A commitment is being built on a shaky frame. Instability around the vow, doubts unspoken or plans unmade, invites condemnation later. Shore it up before the ceremony.
+Chapel | City | Your vow is surrounded by a busy, anonymous world. Corruption and temptation in the city test promises made in a quiet room. Remember why you made them.
+Chapel | Fortress | Commitment has turned defensive. A siege mentality around a relationship keeps every outsider at bay, and emotional walls inside it are next. Let friends in.
+Chapel | Hospital | A vow is being tested by illness. Institutions, appointments, and long nights test sanctity like nothing else. In sickness was part of the promise; lean on it.
+Lightning | Rainbow | A revelation is what stands in your way, a sudden insight that changes everything. The trap is reading it as a promise; false hope builds a rainbow out of what was only a flash.
+Lightning | Snowflake | Inspiration strikes hard, and something delicate is in its path. Numbness can follow a shock this bright, and fragile things shatter under it. Let the idea land gently.
+Lightning | Tornado | Revelation crackles through, and chaos follows. Devastation spreads when an insight is acted on all at once. One bolt doesn't have to become a whirlwind.
+Lightning | Fog | A flash of insight is lighting up the landscape, and then the mist rolls back in. Confusion and deception thrive between bolts. Write down what you saw before it fades.
+Lightning | Rain | Inspiration is arriving in storms. Gloom follows each flash, and slow erosion wears away the excitement between them. Use the light while you have it; dry spells are part of the weather.
+Lightning | Cloud | A sudden revelation sits on top of a lot of doubt. Low spirits can dim even the brightest insight. Trust what you saw in the flash, not what the clouds tell you afterward.
+Lightning | Wind | Inspiration strikes, and then it scatters. Loose ends and aimlessness follow a mind full of brilliant ideas and no plan. Pick one bolt and follow it to the ground.
+Lightning | Storm | Revelation and wrath travel together here. A sudden truth can stir up anger, and trouble brews when insight is used as a weapon. Say it calmly.
+Lightning | Tide | A flash of insight has knocked you off your feet. Loss of footing and the pull of an undertow follow a revelation too big to absorb at once. Find solid ground first.
+Lightning | Spring | Inspiration promises a fresh start. Setbacks and transience test it; new beginnings sparked by lightning can wilt in the first frost. Plant them carefully.
+Lightning | Summer | A bright idea has struck in easy times. Indolence lets it fade in the heat, and drought follows inspiration that's never watered. Act while it's fresh.
+Lightning | Autumn | Revelation comes late in the season. Decline and melancholy make it feel too late to act on. It isn't; insight in autumn is how you prepare for spring.
+Lightning | Winter | A flash of clarity lights up a hard season. Hardship and isolation can make revelation feel cold and useless. Carry the light; it'll matter when the thaw comes.
+Lightning | Heat | Inspiration is burning hot. Fever and exhaustion follow genius that won't rest. The bolt is brief for a reason; pace yourself after it strikes.
+Lightning | Eclipse | A revelation arrives in a dark moment. Obscurity and omen make it feel ominous. Sometimes the truth is frightening because it's true, not because it's a curse.
+Rainbow | Lightning | Promise is what stands in your way: a beautiful hope that may not be real. The shock comes when it vanishes, a sudden loss that hits harder for how lovely it looked.
+Rainbow | Snowflake | Diversity and promise are on display. Something delicate among them is at risk of being numbed or crushed by the crowd. Protect the fragile colors.
+Rainbow | Tornado | A hopeful vision is calling, and chaos surrounds it. Devastation can follow chasing a rainbow through a storm. Wait for the weather to clear.
+Rainbow | Fog | A promise shimmers ahead, half-hidden. Confusion makes it hard to tell what's real, and deception thrives in the haze. Walk closer before you trust what you see.
+Rainbow | Rain | Hope appears after the rain, and you want to believe it. Gloom lingers, and erosion keeps wearing at the ground beneath you. Enjoy the colors, but fix the roof.
+Rainbow | Cloud | A promise is visible, and doubt keeps clouding it over. Low spirits make every rainbow look like a mirage. Sometimes the hope is real; let yourself see it.
+Rainbow | Wind | Diversity and promise are scattering in every direction. Loose ends and aimlessness follow a hope with no direction, every color pulling its own way. Pick the one you're actually aiming for.
+Rainbow | Storm | A hopeful sign is appearing in troubled weather. Wrath and brewing trouble surround it, and chasing the promise through the storm is dangerous. Shelter first.
+Rainbow | Tide | Promise is pulling you forward. The undertow is strong, and loss of footing comes to those who wade out too far after a mirage. Keep one foot on the sand.
+Rainbow | Spring | Promise and new beginnings arrive together, bright with possibility. Setbacks come to every spring, and transient hopes fade fastest. Don't give up on the season after the first cold snap.
+Rainbow | Summer | A promise has been made in easy times. Indolence lets it go unkept, and drought follows a hope nobody worked to water. Turn the rainbow into a plan while the weather's good.
+Rainbow | Autumn | Hope is shining late in the year. Decline and melancholy make the promise feel too late to matter. Late promises still count; autumn rainbows are rarer and worth noticing.
+Rainbow | Winter | A promise appears in a hard season. Hardship and isolation make it look like a mirage. Hold onto it loosely; some winter rainbows really do mean the thaw is coming.
+Rainbow | Heat | Your hopes are running hot, and so are you. Fever and exhaustion follow anyone chasing a promise without rest. Cool down; the rainbow won't leave because you stopped running.
+Rainbow | Eclipse | A bright promise has gone dark. Obscurity hides it, and the omen-minded will say it was never real. Wait for the light to return before deciding.
+Snowflake | Lightning | Uniqueness is what stands in your way: being so different that you're easily hurt. A sudden shock, a harsh word, can feel like lightning to something this delicate. Build a little resilience around the beauty.
+Snowflake | Rainbow | Your delicacy is admired, and promises are being made about it. False hope can melt as easily as you do. Ask whether the promise is about you or about how you look.
+Snowflake | Tornado | Something rare and fragile is caught in chaos. Devastation comes fast to delicate things in a whirlwind. Get out of the storm before trying to prove you can withstand it.
+Snowflake | Fog | Uniqueness blurs in confusion. Deception and haze make it hard to see what makes you special, and easy for others to pretend you're like everyone else. Hold onto your shape.
+Snowflake | Rain | A delicate thing is turning to slush. Gloom and erosion wear down uniqueness slowly, one grey day at a time. Find somewhere cold and clear to keep your form.
+Snowflake | Cloud | You're one of a kind, and doubt is gathering. Low spirits make uniqueness feel like loneliness. You fell from the same cloud as everyone; you're just shaped differently.
 
 [Foundation]
 Sun | Moon | Underneath all this lies a real success that once gave you joy. Deeper still, the reversed Moon shows an old anxiety that the joy was never really deserved.
