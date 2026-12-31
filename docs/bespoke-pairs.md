@@ -199,3 +199,4 @@ each batch covered.
 | 63     | suit tier, Challenge: Buildings: Hospital, Chapel; Weather: Lightning to Snowflake | 64 |
 | 64     | suit tier, Challenge: Weather: Snowflake through Cloud | 64 |
 | 65     | suit tier, Challenge: Weather: Cloud through Spring | 64 |
+| 66     | suit tier, Challenge: Weather: Summer through Eclipse | 64 |
