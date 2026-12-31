@@ -105,6 +105,10 @@ Review the batch before merging: it's your deck's voice.
   [advice]"). Lead with the image, the other person, the advice or a
   question instead, and don't always name both shadow meanings. Check
   each group of 8 lines; more than 2 in the same shape is too many.
+  Each position has its own easy template. For Challenge it's "[upright]
+  crosses you / is the obstacle. The reversed [card] is how it goes
+  wrong: …"; describe the failure in its own words rather than naming
+  "the reversed X", and open with something other than "crosses you".
 
 ## Checkpoints
 
@@ -183,3 +187,4 @@ each batch covered.
 | 52     | suit tier, Challenge: People: King through Hermit | 128 |
 | 53     | suit tier, Challenge: People: Hermit through Villain; Mythical: Ghost to Devil | 128 |
 | 54     | suit tier, Challenge: Mythical: Devil through Elf | 128 |
+| —     | polish: rewrote the 384 Challenge lines in batches 52–54, which had fallen into one "the reversed X is how it goes wrong" template | 384 |
