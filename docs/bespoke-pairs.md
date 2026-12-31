@@ -188,3 +188,4 @@ each batch covered.
 | 53     | suit tier, Challenge: People: Hermit through Villain; Mythical: Ghost to Devil | 128 |
 | 54     | suit tier, Challenge: Mythical: Devil through Elf | 128 |
 | —     | polish: rewrote the 384 Challenge lines in batches 52–54, which had fallen into one "the reversed X is how it goes wrong" template | 384 |
+| 55     | suit tier, Challenge: Mythical: Elf through Golem; Animals: Lion to Fox | 128 |
