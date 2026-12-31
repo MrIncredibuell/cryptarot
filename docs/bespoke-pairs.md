@@ -198,3 +198,4 @@ each batch covered.
 | 62     | suit tier, Challenge: Buildings: Ruin through Hospital (plus 3 batch-61 lines reworded) | 128 |
 | 63     | suit tier, Challenge: Buildings: Hospital, Chapel; Weather: Lightning to Snowflake | 64 |
 | 64     | suit tier, Challenge: Weather: Snowflake through Cloud | 64 |
+| 65     | suit tier, Challenge: Weather: Cloud through Spring | 64 |
