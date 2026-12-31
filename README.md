@@ -20,18 +20,6 @@ PAST
   subject  🏛️  Temple        tradition · sanctuary
   action   ⚜️  Fleur-de-lis  heraldry · purity
   shadow   🩰  Dance ↓       clumsiness · missteps
-
-PRESENT
-  setting  🕯️  Candle        vigil · hope
-  subject  🀄  Dragon Tile   strategy · tradition
-  action   🪶  Feather       lightness · eloquence
-  shadow   🧪  Vial ↓        contamination · side effects
-
-FUTURE
-  setting  ⭐  Star          inspiration · hope
-  subject  🛡️  Shield        defense · loyalty
-  action   🌙  Moon          intuition · cycles
-  shadow   ⛏️  Pickaxe ↓     exhaustion · unearthed trouble
 ...
 ```
 
