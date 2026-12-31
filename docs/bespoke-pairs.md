@@ -204,3 +204,4 @@ each batch covered.
 | 68     | suit tier, Challenge: Astrology: Cancer through Scorpio | 64 |
 | 69     | suit tier, Challenge: Astrology: Scorpio through Pisces; Sun / Aries (plus 1 batch-68 line reworded) | 64 |
 | 70     | suit tier, Challenge: Astrology: Sun through World; Alchemy: Alembic | 64 |
+| 71     | suit tier, Challenge: Alchemy: Alembic through Stone | 64 |
