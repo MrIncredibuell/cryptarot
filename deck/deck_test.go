@@ -84,6 +84,17 @@ func TestParseValid(t *testing.T) {
 	}
 }
 
+// Some Windows editors start UTF-8 files with a byte order mark.
+func TestParseIgnoresByteOrderMark(t *testing.T) {
+	d, err := Parse("test", strings.NewReader("\ufeff"+validDeck(nil)))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := d.Suits()[0]; got != "Suit 0" {
+		t.Errorf("first suit = %q, want %q", got, "Suit 0")
+	}
+}
+
 func TestParseErrors(t *testing.T) {
 	tests := []struct {
 		name   string

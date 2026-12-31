@@ -79,7 +79,7 @@ func Parse(name string, r io.Reader) (*Deck, error) {
 	line := 0
 	for sc.Scan() {
 		line++
-		p.parseLine(line, sc.Text())
+		p.parseLine(line, trimByteOrderMark(line, sc.Text()))
 	}
 	if err := sc.Err(); err != nil {
 		return nil, err
@@ -117,6 +117,15 @@ func (p *parser) parseLine(line int, text string) {
 		return
 	}
 	p.parseCard(line, text)
+}
+
+// trimByteOrderMark removes the U+FEFF that some Windows editors put at the
+// start of UTF-8 files. It's invisible, so an error about it would be baffling.
+func trimByteOrderMark(line int, text string) string {
+	if line == 1 {
+		return strings.TrimPrefix(text, "\ufeff")
+	}
+	return text
 }
 
 // stripComment removes full-line comments and trailing comments that start

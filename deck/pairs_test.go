@@ -64,6 +64,18 @@ Moon | Sun | Any again.
 	}
 }
 
+// Some Windows editors start UTF-8 files with a byte order mark.
+func TestWithPairsIgnoresByteOrderMark(t *testing.T) {
+	src := "\ufeff[Outcome]\nKing | Storm | Only the outcome.\n"
+	d, err := Default().WithPairs(strings.NewReader(src))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := d.PairPositions(); len(got) != 1 || got[0] != "Outcome" {
+		t.Errorf("PairPositions() = %q, want [\"Outcome\"]", got)
+	}
+}
+
 func TestWithPairsErrors(t *testing.T) {
 	src := `King | Storm
 Kong | Storm | unknown aspect
