@@ -84,15 +84,27 @@ func TestBuiltinPairPositions(t *testing.T) {
 			t.Fatal(err)
 		}
 		for _, p := range d.PairPositions() {
-			if !HasPosition(p) {
-				t.Errorf("%s.pairs: no spread has position %q", name, p)
+			if !HasPairPosition(p) {
+				t.Errorf("%s.pairs: no pair spread has position %q", name, p)
 			}
 		}
 	}
 }
 
-func TestHasPosition(t *testing.T) {
-	if !HasPosition("hopes & fears") || !HasPosition("Outcome") || HasPosition("Outcomes") {
-		t.Error("HasPosition wrong")
+func TestHasPairPosition(t *testing.T) {
+	for _, tc := range []struct {
+		name string
+		want bool
+	}{
+		{"Outcome", true},
+		{"hopes & fears", true}, // case is ignored
+		{"Past", true},          // in both cross (pairs) and three (quads)
+		{"Outcomes", false},     // no such position
+		{"Future", false},       // only in three, which deals quads
+		{"Reading", false},      // only in single, which deals quads
+	} {
+		if got := HasPairPosition(tc.name); got != tc.want {
+			t.Errorf("HasPairPosition(%q) = %v, want %v", tc.name, got, tc.want)
+		}
 	}
 }

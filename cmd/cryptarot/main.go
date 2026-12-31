@@ -110,8 +110,8 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 
 // loadDeck treats name as a file path if it looks like one, otherwise as a
 // built-in deck name. It also checks that the deck's bespoke pair
-// interpretations only name positions that some spread has, since a typo
-// there would otherwise be silently ignored.
+// interpretations only name positions that some pair spread has, since text
+// for any other position would be silently ignored.
 func loadDeck(name string) (*deck.Deck, error) {
 	var d *deck.Deck
 	var err error
@@ -124,8 +124,8 @@ func loadDeck(name string) (*deck.Deck, error) {
 		return nil, err
 	}
 	for _, p := range d.PairPositions() {
-		if !spread.HasPosition(p) {
-			return nil, fmt.Errorf("%s%s: no spread has the position %q", d.Name(), deck.PairsExt, p)
+		if !spread.HasPairPosition(p) {
+			return nil, fmt.Errorf("%s%s: no pair spread has the position %q", d.Name(), deck.PairsExt, p)
 		}
 	}
 	return d, nil

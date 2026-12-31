@@ -120,7 +120,7 @@ position-specific text takes priority. Cards can be given by name or symbol.
 The aspect is upright and the shadow reversed, so `King | Storm` and
 `Storm | King` are different pairs. Interpretations can use the template
 placeholders `{A}` `{S}` (card names) and `{a}` `{s}` (one of each card's
-meanings). The CLI rejects positions that no spread has, so a typo can't be
+meanings). The CLI rejects positions that no pair spread has, so a typo can't be
 silently ignored.
 
 The classic deck's pairs are being written a batch at a time; see
