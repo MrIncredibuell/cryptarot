@@ -193,3 +193,4 @@ each batch covered.
 | 57     | suit tier, Challenge: Animals: Spider through Cat; Nature: Rose to Tulip | 128 |
 | 58     | suit tier, Challenge: Nature: Tulip through Clover | 128 |
 | 59     | suit tier, Challenge: Nature: Mushroom through Herb; Food: Apple to Honey (plus 9 batch-58 lines reworded to vary their openings) | 128 |
+| 60     | suit tier, Challenge: Food: Honey through Cherries; Milk / Apple | 128 |
