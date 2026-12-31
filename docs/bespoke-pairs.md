@@ -211,3 +211,4 @@ each batch covered.
 | 75     | suit tier, Challenge: Objects: Wand through Hammer | 64 |
 | 76     | suit tier, Challenge: Objects: Hammer through Magnet; Scales / Sword | 64 |
 | 77     | suit tier, Challenge: Objects: Scales through Broom | 64 |
+| 78     | suit tier, Challenge: Objects: Broom, Pickaxe; Treasures: Chalice to Gem | 64 |
