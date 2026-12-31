@@ -201,3 +201,4 @@ each batch covered.
 | 65     | suit tier, Challenge: Weather: Cloud through Spring | 64 |
 | 66     | suit tier, Challenge: Weather: Summer through Eclipse | 64 |
 | 67     | suit tier, Challenge: Weather: Eclipse; Astrology: Aries to Cancer | 64 |
+| 68     | suit tier, Challenge: Astrology: Cancer through Scorpio | 64 |
