@@ -191,3 +191,4 @@ each batch covered.
 | 55     | suit tier, Challenge: Mythical: Elf through Golem; Animals: Lion to Fox | 128 |
 | 56     | suit tier, Challenge: Animals: Fox through Spider | 128 |
 | 57     | suit tier, Challenge: Animals: Spider through Cat; Nature: Rose to Tulip | 128 |
+| 58     | suit tier, Challenge: Nature: Tulip through Clover | 128 |
