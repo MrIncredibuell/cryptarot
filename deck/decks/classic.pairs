@@ -5670,7 +5670,7 @@ Temple | Arena | Tradition is being turned into spectacle. Bloodsport around bel
 Temple | Monument | Sacred tradition is hardening into idolatry. Ossification turns a living faith into a statue that people bow to instead of understanding, and nobody remembers what the stone was meant to remind them of.
 Temple | Wall | Sanctuary is meant to welcome, and walls are rising. Division and exclusion in the name of tradition betray the very thing the temple was built for.
 Temple | Scaffold | Tradition is under reconstruction. Instability around old beliefs can feel like condemnation, but scaffolds also mean someone is trying to save the building.
-Temple | City | Sanctuary meets the crowd. Anonymity in a busy city makes faith easy to lose, and corruption hides behind busy streets. Find your quiet corner.
+Temple | City | Out in the busy streets, sanctuary is hard to find. Anonymity in a crowded city makes faith easy to lose, and corruption hides behind every shopfront. Find your quiet corner and visit it often.
 Temple | Fortress | Tradition is turning defensive. Siege mentality and emotional walls make the sanctuary a fortress, keeping out the very people who need it.
 Temple | Hospital | A sanctuary meets illness. Institutions, religious or medical, can be slow and cold just when warmth is needed. Make sure the care is real, not only ritual and paperwork.
 Temple | Chapel | Tradition is pushing toward a vow. Empty rituals and hasty vows made only because tradition demands them can bind you to something without meaning. Ask what the promise is for before you make it.
@@ -5693,14 +5693,14 @@ Hut | Castle | Simplicity is what stands in your way, a humble life that seems t
 Hut | Tower | Humility meets ambition. Hubris pulls you upward too fast, and collapse waits for anyone who forgets the simple foundation they came from.
 Hut | Temple | A simple life is pressured by tradition. Dogma demands more than you have, and hollow faith asks you to perform piety you can't afford.
 Hut | House | Simplicity sits beside comfort, and the comparison stings. Complacency in someone else's bigger house can make your hut feel shameful. It isn't; it's yours, and it's honest.
-Hut | Ruin | Humble living meets decay. Neglect is the risk when resources are thin; a hut falls faster than a castle. Mend what you can.
+Hut | Ruin | When resources are thin, decay comes quickly; a hut falls faster than a castle ever does. Neglect is the risk you can least afford right now. Mend what you can, while you can.
 Hut | Fountain | A simple life is tempted by wishes. Futile ones, money wasted on lottery dreams, drain what little you have. Spend on what's real.
 Hut | Factory | Humility meets the grind. Drudgery and dehumanization often fall hardest on those with the least room to refuse. Protect your dignity, even in hard work, and know your worth.
 Hut | Arena | A simple life is drawn into spectacle. Bloodsport for the entertainment of others uses the humble as props. Refuse to be anyone's show.
 Hut | Monument | Humble roots meet grand idols. Idolatry of someone powerful can ossify into a worship that makes you forget your own worth. Statues are made by people no greater than you.
 Hut | Wall | Simplicity is shut out. Division and exclusion keep the humble outside, behind a wall built by people who forgot they started in huts too.
 Hut | Scaffold | Your simple life is under strain. Instability threatens a modest home first; condemnation can come from people who never had to build with so little.
-Hut | City | Humble living meets the crowded city. Anonymity swallows the small, and corruption preys on those without protection or connections. Find your people early, and stick with them.
+Hut | City | The crowded city swallows small lives whole. Anonymity hides the humble, and corruption preys on those without protection or connections. Find your people early, and stick with them.
 Hut | Fortress | Simplicity meets defensiveness. Siege mentality in a modest home can make you guard what little you have so fiercely that you push help away.
 Hut | Hospital | A humble life faces illness. Institutions can be cold, confusing and expensive for those with the least. Ask for help, and ask again; it's your right, not a favor.
 Hut | Chapel | Simplicity is pushed toward a commitment. Hasty vows made out of necessity, for security or for a roof, can become empty rituals you live inside.
@@ -5713,6 +5713,135 @@ Ruin | Fountain | Old lessons warn against waste. Futile wishes, tossed into the
 Ruin | Factory | History teaches about the true cost of labor. Drudgery and dehumanization repeat when no one remembers who built the old ruins, or what it cost them to do it.
 Ruin | Arena | The past is becoming a spectacle. Bloodsport over history, loud fights about who was right, turns hard lessons into entertainment and leaves nobody any wiser for them.
 Ruin | Monument | History is hardening into idolatry. Ossification of the past makes a monument out of a ruin, worshiping what should have been learned from.
+# Suit tier, Challenge: Buildings: Ruin through Hospital (batch 62).
+Ruin | Wall | Old history keeps repeating, and people respond by building walls. Division and exclusion are the lazy lesson to take from a ruin; the better one is learning why it fell in the first place.
+Ruin | Scaffold | Rebuilding has begun on something that collapsed. Instability around the work invites condemnation from those who said it couldn't be saved. Keep the scaffolding up until the walls can stand alone.
+Ruin | City | Lessons from the past are getting lost in the bustle. In a crowded city, nobody remembers what fell here before, and corruption grows best where history is forgotten. Tell the old stories.
+Ruin | Fortress | History has taught you to guard yourself. Too well, perhaps: a siege mentality built on old wounds puts emotional walls where the ruins used to be. Not every visitor is the one who burned the place down.
+Ruin | Hospital | Old damage is asking to be treated. Illness that comes from long neglect can't be fixed in one visit, and institutions move slowly. Start the recovery anyway; the ruin didn't happen overnight either.
+Ruin | Chapel | The past is pressing you toward a promise. Hasty vows made to undo old mistakes, or empty rituals performed to honor what's gone, rarely mend anything. Learn first, then promise.
+Fountain | Castle | Youth and flow are the obstacle here, a restless energy that won't stay put. Locking it inside safe walls leads to confinement; a fountain sealed in a castle courtyard soon goes stagnant.
+Fountain | Tower | Fresh energy is rising fast. Hubris is the shadow of youthful flow, climbing so quickly that the collapse surprises everyone but the people who were watching the foundations.
+Fountain | Temple | Your energy wants to move, and tradition insists it stay in its channel. Dogma tries to bottle the spring. Faith that can't flow becomes hollow; let some water over the edge.
+Fountain | House | Youthful flow is pulling you out of the house. Complacency at home makes the pull stronger, and domestic strife follows when one person wants movement and the other wants stillness.
+Fountain | Hut | Energy and youth are abundant; money is not. Poverty and exposure test a spirit that wants to flow freely. Find small, cheap ways to keep the water moving.
+Fountain | Ruin | The spring of youth flows past old ruins. Neglect lets fresh energy pool and rot among the stones. Channel it toward rebuilding before it seeps away into nothing.
+Fountain | Factory | Flow is being forced into a production line. Drudgery dries up the spring, and dehumanizing routines turn a lively spirit into a gear. Protect what makes you feel young.
+Fountain | Arena | Youthful energy wants to compete. Spectacle draws it into bloodsport, fights staged for applause. Flow is wasted on battles that only entertain the crowd.
+Fountain | Monument | Fresh energy is meeting old honors. Idolatry of the past ossifies the spring; nothing flows past a statue that demands to be worshiped. Let new water run.
+Fountain | Wall | Energy wants to flow outward, and boundaries keep going up. Division and exclusion dam the spring until pressure builds behind the wall. Better a channel than a flood.
+Fountain | Scaffold | Youthful momentum is outrunning its support. Instability shows when the flow is faster than the frame can bear; condemnation follows the leak. Shore things up before you open the tap.
+Fountain | City | Flow and opportunity are everywhere in the city. Anonymity makes it easy to waste your energy on a thousand streets, and corruption offers to channel it for you. Pick a direction.
+Fountain | Fortress | A fresh, flowing spirit is being walled in by defensiveness. Siege mentality and emotional walls stop the water, and a fountain under siege eventually runs dry.
+Fountain | Hospital | Youth assumes it will always flow. Illness proves otherwise, and the slow machinery of institutions tests a spirit used to moving fast. Rest is part of the flow.
+Fountain | Chapel | Fresh energy is rushing toward a vow. Hasty promises made in the rush of youth can become empty rituals later. Let the water settle before you seal it in a bottle.
+Factory | Castle | Production is what stands in your way, endless output that never quite secures you. Retreating behind walls to protect what you've made can become confinement, safe and stuck.
+Factory | Tower | Efficiency is driving you upward fast. Hubris loves a productive streak; collapse comes to towers built by machines that never stopped to inspect the welds.
+Factory | Temple | Output has become a kind of faith. Dogma around productivity, worshiping efficiency for its own sake, empties the work of meaning. Ask what the factory is for.
+Factory | House | Work is efficient, and home is suffering. Complacency about family while the shifts pile up leads to domestic strife. Clock out and go home properly.
+Factory | Hut | Production has outpaced fairness. Poverty and exposure among the workers expose what efficiency costs. Look at who's living in the huts around the factory.
+Factory | Ruin | You're producing at full speed, and the machinery is wearing out. Neglect of maintenance leads to decay; even efficient systems become ruins when no one tends them.
+Factory | Fountain | Efficiency is draining something fresh. Waste flows from production that never asks whether the output is needed. Futile wishes won't refill a spring you've pumped dry.
+Factory | Arena | Production has turned into competition. Bloodsport between teams, spectacle made of quotas, burns everyone out for a scoreboard. The real goal was the work.
+Factory | Monument | Efficiency is being honored with a statue. Idolatry of a production method ossifies it, and nobody dares improve the system everyone bows to.
+Factory | Wall | Work is being organized into silos. Division and exclusion between departments make production efficient and people miserable. Knock a door through the wall.
+Factory | Scaffold | Production is racing ahead of support. Instability in the systems holding it up invites condemnation when something breaks. Slow the line long enough to check the frame.
+Factory | City | Your efficiency is swallowed by the anonymous city. Corruption hides in large systems, and nobody knows who's making what. Find out where your work actually goes.
+Factory | Fortress | Output is high, and the culture has turned defensive. Siege mentality and emotional walls protect the factory from criticism, and from improvement.
+Factory | Hospital | Work is efficient, and the body is paying. Illness from overwork, and the cold institutions that handle it, are the bill for all that production. Pay attention before it arrives.
+Factory | Chapel | Efficiency is turning commitment into routine. Empty rituals, vows renewed on autopilot, and promises made on a schedule lose their meaning. Make it personal again.
+Arena | Castle | Competition is what stands in your way, a contest you can't easily step out of. Hiding behind safe walls to avoid it brings confinement; you can't win from inside a castle.
+Arena | Tower | Glory is within reach. Hubris climbs the tower after one victory and assumes it will stand forever; collapse comes to champions who stop training.
+Arena | Temple | You're competing, and tradition says how it must be done. Dogma about the old rules can make winning feel hollow. Compete honestly, not just correctly.
+Arena | House | The contest is pulling you away from home. Complacency there, or domestic strife caused by the hours, is the hidden score. Know what you're willing to lose.
+Arena | Hut | Glory is the goal, and some competitors start with nothing. Poverty and exposure on the other side of the field make the contest uneven. Win fairly or not at all.
+Arena | Ruin | Old glories are crumbling. Neglect of the arena itself, the community that made the games possible, leads to decay. Tend the grounds as well as the trophies.
+Arena | Fountain | Competition is burning resources fast. Waste and futile wishes, betting on one big win, drain what should have been saved. Glory isn't a plan.
+Arena | Factory | The games have turned into a grind. Training schedules, metrics and quotas can make athletes feel like units on a line, and the joy that brought you to the contest drains out week by week. Remember why you loved it.
+Arena | Monument | Competition is being memorialized. Idolatry of past champions ossifies the game; nobody can win against a statue. Make room for new heroes.
+Arena | Wall | The contest is dividing people. Division and exclusion between fans and teams turn healthy rivalry into hostility. Shake hands across the wall.
+Arena | Scaffold | Glory is being built on a shaky frame. Instability in your support system invites condemnation the moment you lose. Strengthen the scaffolding before the next match.
+Arena | City | Competition is set in a crowded city. Anonymity makes it easy to cheat unnoticed, and corruption circles big contests. Keep your integrity even when nobody's watching.
+Arena | Fortress | You're competing, and defensiveness is creeping in. Siege mentality and emotional walls make every critique an attack. You can't improve behind a fortress.
+Arena | Hospital | Competition is taking a physical toll. Injury and illness, and the cold institutions that manage them, follow athletes who ignore pain. Rest is training too.
+Arena | Chapel | Glory pushes you toward a hasty vow. Promises made in victory, or empty rituals performed for luck, rarely survive the next loss. Commit when you're calm.
+Monument | Castle | Legacy is what stands in your way, an honored name that limits your choices. Living inside it can feel like confinement, safe and stifling.
+Monument | Tower | Your name is honored, and that honor wants a taller statue. Building higher just to be seen from further away is hubris, and towers raised for vanity have a way of falling during the unveiling.
+Monument | Temple | Legacy and tradition intertwine. Dogma insists you honor the past exactly as it was, and hollow faith keeps the ritual without the meaning.
+Monument | House | An honored name weighs on your household. Complacency in a family's legacy, or strife over who inherits it, can divide the home.
+Monument | Hut | Legacy matters to you, and someone humble is overlooked. Poverty and exposure among those who built the monument go unremembered. Honor them too.
+Monument | Ruin | The stories behind an old honor are fading. Nobody tends the plaque, nobody tells the tale correctly, and neglect slowly turns a monument into rubble. Write it down before the last person who remembers is gone.
+Monument | Fountain | Honor tempts you to make wishes. Futile ones, waste poured into commemorations, don't build anything new. Honor with action, not only with stone.
+Monument | Factory | Your legacy is being turned into merchandise. Each copy carries a little less meaning, and the drudgery of producing tributes on demand empties them of the honor they were meant to hold.
+Monument | Arena | Remembrance is becoming a fight. Rival camps argue over who owns the story, staging their quarrels for an audience, and the person being honored disappears behind the noise of the spectacle.
+Monument | Wall | A legacy is being used to divide. Division and exclusion in the name of honor betray what the monument was meant to celebrate.
+Monument | Scaffold | Your legacy is being rebuilt. Instability during the work invites condemnation from purists. Change honors the past too, if it's done carefully.
+Monument | City | Honor is getting lost in the crowd. In a busy city, legacies shrink to street names nobody reads, and someone quietly corrupt can rewrite history while everyone is too rushed to notice.
+Monument | Fortress | An old name is being defended against every question. Treating honest reassessment as an attack puts emotional walls around a legacy, and what can't be examined can't really be honored either.
+Monument | Hospital | The keeper of a legacy is growing frail. Illness, and the slow institutional machinery that follows it, force hard choices about what to preserve. Ask them now what mattered most to them.
+Monument | Chapel | Legacy pushes you toward a vow. Empty rituals and hasty promises made to honor the past can bind you to something that no longer serves.
+Wall | Castle | Boundaries are what stand in your way. Healthy limits can turn into confinement, a castle where you've walled yourself away from everything.
+Wall | Tower | You have good boundaries, and ambition keeps urging you to climb over them. Ignore your own limits for long enough and the climb becomes hubris; towers built past the wall line tend to topple.
+Wall | Temple | Boundaries are being justified by tradition. Dogma builds walls in the name of faith, and hollow belief defends them without asking why.
+Wall | House | Protection is keeping your home safe, maybe too safe. Complacency behind the walls, or strife inside them, festers where no one comes or goes.
+Wall | Hut | Boundaries protect some and expose others. Poverty and exposure on the wrong side of the wall are the hidden cost of your safety.
+Wall | Ruin | Limits you once kept faithfully have crumbled. Neglect let the stones fall one by one, and now nothing much protects you. Decide which boundaries still matter and rebuild those, not all of them.
+Wall | Fountain | Protection is damming up something that wants to flow. Pressure builds behind the wall, and wishes you never acted on pile up as waste. Open one gate, slowly, before the whole thing bursts.
+Wall | Factory | Boundaries at work have hardened into silos. People never cross from one side to the other, and the drudgery of working alone behind a wall turns colleagues into strangers and tasks into chores.
+Wall | Arena | A boundary has become a battle line. Rivalry across it is staged for spectators, each side performing for its own fans, and divisions that might have softened harden into something permanent.
+Wall | Monument | A boundary has stood so long it's become sacred. Nobody remembers why it was built, but questioning it feels like sacrilege. Ossified limits protect habits, not people.
+Wall | Scaffold | Your boundaries are being rebuilt after a breach. While the scaffolding is up, everything looks unstable, and some will condemn the mess. A wall under repair is still a wall someone cares about.
+Wall | City | In a crowded place, personal limits blur. Anonymity makes it easy for others to step over them, and corruption slips through any gap you leave. Say your boundaries out loud.
+Wall | Fortress | What began as a healthy limit has become a siege. Emotional walls stacked on top of each other keep out the threats and the friends alike, and a fortress with no visitors is just a lonely stone house.
+Wall | Hospital | Illness doesn't respect private walls. Recovery may require letting doctors, carers and family past boundaries you've guarded for years. Letting them in is not the same as giving up.
+Wall | Chapel | A quick vow is being offered as a way to make things secure. Promises made to seal a boundary can turn into empty rituals that wall you in. Make sure the commitment is about love, not fear.
+Scaffold | Castle | Progress is what stands in your way, unfinished work that won't let you rest. Retreating to safe walls before the job is done leaves you confined.
+Scaffold | Tower | The support is solid, and ambition wants twice the height. Building faster than the frame can bear is hubris dressed as progress, and collapse comes to towers that outgrow their scaffolding.
+Scaffold | Temple | Someone wants to repair an old tradition, and the faithful object. Dogma insists the old structure needs no help, and hollow belief keeps it standing right up until it falls on the congregation.
+Scaffold | House | Your home is half-renovated. Complacency stalls the work at the messy middle, and domestic strife flares in the dust. Finish one room completely before starting another.
+Scaffold | Hut | A grand project is going up, and the people living nearby are left out in the weather. Poverty and exposure in the shadow of the scaffolding show who the building was really for.
+Scaffold | Ruin | Support is going up around something that fell. Neglect led to the ruin; progress only matters if the decay is addressed too.
+Scaffold | Fountain | The project is soaking up money and energy faster than it's rising. Waste pours into a build without a plan, and wishing it finished won't make it so. Stop and draw the plan.
+Scaffold | Factory | The long middle of the project has set in. Drudgery and dehumanizing routine creep into every day of steady building. Remind the crew, and yourself, what the finished thing is for.
+Scaffold | Arena | Your unfinished work is being judged in public. Every wobble becomes a spectacle for critics who've never built anything, and the temptation is to perform rather than build.
+Scaffold | Monument | Supports are going up around an old honor, and purists call it vandalism. Idolatry resists any change, even repair. Without the scaffold, the statue will fall on its own.
+Scaffold | Wall | Progress is stalled at a boundary. Division between teams or groups stops the work from reaching where it's needed, and the frame stands half-built on one side of the line.
+Scaffold | City | Support is spread across a crowded, busy city. Anonymity hides who's responsible for what, and corruption quietly pockets the funds meant for the build. Follow the money.
+Scaffold | Fortress | Help is arriving, and it's being treated as a threat. Siege mentality sees every scaffold as a ladder for invaders, and emotional walls stop the repairs that would make you safer.
+Scaffold | Hospital | You're recovering with support around you. Illness slows the progress more than you'd like, and institutions can make help feel cold. Accept the scaffolding until you can stand on your own.
+Scaffold | Chapel | Halfway through building something, you're tempted to make a binding promise. Hasty vows made mid-construction may not fit the finished building. Wait until you can see what you've made.
+City | Castle | Opportunity is what stands in your way: so much possibility that you retreat behind walls. Confinement and isolation are the cost of avoiding the crowd.
+City | Tower | The city rewards height, and you're climbing fast. Hubris grows in a place that celebrates every new skyscraper, and when collapse comes, it happens in front of everyone.
+City | Temple | City life is pulling against the faith you grew up with. Dogma from home may clash with what you're seeing, and among strangers it's easy to keep a hollow version of belief just for appearances.
+City | House | Opportunity is calling from the city, and home suddenly feels small. Answering costs something: complacency if you stay, strife if you go. Talk honestly with family before you pack.
+City | Hut | Opportunity is everywhere in the city, and poverty sits right beside it on the same street. Exposure is real for the people sleeping outside the glass towers. Don't learn to stop seeing them.
+City | Ruin | The city has grown over old ruins, and nobody remembers what was there. Neglected history tends to resurface as decay in the foundations. Learn what stood here before you build on it.
+City | Fountain | Possibility pours from every corner, and it's easy to waste. A thousand half-chased opportunities leave nothing to show but futile wishes. Pick one street and walk it all the way.
+City | Factory | The bustle has become a grind. Long commutes, long shifts and long lines turn people into parts, and the city's shadow is the drudgery that keeps its lights on. Find what makes it human.
+City | Arena | Every opportunity in this city seems to be a contest. Spectacle and bloodsport fill a place that only rewards winners. Choose the fights worth having, and skip the ones staged for an audience.
+City | Monument | The city honors its past at every corner. Idolatry of old glories can choke new opportunity, freezing neighborhoods in place. A living city has to be allowed to change.
+City | Wall | Opportunity is divided. Some neighborhoods get the city's promise and others get walls, and exclusion decides who rises long before talent does. Notice which side you're standing on.
+City | Scaffold | The city is building faster than it can plan. Instability shows in rushed projects, and condemnation follows when something gives way. Growth without foundations is just a bigger fall.
+City | Fortress | Neighbors in a crowded place have turned defensive. Everyone's behind a locked door, and siege mentality keeps people strangers for years. Say hello to the person across the hall.
+City | Hospital | The city is busy, and someone is unwell in it. Crowded institutions can make illness feel anonymous, a number in a queue. Make sure someone knows their name.
+City | Chapel | The fast city pushes toward quick commitments. Hasty vows made in a whirlwind of opportunity can feel empty once the pace slows. Promise when you're calm, not when you're dazzled.
+Fortress | Castle | Resilience is what stands in your way: strength so practiced that you never let your guard down. Confinement and isolation follow a fortress that never opens.
+Fortress | Tower | Your stronghold is secure, and it tempts you to build higher. Hubris says your defenses are perfect, and collapse comes to towers raised on overconfident walls. Check the foundations first.
+Fortress | Temple | Resilience has become a kind of creed. Dogma can harden a stronghold into a cult of defense, and hollow faith keeps guarding a treasure nobody remembers the value of.
+Fortress | House | Your strength protects the family. Behind those walls, though, complacency settles in, and domestic strife has nowhere to go. A house can be safe and still need open windows.
+Fortress | Hut | You're well defended, and just outside the gates someone has nothing. Poverty and exposure beyond the walls test whether a stronghold has any purpose beyond protecting itself.
+Fortress | Ruin | Your stronghold is getting old. Neglect turns strength into decay one loose stone at a time, and walls fail when they're needed most. Walk the ramparts and make the repairs.
+Fortress | Fountain | Resilience is being worn down from inside. Wasted stores and futile wishes weaken a fortress faster than any siege. Ration carefully and stop spending on hope alone.
+Fortress | Factory | Strength has become routine. Inside the stronghold, drudgery turns defenders into machines going through the motions. A fortress is only as strong as the morale of the people in it.
+Fortress | Arena | Your resilience is being tested in public. Spectacle turns defense into a show, and bloodsport rewards cruelty over strength. Fight for the right reasons, or don't fight.
+Fortress | Monument | The stronghold has become a monument to itself. Idolatry of past defenses ossifies them, and a fortress nobody is allowed to change is a relic waiting for a new kind of attack.
+Fortress | Wall | Strength has turned into separation. Exclusion behind ever-higher walls makes a fortress into a prison, and the people inside start to forget why they're defending it.
+Fortress | Scaffold | Your stronghold is under repair, and it feels exposed. Instability during reconstruction invites condemnation, but walls that are never repaired fall on their own eventually.
+Fortress | City | Resilience is being tested by a crowded, anonymous place. Corruption in the city slips past defenses built for open attack. Your walls need new kinds of watchmen.
+Fortress | Hospital | Strength faces illness. No walls defend against what's happening inside the body, and institutions test resilience in ways a stronghold can't. Let yourself be cared for.
+Fortress | Chapel | Under pressure, you're tempted to make a quick vow. Promises made during a siege, out of fear or desperation, can become empty rituals once the danger passes. Wait for peacetime.
+Hospital | Castle | Recovery is what stands in your way, slow and unglamorous. Retreating into confinement during healing can become isolation that outlasts the illness.
+Hospital | Tower | Recovery needs time, and ambition won't wait. Climbing back to full speed too soon is hubris, and collapse follows a healing that was rushed. The tower will still be there in a month.
 
 [Foundation]
 Sun | Moon | Underneath all this lies a real success that once gave you joy. Deeper still, the reversed Moon shows an old anxiety that the joy was never really deserved.

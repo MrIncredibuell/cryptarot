@@ -195,3 +195,4 @@ each batch covered.
 | 59     | suit tier, Challenge: Nature: Mushroom through Herb; Food: Apple to Honey (plus 9 batch-58 lines reworded to vary their openings) | 128 |
 | 60     | suit tier, Challenge: Food: Honey through Cherries; Milk / Apple | 128 |
 | 61     | suit tier, Challenge: Food: Milk through Candy; Buildings: Castle to Ruin | 128 |
+| 62     | suit tier, Challenge: Buildings: Ruin through Hospital (plus 3 batch-61 lines reworded) | 128 |
