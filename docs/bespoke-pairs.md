@@ -197,3 +197,4 @@ each batch covered.
 | 61     | suit tier, Challenge: Food: Milk through Candy; Buildings: Castle to Ruin | 128 |
 | 62     | suit tier, Challenge: Buildings: Ruin through Hospital (plus 3 batch-61 lines reworded) | 128 |
 | 63     | suit tier, Challenge: Buildings: Hospital, Chapel; Weather: Lightning to Snowflake | 64 |
+| 64     | suit tier, Challenge: Weather: Snowflake through Cloud | 64 |
