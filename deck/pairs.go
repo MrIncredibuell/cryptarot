@@ -83,7 +83,7 @@ func (d *Deck) WithPairs(r io.Reader) (*Deck, error) {
 	line := 0
 	for sc.Scan() {
 		line++
-		text := stripComment(sc.Text())
+		text := stripComment(trimByteOrderMark(line, sc.Text()))
 		if text == "" {
 			continue
 		}
