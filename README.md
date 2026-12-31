@@ -19,7 +19,7 @@ PAST
   setting  🛖  Hut           simplicity · humility
   subject  🏛️  Temple        tradition · sanctuary
   action   ⚜️  Fleur-de-lis  heraldry · purity
-  shadow   🩰  Dance ↓       stumble · out of step
+  shadow   🩰  Dance ↓       clumsiness · missteps
 ...
 ```
 

@@ -154,17 +154,17 @@ each batch covered.
 | 21     | self tier, Outcome: Alchemy through Signs (0x80–0xFF) | 128 |
 | —     | polish: rewrote 118 self lines (Challenge 52, Present 25, Near Future 20, Foundation 11, others 10) that were too thin | 118 |
 | 22     | suit tier, Present: People suit, King through Hermit/Guard | 128 |
-| 23     | suit tier, Present: People suit, Hermit/Builder through Villain; Mythical suit, Ghost through Devil/Death | 128 |
-| 24     | suit tier, Present: Mythical suit, Devil/Vampire through Elf/Unicorn | 128 |
-| 25     | suit tier, Present: Mythical suit, Elf/Angel through Golem; Animals suit, Lion through Fox/Eagle | 128 |
+| 23     | suit tier, Present: People suit, Hermit/Builder through Villain; Spirits suit, Ghost through Devil/Death | 128 |
+| 24     | suit tier, Present: Spirits suit, Devil/Vampire through Elf/Unicorn | 128 |
+| 25     | suit tier, Present: Spirits suit, Elf/Angel through Golem; Animals suit, Lion through Fox/Eagle | 128 |
 | 26     | suit tier, Present: Animals suit, Fox/Hare through Spider/Stag | 128 |
 | 27     | suit tier, Present: Animals suit, Spider/Swan through Cat; Plants suit, Rose through Tulip/Cactus | 128 |
 | 28     | suit tier, Present: Plants suit, Tulip/Pine through Clover | 128 |
 | 29     | suit tier, Present: Plants suit, Mushroom through Herb; Food suit, Apple through Honey/Chili | 128 |
 | 30     | suit tier, Present: Food suit, Honey/Cake through Milk/Apple | 128 |
-| 31     | suit tier, Present: Food suit, Milk through Candy; Places suit, Castle through Ruin/Monument | 128 |
-| 32     | suit tier, Present: Places suit, Ruin/Wall through Hospital/Tower | 128 |
-| 33     | suit tier, Present: Places suit, Hospital/Temple through Chapel; Weather suit, Lightning through Cloud/Spring | 128 |
+| 31     | suit tier, Present: Food suit, Milk through Candy; Buildings suit, Castle through Ruin/Monument | 128 |
+| 32     | suit tier, Present: Buildings suit, Ruin/Wall through Hospital/Tower | 128 |
+| 33     | suit tier, Present: Buildings suit, Hospital/Temple through Chapel; Weather suit, Lightning through Cloud/Spring | 128 |
 | 34     | suit tier, Present: Weather suit, Cloud/Summer through Eclipse/Tornado | 128 |
 | 35     | suit tier, Present: Weather suit, Eclipse/Fog through Heat; Astrology suit, Aries through Scorpio/Sun | 128 |
 | 36     | suit tier, Present: Astrology suit, Scorpio/Moon through World; Alchemy suit, Alembic/Vial through Alembic/Mercury | 128 |
@@ -185,14 +185,14 @@ each batch covered.
 | 50     | suit tier, Present: Games: Teddy Bear; Signs: Balance to Hourglass | 128 |
 | 51     | suit tier, Present: Signs: Peace to Heartbreak (completes the Present suit tier) | 120 |
 | 52     | suit tier, Challenge: People: King through Hermit | 128 |
-| 53     | suit tier, Challenge: People: Hermit through Villain; Mythical: Ghost to Devil | 128 |
-| 54     | suit tier, Challenge: Mythical: Devil through Elf | 128 |
+| 53     | suit tier, Challenge: People: Hermit through Villain; Spirits: Ghost to Devil | 128 |
+| 54     | suit tier, Challenge: Spirits: Devil through Elf | 128 |
 | —     | polish: rewrote the 384 Challenge lines in batches 52–54, which had fallen into one "the reversed X is how it goes wrong" template | 384 |
-| 55     | suit tier, Challenge: Mythical: Elf through Golem; Animals: Lion to Fox | 128 |
+| 55     | suit tier, Challenge: Spirits: Elf through Golem; Animals: Lion to Fox | 128 |
 | 56     | suit tier, Challenge: Animals: Fox through Spider | 128 |
-| 57     | suit tier, Challenge: Animals: Spider through Cat; Nature: Rose to Tulip | 128 |
-| 58     | suit tier, Challenge: Nature: Tulip through Clover | 128 |
-| 59     | suit tier, Challenge: Nature: Mushroom through Herb; Food: Apple to Honey (plus 9 batch-58 lines reworded to vary their openings) | 128 |
+| 57     | suit tier, Challenge: Animals: Spider through Cat; Plants: Rose to Tulip | 128 |
+| 58     | suit tier, Challenge: Plants: Tulip through Clover | 128 |
+| 59     | suit tier, Challenge: Plants: Mushroom through Herb; Food: Apple to Honey (plus 9 batch-58 lines reworded to vary their openings) | 128 |
 | 60     | suit tier, Challenge: Food: Honey through Cherries; Milk / Apple | 128 |
 | 61     | suit tier, Challenge: Food: Milk through Candy; Buildings: Castle to Ruin | 128 |
 | 62     | suit tier, Challenge: Buildings: Ruin through Hospital (plus 3 batch-61 lines reworded) | 128 |
