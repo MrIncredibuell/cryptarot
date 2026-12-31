@@ -208,3 +208,4 @@ each batch covered.
 | 72     | suit tier, Challenge: Alchemy: Stone through Sulfur | 64 |
 | 73     | suit tier, Challenge: Alchemy: Quintessence through Transmutation | 64 |
 | 74     | suit tier, Challenge: Alchemy: Transmutation through Egg; Objects: Sword to Wand | 64 |
+| 75     | suit tier, Challenge: Objects: Wand through Hammer | 64 |
