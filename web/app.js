@@ -132,12 +132,19 @@ function fromHash() {
     const q = p.get("q") || "";
     render(reading, q);
     if ([...$("spread").options].some((o) => o.value === s)) $("spread").value = s;
-    if (q && !$("question").value) $("question").value = q;
     showError("");
   } catch (e) {
     $("reading").hidden = true;
     showError("This link doesn't hold a valid reading: " + e.message);
   }
+}
+
+// openLink renders the URL's reading and puts its question in the box. redraw
+// calls fromHash instead, so it can't overwrite a question being typed.
+function openLink() {
+  fromHash();
+  if ($("reading").hidden) return;
+  $("question").value = new URLSearchParams(location.hash.slice(1)).get("q") || "";
 }
 
 function link(withQuestion) {
@@ -175,7 +182,7 @@ function draw(event) {
   try {
     const reading = call("read", input, s);
     const p = new URLSearchParams({ s, r: reading.hex, q: question });
-    location.hash = p.toString(); // triggers hashchange -> fromHash
+    location.hash = p.toString(); // triggers hashchange -> openLink
     showError("");
   } catch (e) {
     showError(e.message);
@@ -193,11 +200,11 @@ function init() {
   $("ask").addEventListener("submit", draw);
   $("share-question").addEventListener("click", () => share(true));
   $("share-reading").addEventListener("click", () => share(false));
-  window.addEventListener("hashchange", fromHash);
+  window.addEventListener("hashchange", openLink);
   const btn = $("draw");
   btn.disabled = false;
   btn.textContent = "Draw";
-  fromHash();
+  openLink();
   loadPairs();
 }
 
